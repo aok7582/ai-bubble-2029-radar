@@ -1,5 +1,8 @@
 # AI Bubble 2029 Radar｜2029 AI 泡沫長週期預警、訊息真偽查核與自我檢測系統
 
+- **📱 手機／線上隨時查看網址**：https://aok7582.github.io/ai-bubble-2029-radar/ （每天 07:00 雲端自動更新，支援手機加入主畫面、查詢海力士等供應鏈合約、玩指揮官學院）
+- **💻 GitHub 專案倉庫**：https://github.com/aok7582/ai-bubble-2029-radar
+
 本專案是專為**長達兩年以上（2026–2030+）週期投資追蹤**所打造的本機監控、真偽查核與風險預警系統，核心追蹤架構源自 YouTube 訪談：
 - 參考影片：[《2029泡沫，8個月後我更堅定了｜王欽文對話王煜全》](https://www.youtube.com/watch?v=B1IqqyGrIp4)
 
