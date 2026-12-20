@@ -262,8 +262,12 @@ def make_handler(db: RadarDB, config: dict[str, Any]):
     return RadarHandler
 
 
+class ReusableThreadingHTTPServer(ThreadingHTTPServer):
+    allow_reuse_address = True
+
+
 def run_server(db: RadarDB, config: dict[str, Any], host: str = "127.0.0.1", port: int = 8789) -> None:
-    server = ThreadingHTTPServer((host, port), make_handler(db, config))
+    server = ReusableThreadingHTTPServer((host, port), make_handler(db, config))
     print(f"🚀 AI Bubble 2029 Radar 儀表板已啟動：http://{host}:{port}")
     print("按 Ctrl+C 停止伺服器。")
     try:

@@ -199,26 +199,67 @@
       <div id="companyResult" style="display:none;background:#0d1422;border:1px solid var(--border);border-radius:10px;padding:13px;"></div>
     </section>
 
-    <!-- 3. 遊戲化 2029 投資指揮官學院（手機支援 localStorage 進度存檔） -->
+    <!-- 3. 科學動機引擎 2.0｜2029 投資指揮官學院（結合 Sal Khan + 行為科學 + 多巴胺預測誤差） -->
     <section id="sec-academy" class="card academy-card">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
         <div>
-          <h2 style="margin:0;">🎮 2029 投資指揮官學院</h2>
-          <div id="academyDesc" class="muted">手機端進度自動儲存</div>
+          <h2 style="margin:0;">🎮 2029 投資指揮官學院 2.0（防放棄動機引擎）</h2>
+          <div id="academyDesc" class="muted">結合可汗學院 Sal Khan 論點＋行為科學，每天只需 3 分鐘</div>
         </div>
-        <div>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+          <span id="streakBadge" class="badge DEGRADED">🔥 連續 0 天</span>
           <span id="academyLevel" class="badge HEALTHY">Lv.1</span>
-          <strong id="academyXp" style="margin-left:6px;font-size:0.86rem;">0 XP</strong>
+          <strong id="academyXp" style="font-size:0.86rem;">0 XP</strong>
         </div>
       </div>
       <div class="meter-bar" style="margin:8px 0;"><div id="academyXpBar" class="meter-fill fill-xp" style="width:0%"></div></div>
+
+      <!-- ① 我的 2029 戰略契約 (SDT 內在意義 + 身分認同) -->
+      <div class="item-box" style="margin-bottom:10px;border-left:3px solid #f59e0b;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <strong style="font-size:0.86rem;">🎯 我的 2029 戰略契約（提醒自己為何花這 3 分鐘）</strong>
+          <button type="button" class="secondary" style="padding:4px 9px;font-size:0.75rem;" onclick="editMyWhy()">✏️ 設定目標</button>
+        </div>
+        <div id="myWhyText" style="font-size:0.86rem;margin-top:5px;color:#fde68a;">尚未設定：點右上角寫下你透過 2029 週期想達成的人生目標（研究顯示：有個人意義的人，堅持率高 3 倍）。</div>
+      </div>
+
+      <!-- ② 今日 3 分鐘極微啟動 (BJ Fogg Tiny Habits) + 真人分享 (Sal Khan 責任夥伴) -->
+      <div class="item-box" style="margin-bottom:10px;border-left:3px solid #06b6d4;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <strong style="font-size:0.86rem;">⚡ 今日 3 分鐘微儀式（零摩擦打卡）</strong>
+          <div style="display:flex;gap:6px;">
+            <button type="button" style="padding:5px 10px;font-size:0.78rem;" onclick="dailyCheckIn()">🔥 完成今日 3 分鐘打卡 (+15XP)</button>
+            <button type="button" class="secondary" style="padding:5px 10px;font-size:0.78rem;" onclick="copyShareBrief()">📤 複製 3 句白話戰報給朋友</button>
+          </div>
+        </div>
+        <div id="todayMicroPrompt" class="muted" style="margin-top:6px;">載入今日專屬蘇格拉底提問中...</div>
+      </div>
+
       <div id="academyToast" class="muted" style="color:#c4b5fd;min-height:18px;margin-bottom:8px;"></div>
       <div class="tabs">
-        <button class="tab-btn active" onclick="switchTab('quests', this)">🗺️ 偵察任務</button>
+        <button class="tab-btn active" onclick="switchTab('predict', this)">🎲 市場預測押注（練準度）</button>
+        <button class="tab-btn" onclick="switchTab('quests', this)">🗺️ 偵察任務</button>
         <button class="tab-btn" onclick="switchTab('guides', this)">📖 數據百科</button>
         <button class="tab-btn" onclick="switchTab('quizzes', this)">🧪 情境測驗</button>
       </div>
-      <div id="tab-quests" class="tab-panel active"></div>
+
+      <!-- ③ 實戰預測押注本 (多巴胺預測誤差 + 超級預測者復盤) -->
+      <div id="tab-predict" class="tab-panel active">
+        <div class="item-box">
+          <div class="muted" style="margin-bottom:8px;">🧠 <strong>神經科學原理（多巴胺預測誤差）</strong>：被動看新聞 7 天忘 80%；先「押注預測」再等市場開獎復盤，大腦會自動進入高動機策略遊戲狀態！</div>
+          <form onsubmit="addPrediction(event)" style="display:grid;gap:8px;">
+            <input id="predClaim" type="text" placeholder="寫下你的預測（例：未來30天 SK 海力士跌幅會小於 NVDA）" required />
+            <div style="display:flex;gap:8px;">
+              <input id="predReason" type="text" placeholder="核心理由（1句話）" style="flex:1;" required />
+              <input id="predConf" type="number" min="50" max="99" value="70" style="width:90px;" title="信心度%" />
+            </div>
+            <button type="submit">🎲 記錄預測押注 (+20 XP)</button>
+          </form>
+        </div>
+        <div id="predList" style="display:grid;gap:8px;"></div>
+      </div>
+
+      <div id="tab-quests" class="tab-panel"></div>
       <div id="tab-guides" class="tab-panel"></div>
       <div id="tab-quizzes" class="tab-panel"></div>
     </section>
@@ -292,6 +333,16 @@
     let OVERVIEW = null;
     let COMPANIES = null;
     const LS_KEY = 'ai_bubble_2029_academy_done_v1';
+    const LS_WHY = 'ai_bubble_2029_my_why_v1';
+    const LS_STREAK = 'ai_bubble_2029_streak_v1';
+    const LS_PREDS = 'ai_bubble_2029_preds_v1';
+    const SOCRATIC_PROMPTS = [
+      '今天花 1 分鐘問自己：如果明天 QQQ 突然大跌 8%，我會恐慌賣出，還是能冷靜檢查 VIX 與 HYG？',
+      '看看 SK 海力士與 NVDA 的 200MA 乖離：目前市場是在反映真實利潤，還是透支 2029 的想像？',
+      '找一則今天最聳動的 AI 新聞，先別信它：有沒有兩家獨立主流媒體或 SEC 官方文件證實？',
+      '反證思考：萬一 AI Agent 在 2027 就讓微軟與谷歌賺回所有資本開支，我的策略該如何調整？',
+      '檢查 10 大 CEO 動作：最近有沒有 CEO 嘴上喊 AI 革命，私下卻大量賣股或放緩資料中心租約？'
+    ];
     const LEVELS = [
       [0, 'Lv.1 市場學徒', '剛踏入 2029 週期追蹤，先學會分辨真假消息與看懂基礎指標。'],
       [100, 'Lv.2 訊號偵察兵', '已掌握基本資料來源，開始建立每日/每週巡檢紀律。'],
@@ -389,6 +440,124 @@
         </tr>`).join('');
 
       renderAcademy();
+      renderMotivationTools();
+    }
+
+    function getStreakState() {
+      try { return JSON.parse(localStorage.getItem(LS_STREAK) || '{"days":0,"lastDate":"","bonusXp":0}'); }
+      catch { return { days: 0, lastDate: '', bonusXp: 0 }; }
+    }
+    function getPreds() {
+      try { return JSON.parse(localStorage.getItem(LS_PREDS) || '[]'); } catch { return []; }
+    }
+    function savePreds(arr) {
+      try { localStorage.setItem(LS_PREDS, JSON.stringify(arr)); } catch {}
+    }
+
+    function renderMotivationTools() {
+      // 1. My Why
+      const why = localStorage.getItem(LS_WHY);
+      if (why) document.getElementById('myWhyText').textContent = '「' + why + '」';
+
+      // 2. Streak & Today's Socratic Prompt
+      const st = getStreakState();
+      document.getElementById('streakBadge').textContent = `🔥 連續 ${st.days} 天`;
+      const dayIdx = new Date().getDate() % SOCRATIC_PROMPTS.length;
+      document.getElementById('todayMicroPrompt').innerHTML = `💡 <strong>今日蘇格拉底提問</strong>：${esc(SOCRATIC_PROMPTS[dayIdx])}`;
+
+      // 3. Prediction Bet List
+      const preds = getPreds();
+      const settled = preds.filter(p => p.outcome === 'WIN' || p.outcome === 'LOSS');
+      const wins = settled.filter(p => p.outcome === 'WIN').length;
+      const accText = settled.length ? `（目前開獎勝率：${Math.round((wins / settled.length) * 100)}%｜${wins}/${settled.length}）` : '';
+      document.getElementById('predList').innerHTML = preds.length ?
+        `<div class="muted">我的預測帳本 ${accText}</div>` + preds.map((p, idx) => `
+          <div class="item-box ${p.outcome === 'WIN' ? 'done' : ''}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+              <div>
+                <span class="badge ${p.outcome === 'WIN' ? 'PASS' : (p.outcome === 'LOSS' ? 'FAIL' : 'DEGRADED')}">${p.outcome === 'OPEN' ? '⏳ 待開獎' : (p.outcome === 'WIN' ? '🏆 預測命中' : '📘 復盤學習')}</span>
+                <strong style="margin-left:5px;">${esc(p.claim)}</strong>
+              </div>
+              <span class="muted">${esc(p.date)}｜信心 ${p.conf}%</span>
+            </div>
+            <div class="muted" style="margin-top:4px;">理由：${esc(p.reason)}</div>
+            ${p.outcome === 'OPEN' ? `<div style="display:flex;gap:6px;margin-top:7px;">
+              <button type="button" style="padding:4px 9px;font-size:0.76rem;background:#16a34a;" onclick="settlePred(${idx}, 'WIN')">✅ 開獎命中 (+30XP)</button>
+              <button type="button" class="secondary" style="padding:4px 9px;font-size:0.76rem;" onclick="settlePred(${idx}, 'LOSS')">📘 猜錯復盤 (+15XP)</button>
+            </div>` : ''}
+          </div>`).join('')
+        : '<div class="muted" style="padding:6px;">尚未建立預測押注。寫下你的第一個 30 天市場預測，讓大腦進入主動思考模式！</div>';
+    }
+
+    function editMyWhy() {
+      const cur = localStorage.getItem(LS_WHY) || '';
+      const val = prompt('寫下你願意花兩年學習並追蹤 2029 週期的個人目標（例如：為自己賺到第一桶退休金、看懂全球科技財富轉移）：', cur);
+      if (val !== null && val.trim()) {
+        localStorage.setItem(LS_WHY, val.trim());
+        document.getElementById('academyToast').textContent = '🎯 已鎖定你的 2029 戰略契約！每次打開都會提醒你為何而戰。';
+        renderMotivationTools();
+      }
+    }
+
+    function dailyCheckIn() {
+      const today = new Date().toISOString().slice(0, 10);
+      const st = getStreakState();
+      if (st.lastDate === today) {
+        document.getElementById('academyToast').textContent = '🔥 今天已經完成 3 分鐘打卡囉！明天見（不用勉強看太多，保持長跑節奏）。';
+        return;
+      }
+      st.days += 1;
+      st.lastDate = today;
+      st.bonusXp = (st.bonusXp || 0) + 15;
+      localStorage.setItem(LS_STREAK, JSON.stringify(st));
+      document.getElementById('academyToast').textContent = `🔥 打卡成功！已連續堅持 ${st.days} 天（+15 XP）。`;
+      renderAcademy();
+      renderMotivationTools();
+    }
+
+    function addPrediction(e) {
+      e.preventDefault();
+      const claim = document.getElementById('predClaim').value.trim();
+      const reason = document.getElementById('predReason').value.trim();
+      const conf = parseInt(document.getElementById('predConf').value || '70', 10);
+      const preds = getPreds();
+      preds.unshift({ claim, reason, conf, date: new Date().toISOString().slice(0, 10), outcome: 'OPEN' });
+      savePreds(preds);
+      const st = getStreakState();
+      st.bonusXp = (st.bonusXp || 0) + 20;
+      localStorage.setItem(LS_STREAK, JSON.stringify(st));
+      document.getElementById('predClaim').value = '';
+      document.getElementById('predReason').value = '';
+      document.getElementById('academyToast').textContent = '🎲 預測已入帳 (+20 XP)！記得 1-4 週後回來開獎復盤，猜錯復盤也有經驗值！';
+      renderAcademy();
+      renderMotivationTools();
+    }
+
+    function settlePred(idx, outcome) {
+      const preds = getPreds();
+      if (!preds[idx] || preds[idx].outcome !== 'OPEN') return;
+      preds[idx].outcome = outcome;
+      savePreds(preds);
+      const gain = outcome === 'WIN' ? 30 : 15;
+      const st = getStreakState();
+      st.bonusXp = (st.bonusXp || 0) + gain;
+      localStorage.setItem(LS_STREAK, JSON.stringify(st));
+      document.getElementById('academyToast').textContent = outcome === 'WIN' ? `🏆 預測命中 (+${gain} XP)！你的市場直覺正在升級！` : `📘 誠實復盤錯誤是最快的成長 (+${gain} XP)！`;
+      renderAcademy();
+      renderMotivationTools();
+    }
+
+    async function copyShareBrief() {
+      const cy = OVERVIEW && OVERVIEW.assessment;
+      const msg = cy ?
+        `📡【AI 2029 週期今日 3 句戰報】\n1. 目前階段：${cy.phase_label}\n2. 泡沫過熱指數 ${cy.bubble_heat_score}/100｜黃金抄底指數 ${cy.bottom_fishing_score}/100\n3. 今日核心依據：${(cy.triggers || ['常態觀察'])[0]}\n（你怎麼看這波 AI 週期？歡迎一起討論！）`
+        : 'AI Bubble 2029 Radar 今日戰報';
+      try {
+        await navigator.clipboard.writeText(msg);
+        document.getElementById('academyToast').textContent = '📤 已複製「3 句白話戰報」！貼給朋友或群組討論，用真人互動把動機放大 3 倍！';
+      } catch {
+        prompt('請複製以下 3 句戰報分享給朋友：', msg);
+      }
     }
 
     function renderAcademy() {
@@ -398,7 +567,7 @@
       // 合併後端已完成項目
       [...ac.quests, ...ac.guides, ...ac.quizzes].forEach(it => { if (it.completed) done.add(it.key); });
 
-      let xp = 0;
+      let xp = (getStreakState().bonusXp || 0);
       [...ac.quests, ...ac.guides, ...ac.quizzes].forEach(it => { if (done.has(it.key)) xp += it.xp; });
       let cur = LEVELS[0], nextXp = LEVELS[1][0];
       LEVELS.forEach((l, i) => { if (xp >= l[0]) { cur = l; nextXp = LEVELS[i+1] ? LEVELS[i+1][0] : Math.max(xp, 700); } });
