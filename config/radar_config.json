@@ -1,0 +1,207 @@
+{
+  "project_name": "ai-bubble-2029-radar",
+  "version": "2.0.0",
+  "reference_thesis": {
+    "title": "2029泡沫，8個月後我更堅定了｜王欽文對話王煜全",
+    "url": "https://www.youtube.com/watch?v=B1IqqyGrIp4",
+    "core_hypothesis": "AI 技術革命真實但資本市場將過度透支預期，經歷 AIGC -> Agent -> 智能服務三階段，預計 2027-2028 進入全民狂熱，2029 前後因資本開支折舊、Neocloud 槓桿錯配、政治政策衝擊（如川普關稅/出口管制/聯準會干預）或巨頭 CEO 縮減資本開支引發泡沫破裂；破裂後算力成本大降，具備大模型+終端入口+服務閉環的企業將迎來黃金抄底期。",
+    "anti_dogma_rule": "2029 只是歷史週期推估錨點，實際買賣決策必須以客觀量化指標、政治政策轉向、CEO 真實資本決策與經雙重驗證的產業事件為準，不可刻舟求劍。"
+  },
+  "watchlist": {
+    "benchmark_and_macro": [
+      {"symbol": "QQQ", "name": "納斯達克100 ETF", "role": "科技股總基準"},
+      {"symbol": "^VIX", "name": "CBOE 恐慌指數", "role": "市場情緒與恐慌指標"},
+      {"symbol": "^TNX", "name": "美國10年期公債殖利率(x10)", "role": "無風險利率與估值折現壓力"},
+      {"symbol": "HYG", "name": "美國高收益債 ETF", "role": "企業信用與 Neocloud 再融資環境風向標"}
+    ],
+    "compute_and_supply_chain": [
+      {"symbol": "NVDA", "name": "Nvidia 英偉達", "role": "算力晶片核心賣水人"},
+      {"symbol": "TSM", "name": "TSMC 台積電(ADR)", "role": "先進製程算力瓶頸"},
+      {"symbol": "AVGO", "name": "Broadcom 博通", "role": "客製化 AI 晶片與網路"},
+      {"symbol": "2317.TW", "name": "鴻海 (Foxconn)", "role": "AI 伺服器組裝訂單先行指標"},
+      {"symbol": "2382.TW", "name": "廣達 (Quanta)", "role": "雲端巨頭伺服器出貨先行指標"}
+    ],
+    "energy_and_power_bottleneck": [
+      {"symbol": "CEG", "name": "Constellation Energy", "role": "資料中心核能供電瓶頸風向標"},
+      {"symbol": "VST", "name": "Vistra Energy", "role": "AI 電力基建與電網負載指標"},
+      {"symbol": "267260.KS", "name": "HD 現代電氣 (HD Hyundai Electric)", "role": "韓國輸美超高壓變壓器龍頭（美資料中心建置先行指標）"},
+      {"symbol": "298040.KS", "name": "曉星重工業 (Hyosung Heavy)", "role": "韓國輸美電力設備與變壓器核心廠商"}
+    ],
+    "korea_ai_transmission": [
+      {"symbol": "000660.KS", "name": "SK 海力士 (SK Hynix)", "role": "全球 HBM 絕對龍頭（直接綁定 NVDA 與美系雲端大廠 Capex）"},
+      {"symbol": "005930.KS", "name": "三星電子 (Samsung Electronics)", "role": "記憶體巨頭與 HBM 驗證追趕者（反映產能過剩與價格戰風險）"},
+      {"symbol": "042700.KS", "name": "韓美半導體 (Hanmi Semiconductor)", "role": "HBM TC Bonder 關鍵設備獨佔龍頭（擴產狂熱高彈性指標）"},
+      {"symbol": "EWY", "name": "iShares MSCI 韓國 ETF", "role": "外資對韓股（全球科技週期提款機）資金流向基準"},
+      {"symbol": "KRW=X", "name": "美元兌韓元匯率 (USD/KRW)", "role": "外資風險偏好與亞洲流動性撤退預警（急貶=風險警訊）"}
+    ],
+    "hyperscalers_capex": [
+      {"symbol": "MSFT", "name": "Microsoft 微軟", "role": "雲端巨頭 / 企業 Agent 閉環"},
+      {"symbol": "GOOGL", "name": "Alphabet 谷歌", "role": "大模型 + 雲端 + Waymo 自動駕駛"},
+      {"symbol": "AMZN", "name": "Amazon 亞馬遜", "role": "AWS 算力與電商生態"},
+      {"symbol": "META", "name": "Meta", "role": "開源模型與巨額 AI 資本開支"},
+      {"symbol": "AAPL", "name": "Apple 蘋果", "role": "終端入口王者（低 Capex 風險）"}
+    ],
+    "neocloud_leverage_risk": [
+      {"symbol": "CRWV", "name": "CoreWeave", "role": "Neocloud 高槓桿算力債風險風向標"},
+      {"symbol": "NBIS", "name": "Nebius", "role": "Neocloud 新興算力雲"},
+      {"symbol": "SMCI", "name": "Supermicro 美超微", "role": "AI 伺服器供應鏈與財務警訊"},
+      {"symbol": "ORCL", "name": "Oracle 甲骨文", "role": "重資本 AI 資料中心擴張"}
+    ],
+    "post_bubble_winners": [
+      {"symbol": "TSLA", "name": "Tesla 特斯拉", "role": "自動駕駛 Robotaxi 與實體 AI"},
+      {"symbol": "GOOGL", "name": "Alphabet 谷歌", "role": "全棧大模型 + 入口 + Waymo"},
+      {"symbol": "AAPL", "name": "Apple 蘋果", "role": "全球最強消費終端入口"},
+      {"symbol": "MSFT", "name": "Microsoft 微軟", "role": "企業級 Agent 服務閉環"},
+      {"symbol": "PLTR", "name": "Palantir", "role": "企業 AI 決策應用閉環"}
+    ]
+  },
+  "ceo_profiles": [
+    {"ceo_key": "JENSEN_HUANG", "name": "黃仁勳 (Jensen Huang)", "company": "NVDA", "focus": "晶片出貨節奏、主權 AI 訂單、Neocloud 投資與營收認列、高管減持"},
+    {"ceo_key": "SATYA_NADELLA", "name": "Satya Nadella", "company": "MSFT", "focus": "Azure AI 資本開支指引、資料中心租約取消/縮減、Copilot/Agent 企業續約率"},
+    {"ceo_key": "SUNDAR_PICHAI", "name": "Sundar Pichai", "company": "GOOGL", "focus": "TPU 成本優勢、搜尋廣告是否被 Agent 侵蝕、Waymo 商業化擴張"},
+    {"ceo_key": "MARK_ZUCKERBERG", "name": "Mark Zuckerberg", "company": "META", "focus": "極端激進的 Capex 承諾（泡沫過熱先行指標）、Llama 商業化回報"},
+    {"ceo_key": "ANDY_JASSY", "name": "Andy Jassy", "company": "AMZN", "focus": "AWS 資本開支紀律、自研晶片 Trainium 取代 NVDA 進度"},
+    {"ceo_key": "TIM_COOK", "name": "Tim Cook", "company": "AAPL", "focus": "低 Capex 輕資產策略、終端入口收編大模型、泡沫後現金抄底實力"},
+    {"ceo_key": "ELON_MUSK", "name": "Elon Musk", "company": "TSLA/xAI", "focus": "Robotaxi/FSD 法規與量產、xAI 巨額融資與算力群集、與川普政府政策互動"},
+    {"ceo_key": "SAM_ALTMAN", "name": "Sam Altman", "company": "OPENAI", "focus": "OpenAI 燒錢速度、營利轉型與 IPO 估值狂熱、與微軟/軟銀/Stargate 資金鏈"},
+    {"ceo_key": "DARIO_AMODEI", "name": "Dario Amodei", "company": "ANTHROPIC", "focus": "企業級 AI 編程與 Agent 營收增速、安全監管立場、算力成本結構"},
+    {"ceo_key": "LARRY_ELLISON", "name": "Larry Ellison", "company": "ORCL", "focus": "Stargate 與重債務擴建資料中心、AI 雲合約履約風險"}
+  ],
+  "political_factors": [
+    {"factor_key": "TRUMP_TARIFF_CHIP_POLICY", "name": "川普關稅與半導體/晶片出口管制", "focus": "對台積電/亞洲供應鏈關稅、對中 AI 晶片禁令升級或鬆綁、CHIPS 法案變動"},
+    {"factor_key": "FED_RATE_AND_INDEPENDENCE", "name": "聯準會利率路徑與白宮政治干預", "focus": "降息/升息預期、通膨再起風險、白宮對聯準會主席人選與獨立性施壓"},
+    {"factor_key": "US_AI_DEREGULATION_ANTITRUST", "name": "美國 AI 鬆綁、反壟斷與能源審批", "focus": "資料中心核能/電力審批加速、司法部對 GOOGL/NVDA/MSFT 反壟斷訴訟、Stargate 國家級基建"},
+    {"factor_key": "GEOPOLITICAL_TAIWAN_STRAIT", "name": "地緣政治與台海／供應鏈斷鏈風險", "focus": "台海局勢、關鍵半導體設備與稀土供應鏈中斷風險"},
+    {"factor_key": "US_KOREA_CHIP_TARIFF_HBM", "name": "美韓晶片政策、HBM 出口管制與韓元流動性", "focus": "美國對韓半導體/變壓器關稅、對中 HBM 管制、韓國 CHIPS 補貼與韓半島地緣風險"}
+  ],
+  "rss_feeds": [
+    {
+      "name": "Yahoo Finance Top News",
+      "url": "https://finance.yahoo.com/news/rssindex",
+      "category_hint": "GENERAL"
+    },
+    {
+      "name": "CNBC Tech",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
+      "category_hint": "TECH"
+    },
+    {
+      "name": "CNBC Politics",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000113",
+      "category_hint": "POLITICS_POLICY"
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category_hint": "AI_INDUSTRY"
+    }
+  ],
+  "source_tiers": {
+    "tier_1_official_and_wire": {
+      "weight": 1.0,
+      "base_score": 55,
+      "domains": [
+        "sec.gov",
+        "federalreserve.gov",
+        "whitehouse.gov",
+        "commerce.gov",
+        "bis.gov",
+        "ustr.gov",
+        "bls.gov",
+        "bea.gov",
+        "reuters.com",
+        "bloomberg.com",
+        "wsj.com",
+        "ft.com",
+        "apnews.com",
+        "investor.nvidia.com",
+        "abc.xyz",
+        "openai.com",
+        "anthropic.com",
+        "microsoft.com",
+        "apple.com",
+        "tesla.com"
+      ]
+    },
+    "tier_2_mainstream_finance_tech": {
+      "weight": 0.75,
+      "base_score": 40,
+      "domains": [
+        "cnbc.com",
+        "politico.com",
+        "axios.com",
+        "theinformation.com",
+        "techcrunch.com",
+        "finance.yahoo.com",
+        "yahoo.com",
+        "barrons.com",
+        "marketwatch.com",
+        "seekingalpha.com",
+        "semianalysis.com",
+        "economist.com",
+        "theverge.com",
+        "wired.com",
+        "cnyes.com",
+        "36kr.com"
+      ]
+    },
+    "tier_3_social_and_unverified": {
+      "weight": 0.35,
+      "base_score": 15,
+      "domains": [
+        "x.com",
+        "twitter.com",
+        "truthsocial.com",
+        "reddit.com",
+        "youtube.com",
+        "youtu.be",
+        "substack.com",
+        "medium.com",
+        "weibo.com",
+        "zhihu.com",
+        "ptt.cc",
+        "threads.net"
+      ]
+    },
+    "tier_0_blacklist": {
+      "weight": 0.0,
+      "base_score": 0,
+      "domains": [
+        "beforeitsnews.com",
+        "naturalnews.com",
+        "clickbait-finance.example"
+      ]
+    }
+  },
+  "fact_check_policy": {
+    "min_score_for_decision_firewall": 70,
+    "min_independent_sources_for_verified": 2,
+    "corroboration_window_hours": 72,
+    "sensational_keywords": [
+      "震驚", "內部消息", "保證暴漲", "明天崩盤", "100%確定", "馬上歸零",
+      "血洗華爾街", "不看後悔", "秘密流出", "獨家爆料", "財富密碼",
+      "guaranteed", "100% certain", "crash tomorrow", "secret leak",
+      "anonymous rumor", "to the moon", "10x overnight", "shocking truth"
+    ]
+  },
+  "cycle_thresholds": {
+    "bubble_heat_euphoria": 68,
+    "bubble_heat_extreme": 82,
+    "crash_drawdown_pct": -22.0,
+    "deep_crash_drawdown_pct": -35.0,
+    "bottom_fishing_ready": 65,
+    "qqq_overheated_ma200_pct": 22.0,
+    "vix_complacency": 13.5,
+    "vix_panic": 32.0,
+    "tnx_high_rate_pressure": 4.8,
+    "krw_stress_level": 1450.0
+  },
+  "self_check_policy": {
+    "market_data_max_age_days": 5,
+    "macro_data_max_age_days": 45,
+    "max_single_day_move_pct": 60.0,
+    "min_source_success_rate": 0.5,
+    "backup_retention_count": 14,
+    "critical_health_threshold": 60
+  }
+}

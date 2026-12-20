@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Bubble 2029 Radar｜長週期投資預警與真偽查核系統</title>
+  <style>
+    :root {
+      --bg: #0b101b;
+      --card: #121a2a;
+      --card-2: #182235;
+      --border: #24324d;
+      --text: #e6edf7;
+      --muted: #93a4c3;
+      --green: #22c55e;
+      --yellow: #f59e0b;
+      --red: #ef4444;
+      --blue: #3b82f6;
+      --cyan: #06b6d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: #0f1726;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .brand h1 { margin: 0; font-size: 1.25rem; letter-spacing: 0.3px; }
+    .brand p { margin: 2px 0 0; font-size: 0.82rem; color: var(--muted); }
+    .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    button {
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    button:hover { filter: brightness(1.1); }
+    button.secondary { background: var(--card-2); border: 1px solid var(--border); color: var(--text); }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .badge.HEALTHY, .badge.PASS, .badge.VERIFIED { background: rgba(34,197,94,0.18); color: #4ade80; border: 1px solid rgba(34,197,94,0.4); }
+    .badge.DEGRADED, .badge.WARN, .badge.PROBABLE, .badge.UNVERIFIED { background: rgba(245,158,11,0.18); color: #fbbf24; border: 1px solid rgba(245,158,11,0.4); }
+    .badge.CRITICAL, .badge.FAIL, .badge.DISPUTED, .badge.LIKELY_FAKE { background: rgba(239,68,68,0.18); color: #f87171; border: 1px solid rgba(239,68,68,0.4); }
+
+    main { max-width: 1360px; margin: 0 auto; padding: 20px 24px 60px; display: grid; gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: center; }
+    .phase-banner {
+      border-left: 5px solid var(--cyan);
+      background: linear-gradient(135deg, #131d31, #0f1726);
+    }
+    .phase-title { font-size: 1.35rem; font-weight: 800; margin: 4px 0 8px; }
+    .alloc-row { display: flex; gap: 16px; flex-wrap: wrap; margin: 12px 0; }
+    .alloc-pill { background: var(--card-2); border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; font-size: 0.9rem; }
+    .meter-wrap { margin: 14px 0; }
+    .meter-label { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px; }
+    .meter-bar { height: 14px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+    .meter-fill { height: 100%; transition: width 0.4s ease; }
+    .fill-heat { background: linear-gradient(90deg, #22c55e, #f59e0b, #ef4444); }
+    .fill-bottom { background: linear-gradient(90deg, #64748b, #06b6d4, #22c55e); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; font-size: 0.8rem; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .pos { color: #4ade80; }
+    .neg { color: #f87171; }
+
+    form.inline-form { display: grid; gap: 10px; margin-bottom: 14px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    input, textarea, select {
+      width: 100%;
+      background: #0d1422;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 11px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-family: inherit;
+    }
+    .result-box {
+      background: #0d1422;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      display: none;
+    }
+    ul.triggers { margin: 8px 0 0; padding-left: 20px; color: #cbd5e1; font-size: 0.9rem; }
+    ul.triggers li { margin-bottom: 4px; }
+    .muted { color: var(--muted); font-size: 0.82rem; }
+    .disclaimer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .academy-card {
+      border-left: 5px solid #a855f7;
+      background: linear-gradient(135deg, #161830, #111827);
+    }
+    .xp-bar { height: 12px; background: #1e293b; border-radius: 999px; overflow: hidden; margin: 8px 0 12px; }
+    .xp-fill { height: 100%; background: linear-gradient(90deg, #8b5cf6, #06b6d4); transition: width 0.4s ease; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .tab-btn { background: var(--card-2); border: 1px solid var(--border); color: var(--muted); padding: 7px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    .tab-btn.active { background: #6366f1; color: #fff; border-color: #818cf8; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: grid; gap: 12px; }
+    .quest-item, .guide-item, .quiz-item {
+      background: #0d1422;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+    .quest-item.done, .guide-item.done, .quiz-item.done { border-color: rgba(34,197,94,0.45); opacity: 0.92; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 8px 0; font-size: 0.85rem; }
+    .guide-box { background: #121b2e; padding: 9px 11px; border-radius: 8px; border: 1px solid #1e2c47; }
+    .quiz-opt { display: block; width: 100%; text-align: left; margin-top: 7px; background: #152036; border: 1px solid var(--border); color: var(--text); padding: 9px 12px; border-radius: 8px; cursor: pointer; font-weight: 500; }
+    .quiz-opt:hover { border-color: #60a5fa; background: #1b2a47; }
+    .quiz-feedback { margin-top: 8px; padding: 9px 12px; border-radius: 8px; font-size: 0.86rem; display: none; }
+    @media (max-width: 720px) { .form-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>📡 AI Bubble 2029 Radar</h1>
+      <p>參考論點：《2029泡沫，8個月後我更堅定了》｜2年以上長週期監控・五層訊息真偽查核・自我檢測系統</p>
+    </div>
+    <div class="actions">
+      <span id="healthBadge" class="badge">載入中...</span>
+      <button class="secondary" onclick="runDailyPipeline(this)">📡 立即抓取並核對入庫</button>
+      <button class="secondary" onclick="runSelfCheck()">🩺 執行自我檢測</button>
+      <button onclick="runAssess()">🔄 重新評估週期</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 週期狀態總覽 -->
+    <section class="card phase-banner">
+      <div class="muted" id="assessedAt">最後評估時間：--</div>
+      <div class="phase-title" id="phaseLabel">載入週期評估中...</div>
+      <div id="actionSummary" style="margin-bottom:10px;"></div>
+      <div class="alloc-row">
+        <div class="alloc-pill">📈 建議股票/風險資產比例：<strong id="equityPct">--</strong></div>
+        <div class="alloc-pill">💵 建議現金/短債防禦比例：<strong id="cashPct">--</strong></div>
+        <div class="alloc-pill">🛡️ 已通過真偽隔離牆事件：<strong id="verifiedCnt">0</strong> 則｜已攔截未證實：<strong id="blockedCnt">0</strong> 則</div>
+      </div>
+
+      <div class="grid-2" style="margin-top:12px;">
+        <div class="meter-wrap">
+          <div class="meter-label"><span>🔥 泡沫過熱指數（逃頂警戒線 ≥ 68 / 極端 ≥ 82）</span><strong id="heatVal">0 / 100</strong></div>
+          <div class="meter-bar"><div id="heatBar" class="meter-fill fill-heat" style="width:0%"></div></div>
+        </div>
+        <div class="meter-wrap">
+          <div class="meter-label"><span>💎 黃金抄底指數（抄底啟動線 ≥ 65 且已深跌）</span><strong id="bottomVal">0 / 100</strong></div>
+          <div class="meter-bar"><div id="bottomBar" class="meter-fill fill-bottom" style="width:0%"></div></div>
+        </div>
+      </div>
+
+      <div style="margin-top:10px;">
+        <strong style="font-size:0.88rem;">目前觸發的客觀依據：</strong>
+        <ul id="triggersList" class="triggers"></ul>
+      </div>
+    </section>
+
+    <!-- 🎮 遊戲化投資指揮官學院（邊玩邊學：任務引導 + 數據找法與判讀百科 + 實戰情境模擬） -->
+    <section class="card academy-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <h2 style="margin:0;">🎮 2029 投資指揮官學院｜邊玩邊學會讀數據與找訊息</h2>
+          <div id="academyRankDesc" class="muted" style="margin-top:2px;">載入玩家等級中...</div>
+        </div>
+        <div style="text-align:right;">
+          <span id="academyLevel" class="badge HEALTHY">Lv.1</span>
+          <span id="academyXpText" style="margin-left:8px;font-weight:700;font-size:0.92rem;">0 XP</span>
+        </div>
+      </div>
+      <div class="xp-bar"><div id="academyXpBar" class="xp-fill" style="width:0%"></div></div>
+      <div id="academyToast" class="muted" style="margin-bottom:10px;color:#c4b5fd;min-height:18px;"></div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('quests', this)">🗺️ 實戰偵察任務（今天要查什麼）</button>
+        <button class="tab-btn" onclick="switchTab('guides', this)">📖 數據百科教練（去哪找／怎麼讀／代表什麼）</button>
+        <button class="tab-btn" onclick="switchTab('quizzes', this)">🧪 實戰情境模擬測驗（練出獨立判斷力）</button>
+      </div>
+
+      <div id="tab-quests" class="tab-panel active"></div>
+      <div id="tab-guides" class="tab-panel"></div>
+      <div id="tab-quizzes" class="tab-panel"></div>
+    </section>
+
+    <!-- 🔎 企業全情報・供應鏈上下游與合約年限查詢中心 -->
+    <section class="card" style="border-left:5px solid #06b6d4;">
+      <h2>🔎 企業全情報・供應鏈上下游與合約年限查詢中心</h2>
+      <p class="muted" style="margin-top:-6px;">輸入任一企業（如：海力士、NVDA、台積電、微軟、CoreWeave、OpenAI、韓美半導體、HD 現代電氣），一鍵調出所有上游供應商、下游客戶、已簽合約到幾年與相關新聞。</p>
+      <form onsubmit="searchCompany(event)" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+        <input id="companySearchInput" type="text" placeholder="輸入公司名稱或代號（例：海力士、000660.KS、NVDA、CoreWeave）" style="flex:1;min-width:240px;" />
+        <button type="submit">🔍 調用全情報</button>
+      </form>
+      <div id="companyQuickPills" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"></div>
+      <div id="companyDossierBox" style="display:none;background:#0d1422;border:1px solid var(--border);border-radius:10px;padding:16px;"></div>
+    </section>
+
+    <!-- 訊息真偽查核台 + 自我檢測報告 -->
+    <div class="grid-2">
+      <section class="card">
+        <h2>🔍 訊息真偽查核台（5 層防偽與決策隔離牆）</h2>
+        <p class="muted" style="margin-top:-6px;">任何市場消息、YouTube 觀點或社群傳聞，請先貼入此處查核；未通過隔離牆的訊息嚴禁影響投資判斷。</p>
+        <form class="inline-form" onsubmit="submitFactCheck(event)">
+          <input id="fcTitle" type="text" placeholder="訊息標題（例如：CoreWeave 傳出 GPU 債務違約風險）" required />
+          <input id="fcUrl" type="url" placeholder="來源網址（例如：https://www.reuters.com/... 或 https://x.com/...）" required />
+          <textarea id="fcSummary" rows="2" placeholder="摘要或關鍵數字（選填，有助於交叉比對與情緒偵測）"></textarea>
+          <button type="submit">🛡️ 送出執行 5 層真偽查核</button>
+        </form>
+        <div id="fcResult" class="result-box"></div>
+      </section>
+
+      <section class="card">
+        <h2>🩺 系統自我檢測報告 <span id="scScore" class="muted"></span></h2>
+        <table>
+          <thead><tr><th>檢測項目</th><th>狀態</th><th>詳細說明</th></tr></thead>
+          <tbody id="selfCheckTable"></tbody>
+        </table>
+        <div id="scRecs" class="muted" style="margin-top:10px;"></div>
+      </section>
+    </div>
+
+    <!-- 近期訊息查核紀錄 -->
+    <section class="card">
+      <h2>📰 近期訊息真偽查核紀錄（決策隔離牆清單）</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>判定</th>
+              <th>信心分</th>
+              <th>隔離牆</th>
+              <th>來源域名 / 分級</th>
+              <th>分類 / 實體</th>
+              <th>標題與查核理由</th>
+            </tr>
+          </thead>
+          <tbody id="eventsTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 市場監控與宏觀產業指標 -->
+    <div class="grid-2">
+      <section class="card">
+        <h2>📊 2029 泡沫關鍵標的監控</h2>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>代號</th><th>現價</th><th class="num">日漲跌</th><th class="num">距 200MA</th><th class="num">距 52 週高點</th></tr>
+            </thead>
+            <tbody id="marketTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>🏭 產業底層指標（Capex / Neocloud / 算力成本）</h2>
+        <table>
+          <thead><tr><th>指標名稱</th><th class="num">數值</th><th>更新日期</th></tr></thead>
+          <tbody id="macroTable"></tbody>
+        </table>
+        <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
+        <form class="inline-form" onsubmit="updateMacro(event)">
+          <div class="form-row">
+            <select id="macroKey">
+              <option value="hyperscaler_capex_to_fcf">科技巨頭 Capex/FCF 比 (ratio)</option>
+              <option value="neocloud_debt_stress_index">Neocloud 算力債風險指數 (0-100)</option>
+              <option value="token_cost_yoy_drop_pct">Token 推理成本年降幅 (%)</option>
+              <option value="political_policy_shock_index">政治與政策衝擊指數 (0-100)</option>
+              <option value="korea_hbm_and_retail_heat_index">韓國 HBM 與西學螞蟻狂熱指數 (0-100)</option>
+              <option value="ai_algo_herding_index">美國機構 AI 量化羊群共振指數 (0-100)</option>
+            </select>
+            <input id="macroVal" type="number" step="0.01" placeholder="最新數值（如 0.72）" required />
+          </div>
+          <input id="macroNotes" type="text" placeholder="財報來源或備註（例：2027 Q2 MSFT/GOOGL 10-Q）" />
+          <button class="secondary" type="submit">💾 更新產業指標</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- 政治政策風險 + CEO 關鍵決策追蹤 -->
+    <div class="grid-2">
+      <section class="card">
+        <h2>🏛️ 政治與政策衝擊追蹤（川普關稅／晶片管制／聯準會）</h2>
+        <p class="muted" style="margin-top:-6px;">所有政治消息皆自動送交 5 層真偽查核；社群截圖若無白宮/商務部/主流通訊社雙源證實，將強制隔離。</p>
+        <form class="inline-form" onsubmit="submitPolitical(event)">
+          <div class="form-row">
+            <select id="polFactor"></select>
+            <select id="polType">
+              <option value="TARIFF">關稅政策 (TARIFF)</option>
+              <option value="EXPORT_CONTROL">晶片出口管制 (EXPORT_CONTROL)</option>
+              <option value="FED_PRESSURE">聯準會利率/干預 (FED_PRESSURE)</option>
+              <option value="ANTITRUST">反壟斷訴訟 (ANTITRUST)</option>
+              <option value="ENERGY_DEREG">能源/核能鬆綁 (ENERGY_DEREG)</option>
+              <option value="GEOPOLITICAL">地緣政治風險 (GEOPOLITICAL)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <select id="polImpact">
+              <option value="CRASH_RISK">衝擊市場／刺破風險 (CRASH_RISK)</option>
+              <option value="BUBBLE_HEAT">催化過熱／寬鬆鬆綁 (BUBBLE_HEAT)</option>
+              <option value="BOTTOM_SIGNAL">救市／降息抄底訊號 (BOTTOM_SIGNAL)</option>
+            </select>
+            <select id="polSeverity">
+              <option value="5">嚴重度 5（極高衝擊）</option>
+              <option value="4">嚴重度 4（高衝擊）</option>
+              <option value="3" selected>嚴重度 3（中度）</option>
+              <option value="2">嚴重度 2（觀察）</option>
+            </select>
+          </div>
+          <input id="polTitle" type="text" placeholder="事件標題（例：白宮宣布對進口先進 AI 晶片加徵關稅）" required />
+          <input id="polUrl" type="url" placeholder="來源網址（例：https://www.whitehouse.gov/... 或 https://www.reuters.com/...）" required />
+          <button class="secondary" type="submit">🏛️ 登錄並執行真偽查核</button>
+        </form>
+        <table>
+          <thead><tr><th>日期</th><th>判定</th><th>政策事件</th></tr></thead>
+          <tbody id="politicalTable"></tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>👔 科技巨頭 CEO 關鍵決策追蹤（看言行一致度）</h2>
+        <p class="muted" style="margin-top:-6px;">追蹤 10 大 AI 領袖的真實資本動作（加碼/縮減 Capex、高管減持、取消資料中心租約、商業化閉環突破）。</p>
+        <form class="inline-form" onsubmit="submitCeo(event)">
+          <div class="form-row">
+            <select id="ceoKey"></select>
+            <select id="ceoType">
+              <option value="CAPEX_SURGE">激進加碼資本開支 (CAPEX_SURGE)</option>
+              <option value="CAPEX_CUT">縮減開支／取消租約 (CAPEX_CUT)</option>
+              <option value="INSIDER_SELL">高管大規模減持套現 (INSIDER_SELL)</option>
+              <option value="DEBT_EXPANSION">舉債擴張算力 (DEBT_EXPANSION)</option>
+              <option value="COMMERCIAL_BREAKTHROUGH">應用盈利閉環突破 (COMMERCIAL_BREAKTHROUGH)</option>
+              <option value="STRATEGIC_PIVOT">重大戰略轉向 (STRATEGIC_PIVOT)</option>
+            </select>
+          </div>
+          <select id="ceoImpact">
+            <option value="BUBBLE_HEAT">推升泡沫過熱 (BUBBLE_HEAT)</option>
+            <option value="CRASH_RISK">緊縮／刺破泡沫風險 (CRASH_RISK)</option>
+            <option value="BOTTOM_SIGNAL">商業化成熟／抄底訊號 (BOTTOM_SIGNAL)</option>
+          </select>
+          <input id="ceoTitle" type="text" placeholder="CEO 決策標題（例：Satya Nadella 宣布放緩美國資料中心租賃）" required />
+          <input id="ceoUrl" type="url" placeholder="來源網址（例：https://www.sec.gov/... 或 https://www.bloomberg.com/...）" required />
+          <button class="secondary" type="submit">👔 登錄並執行真偽查核</button>
+        </form>
+        <table>
+          <thead><tr><th>日期</th><th>判定</th><th>CEO 與決策</th></tr></thead>
+          <tbody id="ceoTable"></tbody>
+        </table>
+      </section>
+    </div>
+
+    <!-- 🛡️ 每日入庫前資料核對稽核紀錄 -->
+    <section class="card">
+      <h2>🛡️ 入庫前資料核對稽核紀錄（先檢查、通過才准寫入正式庫）</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>核對時間</th><th>類型</th><th>項目</th><th>核對結果</th><th>原因與數值確認</th></tr></thead>
+          <tbody id="auditTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 兩年論點追蹤與修正日誌 -->
+    <section class="card">
+      <h2>📓 2026–2030+ 論點追蹤與反證日誌（防止刻舟求劍）</h2>
+      <form class="inline-form" onsubmit="addJournal(event)">
+        <div class="form-row">
+          <select id="jType">
+            <option value="MILESTONE">里程碑紀錄</option>
+            <option value="COUNTER_EVIDENCE">反證／論點修正警告</option>
+            <option value="ACTION_LOG">實際投資操作紀錄</option>
+          </select>
+          <input id="jTitle" type="text" placeholder="紀錄標題" required />
+        </div>
+        <textarea id="jContent" rows="2" placeholder="記錄關鍵觀察、為何加碼/減碼，或哪項原假設已失效..." required></textarea>
+        <button class="secondary" type="submit">✍️ 新增追蹤日誌</button>
+      </form>
+      <table>
+        <thead><tr><th>日期</th><th>類型</th><th>標題與內容</th></tr></thead>
+        <tbody id="journalTable"></tbody>
+      </table>
+    </section>
+
+    <div class="disclaimer">
+      免責聲明：本系統為客觀數據追蹤、訊息真偽查核與週期風險預警工具，不構成任何個別投資建議；市場不存在 100% 準確的逃頂與抄底，請務必分批操作並嚴守個人風險承受度。
+    </div>
+  </main>
+
+  <script>
+    async function api(path, opts) {
+      const res = await fetch(path, opts);
+      return await res.json();
+    }
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    async function loadDashboard() {
+      const data = await api('/api/overview');
+
+      // Self-Check badge & table
+      const sc = data.self_check;
+      const hb = document.getElementById('healthBadge');
+      if (sc) {
+        hb.className = 'badge ' + sc.overall_status;
+        hb.textContent = `系統自檢：${sc.overall_status} (${sc.health_score}/100)`;
+        document.getElementById('scScore').textContent = `分數 ${sc.health_score}/100｜${sc.run_at}`;
+        document.getElementById('selfCheckTable').innerHTML = sc.checks.map(c => `
+          <tr>
+            <td><strong>${esc(c.name)}</strong></td>
+            <td><span class="badge ${esc(c.status)}">${esc(c.status)}</span></td>
+            <td>${esc(c.detail)}</td>
+          </tr>`).join('');
+        document.getElementById('scRecs').innerHTML = '<strong>建議處置：</strong>' + sc.recommendations.map(esc).join('；');
+      }
+
+      // Cycle Assessment
+      const cy = data.assessment;
+      if (cy) {
+        document.getElementById('assessedAt').textContent = `最後評估時間：${cy.assessed_at}｜健康狀態：${cy.system_health_status}`;
+        document.getElementById('phaseLabel').textContent = cy.phase_label;
+        document.getElementById('actionSummary').textContent = cy.action_summary;
+        document.getElementById('equityPct').textContent = cy.suggested_equity_pct;
+        document.getElementById('cashPct').textContent = cy.suggested_cash_pct;
+        document.getElementById('verifiedCnt').textContent = cy.verified_events_used;
+        document.getElementById('blockedCnt').textContent = cy.blocked_unverified_events;
+        document.getElementById('heatVal').textContent = `${cy.bubble_heat_score} / 100`;
+        document.getElementById('heatBar').style.width = `${cy.bubble_heat_score}%`;
+        document.getElementById('bottomVal').textContent = `${cy.bottom_fishing_score} / 100`;
+        document.getElementById('bottomBar').style.width = `${cy.bottom_fishing_score}%`;
+        document.getElementById('triggersList').innerHTML = (cy.triggers || []).map(t => `<li>${esc(t)}</li>`).join('');
+      }
+
+      // Events
+      const evs = data.events || [];
+      document.getElementById('eventsTable').innerHTML = evs.length ? evs.map(e => `
+        <tr>
+          <td><span class="badge ${esc(e.verdict)}">${esc(e.verdict || 'N/A')}</span></td>
+          <td class="num"><strong>${e.confidence_score ?? '-'}</strong></td>
+          <td>${e.decision_firewall_pass ? '<span class="pos">✅ 放行</span>' : '<span class="neg">🛑 隔離</span>'}</td>
+          <td>${esc(e.domain)}<br><span class="muted">${esc(e.source_tier)}</span></td>
+          <td>${esc(e.category)}<br><span class="muted">${esc((e.entities || []).join(', ') || '-')}</span></td>
+          <td>
+            <a href="${esc(e.url)}" target="_blank" style="color:#93c5fd;text-decoration:none;font-weight:600;">${esc(e.title)}</a>
+            <div class="muted">${esc(e.reasoning || '')}</div>
+          </td>
+        </tr>`).join('') : '<tr><td colspan="6" class="muted">尚無訊息紀錄，可使用上方「訊息真偽查核台」測試或執行 fetch。</td></tr>';
+
+      // Market
+      const mk = Object.values(data.market || {});
+      document.getElementById('marketTable').innerHTML = mk.length ? mk.map(m => {
+        const gap = m.ma200 ? (((m.price - m.ma200) / m.ma200) * 100).toFixed(1) + '%' : '-';
+        const chgCls = (m.change_pct || 0) >= 0 ? 'pos' : 'neg';
+        const ddCls = (m.drawdown_from_high_pct || 0) <= -20 ? 'neg' : '';
+        return `<tr>
+          <td><strong>${esc(m.symbol)}</strong></td>
+          <td>${m.price}</td>
+          <td class="num ${chgCls}">${m.change_pct ?? '-'}%</td>
+          <td class="num">${gap}</td>
+          <td class="num ${ddCls}">${m.drawdown_from_high_pct ?? '-'}%</td>
+        </tr>`;
+      }).join('') : '<tr><td colspan="5" class="muted">尚無市場報價，請執行 <code>python3 run_radar.py fetch</code>。</td></tr>';
+
+      // Macros
+      const macros = Object.values(data.macros || {});
+      document.getElementById('macroTable').innerHTML = macros.map(m => `
+        <tr>
+          <td><strong>${esc(m.name)}</strong><div class="muted">${esc(m.notes || '')}</div></td>
+          <td class="num"><strong>${m.value}</strong> ${esc(m.unit)}</td>
+          <td class="muted">${esc((m.recorded_at || '').slice(0, 10))}</td>
+        </tr>`).join('');
+
+      // Political Factors & Events
+      const pSel = document.getElementById('polFactor');
+      if (pSel && pSel.options.length === 0 && data.political_factors) {
+        pSel.innerHTML = data.political_factors.map(f => `<option value="${esc(f.factor_key)}">${esc(f.name)}</option>`).join('');
+      }
+      const pols = data.political_events || [];
+      document.getElementById('politicalTable').innerHTML = pols.length ? pols.map(p => `
+        <tr>
+          <td style="white-space:nowrap;">${esc(p.event_date)}</td>
+          <td><span class="badge ${esc(p.verdict || 'UNVERIFIED')}">${esc(p.verdict || 'UNVERIFIED')}</span><br>
+              <span class="muted">${p.decision_firewall_pass ? '✅放行' : '🛑隔離'}</span></td>
+          <td><strong>[${esc(p.policy_type)} / 嚴重度${p.severity}]</strong> <a href="${esc(p.source_url)}" target="_blank" style="color:#93c5fd;text-decoration:none;">${esc(p.title)}</a></td>
+        </tr>`).join('') : '<tr><td colspan="3" class="muted">尚無政治政策紀錄。</td></tr>';
+
+      // CEO Profiles & Decisions
+      const cSel = document.getElementById('ceoKey');
+      if (cSel && cSel.options.length === 0 && data.ceo_profiles) {
+        cSel.innerHTML = data.ceo_profiles.map(c => `<option value="${esc(c.ceo_key)}">${esc(c.name)} (${esc(c.company)})</option>`).join('');
+      }
+      const ceos = data.ceo_decisions || [];
+      document.getElementById('ceoTable').innerHTML = ceos.length ? ceos.map(c => `
+        <tr>
+          <td style="white-space:nowrap;">${esc(c.decision_date)}</td>
+          <td><span class="badge ${esc(c.verdict || 'UNVERIFIED')}">${esc(c.verdict || 'UNVERIFIED')}</span><br>
+              <span class="muted">${c.decision_firewall_pass ? '✅放行' : '🛑隔離'}</span></td>
+          <td><strong>${esc(c.ceo_name)} (${esc(c.company)})</strong><br>
+              <a href="${esc(c.source_url)}" target="_blank" style="color:#93c5fd;text-decoration:none;">[${esc(c.decision_type)}] ${esc(c.title)}</a></td>
+        </tr>`).join('') : '<tr><td colspan="3" class="muted">尚無 CEO 決策紀錄。</td></tr>';
+
+      // Academy (Gamified Learning)
+      const ac = data.academy;
+      if (!ac) {
+        document.getElementById('academyRankDesc').innerHTML =
+          '<span class="neg">⚠️ 偵測到後端伺服器仍為更新前的舊程序，請在終端機按 Ctrl+C 停止，重新執行 <code>python3 run_radar.py serve --port 8789</code> 後重新整理網頁！</span>';
+        const warnHtml = '<div class="quest-item"><strong class="neg">後端伺服器尚未重啟</strong><div class="muted" style="margin-top:4px;">請重啟 <code>python3 run_radar.py serve --port 8789</code> 後按重新整理（Cmd+R），即可載入任務、百科與實戰測驗。</div></div>';
+        document.getElementById('tab-quests').innerHTML = warnHtml;
+        document.getElementById('tab-guides').innerHTML = warnHtml;
+        document.getElementById('tab-quizzes').innerHTML = warnHtml;
+      } else {
+        document.getElementById('academyLevel').textContent = ac.level_name;
+        document.getElementById('academyRankDesc').textContent = `${ac.level_desc}（已解鎖 ${ac.completed_count}/${ac.total_items} 項實戰技能）`;
+        const xpTarget = ac.next_level_xp > ac.current_level_min_xp ? ac.next_level_xp : Math.max(ac.total_xp, 700);
+        const pct = Math.min(100, Math.round((ac.total_xp / xpTarget) * 100));
+        document.getElementById('academyXpText').textContent = `${ac.total_xp} / ${xpTarget} XP`;
+        document.getElementById('academyXpBar').style.width = `${pct}%`;
+
+        document.getElementById('tab-quests').innerHTML = ac.quests.map(q => `
+          <div class="quest-item ${q.completed ? 'done' : ''}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div>
+                <span class="badge ${q.completed ? 'PASS' : 'DEGRADED'}">${esc(q.cadence)}</span>
+                <strong style="margin-left:6px;">${esc(q.title)}</strong>
+                <span class="muted" style="margin-left:6px;">(+${q.xp} XP)</span>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                ${q.url ? `<a href="${esc(q.url)}" target="_blank" style="color:#93c5fd;font-size:0.84rem;text-decoration:none;">🔗 前往查資料</a>` : ''}
+                <button class="${q.completed ? 'secondary' : ''}" onclick="completeAcademy('QUEST', '${esc(q.key)}')">
+                  ${q.completed ? '✅ 已完成' : '完成領 XP'}
+                </button>
+              </div>
+            </div>
+            <div class="muted" style="margin-top:6px;"><strong>去哪找：</strong>${esc(q.where)}</div>
+            <div style="font-size:0.86rem;margin-top:3px;"><strong>怎麼檢查：</strong>${esc(q.how)}</div>
+          </div>`).join('');
+
+        document.getElementById('tab-guides').innerHTML = ac.guides.map(g => `
+          <div class="guide-item ${g.completed ? 'done' : ''}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div>
+                <span class="badge ${g.completed ? 'PASS' : 'DEGRADED'}">${esc(g.category)}</span>
+                <strong style="margin-left:6px;">${esc(g.title)}</strong>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                ${g.url ? `<a href="${esc(g.url)}" target="_blank" style="color:#93c5fd;font-size:0.84rem;text-decoration:none;">🔗 官方來源</a>` : ''}
+                <button class="${g.completed ? 'secondary' : ''}" onclick="completeAcademy('GUIDE', '${esc(g.key)}')">
+                  ${g.completed ? '✅ 已學會' : `我學會了 (+${g.xp} XP)`}
+                </button>
+              </div>
+            </div>
+            <div class="guide-grid">
+              <div class="guide-box"><strong>📌 這是什麼？</strong><br>${esc(g.what)}</div>
+              <div class="guide-box"><strong>🔍 去哪裡找？</strong><br>${esc(g.where)}</div>
+              <div class="guide-box"><strong>🚦 怎麼讀（紅黃綠燈）？</strong><br>${esc(g.how_to_read)}</div>
+              <div class="guide-box"><strong>💡 代表什麼意義？</strong><br>${esc(g.why_it_matters)}</div>
+            </div>
+          </div>`).join('');
+
+        document.getElementById('tab-quizzes').innerHTML = ac.quizzes.map(qz => `
+          <div class="quiz-item ${qz.completed ? 'done' : ''}">
+            <div>
+              <span class="badge ${qz.completed ? 'PASS' : 'DEGRADED'}">${qz.completed ? '✅ 已通關' : `實戰測驗 +${qz.xp} XP`}</span>
+              <strong style="margin-left:6px;">${esc(qz.title)}</strong>
+            </div>
+            <p style="margin:8px 0;font-size:0.89rem;">${esc(qz.scenario)}</p>
+            <div>
+              ${qz.options.map((opt, idx) => `
+                <button class="quiz-opt" onclick="answerQuiz('${esc(qz.key)}', ${idx})">${String.fromCharCode(65 + idx)}. ${esc(opt)}</button>
+              `).join('')}
+            </div>
+            <div id="qf-${esc(qz.key)}" class="quiz-feedback"></div>
+          </div>`).join('');
+      }
+
+      // Quick Company Pills
+      const pills = document.getElementById('companyQuickPills');
+      if (pills && pills.children.length === 0 && data.entity_directory) {
+        pills.innerHTML = data.entity_directory.slice(0, 12).map(ent => `
+          <button type="button" class="secondary" style="padding:5px 10px;font-size:0.8rem;" onclick="loadCompany('${esc(ent.key)}')">
+            ${esc(ent.name)}
+          </button>`).join('');
+      }
+
+      // Pre-Ingestion Audit Logs
+      const audits = data.ingestion_audits || [];
+      document.getElementById('auditTable').innerHTML = audits.length ? audits.map(a => `
+        <tr>
+          <td style="white-space:nowrap;" class="muted">${esc((a.checked_at || '').replace('T', ' ').slice(0, 19))}</td>
+          <td>${esc(a.data_type)}</td>
+          <td><strong>${esc(a.item_key)}</strong></td>
+          <td><span class="badge ${a.status === 'ACCEPTED' ? 'PASS' : 'FAIL'}">${esc(a.status)}</span></td>
+          <td class="muted">${esc(a.reason)}</td>
+        </tr>`).join('') : '<tr><td colspan="5" class="muted">尚無入庫核對紀錄，點擊右上角「📡 立即抓取並核對入庫」或執行每日排程後將顯示於此。</td></tr>';
+
+      // Journal
+      const journals = data.journal || [];
+      document.getElementById('journalTable').innerHTML = journals.map(j => `
+        <tr>
+          <td style="white-space:nowrap;">${esc(j.entry_date)}</td>
+          <td><span class="badge DEGRADED">${esc(j.entry_type)}</span></td>
+          <td><strong>${esc(j.title)}</strong><div class="muted">${esc(j.content)}</div></td>
+        </tr>`).join('');
+    }
+
+    async function submitFactCheck(e) {
+      e.preventDefault();
+      const body = {
+        title: document.getElementById('fcTitle').value,
+        url: document.getElementById('fcUrl').value,
+        summary: document.getElementById('fcSummary').value,
+      };
+      const res = await api('/api/fact-check', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(body),
+      });
+      const box = document.getElementById('fcResult');
+      box.style.display = 'block';
+      box.innerHTML = `
+        <div><strong>查核判定：</strong><span class="badge ${esc(res.verdict)}">${esc(res.verdict)}</span>
+        　<strong>信心分數：</strong>${res.confidence_score}/100
+        　<strong>決策隔離牆：</strong>${res.decision_firewall_pass ? '<span class="pos">✅ 允許影響評分</span>' : '<span class="neg">🛑 已隔離，禁止影響決策</span>'}</div>
+        <div class="muted" style="margin-top:6px;">偵測實體：${esc((res.entities || []).join(', ') || '無')}｜分類：${esc(res.category)}｜方向：${esc(res.sentiment)}</div>
+        <div style="margin-top:6px;">${esc(res.reasoning)}</div>`;
+      document.getElementById('fcTitle').value = '';
+      document.getElementById('fcUrl').value = '';
+      document.getElementById('fcSummary').value = '';
+      await loadDashboard();
+    }
+
+    async function searchCompany(e) {
+      e.preventDefault();
+      const q = document.getElementById('companySearchInput').value.trim();
+      if (q) await loadCompany(q);
+    }
+
+    async function loadCompany(q) {
+      document.getElementById('companySearchInput').value = q;
+      const d = await api('/api/company?q=' + encodeURIComponent(q));
+      const box = document.getElementById('companyDossierBox');
+      box.style.display = 'block';
+      if (!d.found) {
+        box.innerHTML = `<div class="neg">${esc(d.message)}</div>`;
+        return;
+      }
+      const ent = d.entity;
+      const m = d.market_snapshot;
+      const supHtml = (d.suppliers || []).length ? d.suppliers.map(s => `
+        <li><strong>${esc(s.supplier_name)}</strong> → ${esc(s.component)} <span class="badge DEGRADED">${esc(s.criticality)}</span>
+        <div class="muted">${esc(s.notes || '')}</div></li>`).join('') : '<li class="muted">尚無上游供應商紀錄</li>';
+
+      const cusHtml = (d.customers || []).length ? d.customers.map(c => `
+        <li><strong>${esc(c.customer_name)}</strong> ← ${esc(c.component)} <span class="badge HEALTHY">${esc(c.criticality)}</span>
+        <div class="muted">${esc(c.notes || '')}</div></li>`).join('') : '<li class="muted">尚無下游客戶紀錄</li>';
+
+      const ctHtml = (d.contracts || []).length ? d.contracts.map(ct => `
+        <div style="background:#121b2e;border:1px solid #1e2c47;border-radius:8px;padding:10px 12px;margin-top:8px;">
+          <div>
+            <span class="badge PASS">效期：${esc(ct.start_year || '?')} → ${esc(ct.end_year)}</span>
+            <span class="badge DEGRADED" style="margin-left:4px;">${esc(ct.verification_status)}</span>
+            <strong style="margin-left:6px;">${esc(ct.party_a_name)} × ${esc(ct.party_b_name)}｜${esc(ct.contract_title)}</strong>
+          </div>
+          <div class="muted" style="margin-top:4px;">估計規模：${esc(ct.estimated_value)}｜<a href="${esc(ct.source_url)}" target="_blank" style="color:#93c5fd;">來源連結</a></div>
+          <div style="font-size:0.86rem;margin-top:4px;">${esc(ct.contract_scope)}</div>
+          ${ct.notes ? `<div class="muted" style="margin-top:3px;">💡 ${esc(ct.notes)}</div>` : ''}
+        </div>`).join('') : '<div class="muted">尚無已知合約紀錄</div>';
+
+      const evHtml = (d.related_events || []).length ? d.related_events.slice(0, 6).map(ev => `
+        <li><span class="badge ${esc(ev.verdict || 'UNVERIFIED')}">${esc(ev.verdict || 'UNVERIFIED')}</span>
+        <a href="${esc(ev.url)}" target="_blank" style="color:#93c5fd;margin-left:4px;">${esc(ev.title)}</a></li>`).join('') : '<li class="muted">尚無相關收錄新聞</li>';
+
+      box.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--border);padding-bottom:10px;margin-bottom:12px;">
+          <div>
+            <h3 style="margin:0;font-size:1.15rem;">${esc(ent.name)} <span class="muted">(${esc(ent.symbol)}｜${esc(ent.country)})</span></h3>
+            <div class="muted">${esc(ent.role)}</div>
+          </div>
+          <div class="muted">${m ? `📊 現價：<strong>${m.price}</strong>｜200MA：${m.ma200 ?? '-'}｜距52週高點：${m.drawdown_from_high_pct ?? '-'}%` : '尚未抓取最新報價'}</div>
+        </div>
+        <div class="grid-2">
+          <div><strong>⬆️ 上游供應商（誰供貨給它）</strong><ul class="triggers">${supHtml}</ul></div>
+          <div><strong>⬇️ 下游客戶（誰買它的晶片／服務）</strong><ul class="triggers">${cusHtml}</ul></div>
+        </div>
+        <div style="margin-top:14px;"><strong>📜 已簽重大合約與到期年份（簽到幾年）</strong>${ctHtml}</div>
+        <div style="margin-top:14px;"><strong>📰 相關收錄新聞（含已證實與隔離學習紀錄）</strong><ul class="triggers">${evHtml}</ul></div>
+      `;
+    }
+
+    async function runDailyPipeline(btn) {
+      const oldText = btn ? btn.textContent : '';
+      if (btn) { btn.disabled = true; btn.textContent = '⏳ 抓取與核對中...'; }
+      try {
+        await api('/api/run-daily', { method: 'POST' });
+        await loadDashboard();
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = oldText; }
+      }
+    }
+
+    async function runSelfCheck() {
+      await api('/api/self-check', { method: 'POST' });
+      await loadDashboard();
+    }
+
+    async function runAssess() {
+      await api('/api/assess', { method: 'POST' });
+      await loadDashboard();
+    }
+
+    async function updateMacro(e) {
+      e.preventDefault();
+      const key = document.getElementById('macroKey').value;
+      const val = parseFloat(document.getElementById('macroVal').value);
+      const notes = document.getElementById('macroNotes').value;
+      await api('/api/macro', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ indicator_key: key, value: val, notes }),
+      });
+      document.getElementById('macroVal').value = '';
+      document.getElementById('macroNotes').value = '';
+      await runAssess();
+    }
+
+    async function submitPolitical(e) {
+      e.preventDefault();
+      await api('/api/political-event', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          factor_key: document.getElementById('polFactor').value,
+          policy_type: document.getElementById('polType').value,
+          impact_direction: document.getElementById('polImpact').value,
+          severity: parseInt(document.getElementById('polSeverity').value, 10),
+          title: document.getElementById('polTitle').value,
+          source_url: document.getElementById('polUrl').value,
+        }),
+      });
+      document.getElementById('polTitle').value = '';
+      document.getElementById('polUrl').value = '';
+      await runAssess();
+    }
+
+    async function submitCeo(e) {
+      e.preventDefault();
+      await api('/api/ceo-decision', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          ceo_key: document.getElementById('ceoKey').value,
+          decision_type: document.getElementById('ceoType').value,
+          impact_direction: document.getElementById('ceoImpact').value,
+          title: document.getElementById('ceoTitle').value,
+          source_url: document.getElementById('ceoUrl').value,
+        }),
+      });
+      document.getElementById('ceoTitle').value = '';
+      document.getElementById('ceoUrl').value = '';
+      await runAssess();
+    }
+
+    function switchTab(name, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + name).classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    async function completeAcademy(itemType, itemKey) {
+      const res = await api('/api/academy/complete', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ item_type: itemType, item_key: itemKey }),
+      });
+      document.getElementById('academyToast').textContent = res.message || '';
+      await loadDashboard();
+    }
+
+    async function answerQuiz(itemKey, idx) {
+      const res = await api('/api/academy/complete', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ item_type: 'QUIZ', item_key: itemKey, selected_index: idx }),
+      });
+      document.getElementById('academyToast').textContent = res.message || '';
+      await loadDashboard();
+      const box = document.getElementById('qf-' + itemKey);
+      if (box) {
+        box.style.display = 'block';
+        box.style.background = res.correct ? 'rgba(34,197,94,0.16)' : 'rgba(239,68,68,0.16)';
+        box.style.border = res.correct ? '1px solid rgba(34,197,94,0.45)' : '1px solid rgba(239,68,68,0.45)';
+        box.innerHTML = `<strong>${esc(res.message)}</strong><div style="margin-top:4px;">${esc(res.explanation)}</div>`;
+      }
+    }
+
+    async function addJournal(e) {
+      e.preventDefault();
+      await api('/api/journal', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          entry_type: document.getElementById('jType').value,
+          title: document.getElementById('jTitle').value,
+          content: document.getElementById('jContent').value,
+        }),
+      });
+      document.getElementById('jTitle').value = '';
+      document.getElementById('jContent').value = '';
+      await loadDashboard();
+    }
+
+    loadDashboard().catch(err => {
+      document.getElementById('academyRankDesc').innerHTML =
+        `<span class="neg">⚠️ 儀表板載入發生錯誤：${esc(err.message || err)}（請重新啟動伺服器後整理網頁）</span>`;
+    });
+  </script>
+</body>
+</html>

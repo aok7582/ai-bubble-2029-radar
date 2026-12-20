@@ -1,0 +1,1787 @@
+{
+  "exported_at": "2026-12-20T07:03:03+00:00",
+  "dossiers": {
+    "SK_HYNIX": {
+      "found": true,
+      "entity": {
+        "key": "SK_HYNIX",
+        "name": "SK 海力士 (SK Hynix)",
+        "symbol": "000660.KS",
+        "country": "韓國",
+        "role": "全球 HBM 高頻寬記憶體絕對龍頭（AI GPU/ASIC 必備咽喉）",
+        "aliases": [
+          "sk hynix",
+          "hynix",
+          "海力士",
+          "海力克",
+          "sk海力士",
+          "000660",
+          "000660.ks",
+          "hbm"
+        ]
+      },
+      "market_snapshot": {
+        "id": 14,
+        "symbol": "000660.KS",
+        "as_of": "2026-12-18T06:30:29+00:00",
+        "price": 1225000.0,
+        "prev_close": 1224000.0,
+        "change_pct": 0.08,
+        "ma50": 1254160.0,
+        "ma200": 1558570.0,
+        "high_52w": 2919000.0,
+        "drawdown_from_high_pct": -58.03,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:35+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 4,
+          "supplier_key": "ADVANTEST",
+          "supplier_name": "Advantest 愛德萬 (6857.T)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "HBM 高速記憶體測試機台",
+          "criticality": "CORE",
+          "notes": "HBM 堆疊良率檢測關鍵設備"
+        },
+        {
+          "id": 5,
+          "supplier_key": "TEL",
+          "supplier_name": "Tokyo Electron 東京威力科創 (8035.T)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "蝕刻與沉積設備",
+          "criticality": "CORE",
+          "notes": "TSV 矽穿孔與晶圓製程核心設備"
+        },
+        {
+          "id": 3,
+          "supplier_key": "ASML",
+          "supplier_name": "ASML 艾司摩爾 (ASML)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "EUV 極紫外光刻機（先進 DRAM 製程）",
+          "criticality": "MONOPOLY",
+          "notes": "1b/1c nm 先進 DRAM 與 HBM 裸晶製造必備"
+        },
+        {
+          "id": 2,
+          "supplier_key": "TSM",
+          "supplier_name": "TSMC 台積電 (TSM)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "HBM4 邏輯基底晶片 (Base Die) 代工與 CoWoS 整合",
+          "criticality": "MONOPOLY",
+          "notes": "進入 HBM4 世代，基底晶片改採台積電先進邏輯製程代工"
+        },
+        {
+          "id": 1,
+          "supplier_key": "HANMI_SEMI",
+          "supplier_name": "韓美半導體 (042700.KS)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "HBM 關鍵堆疊設備 TC Bonder",
+          "criticality": "MONOPOLY",
+          "notes": "HBM3E/HBM4 12層與16層堆疊核心設備，SK 海力士擴產必備"
+        }
+      ],
+      "customers": [
+        {
+          "id": 8,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "GOOGL",
+          "customer_name": "Alphabet 谷歌 (GOOGL)",
+          "component": "HBM3E / HBM4（用於 Google TPU）",
+          "criticality": "CORE",
+          "notes": "透過博通與谷歌合作供應 TPU 所需高頻寬記憶體"
+        },
+        {
+          "id": 9,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "AMZN",
+          "customer_name": "Amazon 亞馬遜 (AMZN)",
+          "component": "HBM 與雲端 eSSD（用於 AWS Trainium）",
+          "criticality": "CORE",
+          "notes": "AWS 自研 AI 訓練晶片與雲端機房記憶體供應"
+        },
+        {
+          "id": 10,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "AVGO",
+          "customer_name": "Broadcom 博通 (AVGO)",
+          "component": "客製化 AI ASIC 配套 HBM",
+          "criticality": "CORE",
+          "notes": "配合博通為美系雲端巨頭設計之客製化 AI 晶片"
+        },
+        {
+          "id": 7,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "高階 HBM 與企業級 AI 伺服器 DRAM / eSSD",
+          "criticality": "CORE",
+          "notes": "用於 Azure AI 資料中心與自研 Maia 晶片"
+        },
+        {
+          "id": 6,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "NVDA",
+          "customer_name": "Nvidia 英偉達 (NVDA)",
+          "component": "HBM3 / HBM3E / HBM4（用於 Hopper / Blackwell / Vera Rubin）",
+          "criticality": "MONOPOLY",
+          "notes": "最大核心客戶，長期綁定旗艦 GPU 算力路線圖"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 1,
+          "party_a_key": "SK_HYNIX",
+          "party_a_name": "SK 海力士 (000660.KS)",
+          "party_b_key": "NVDA",
+          "party_b_name": "Nvidia 英偉達 (NVDA)",
+          "contract_title": "HBM3E / HBM4 跨世代長約與 Vera Rubin 產能鎖定協議 (LTA)",
+          "contract_scope": "SK 海力士與 Nvidia 擴大多年期技術與供貨合作，將 HBM4 產能深度綁定至 Nvidia Vera Rubin 平台；SK 海力士公開指出其高階 DRAM/HBM 產能已獲多年期預訂覆蓋至 2028–2029 年。",
+          "start_year": "2024",
+          "end_year": "2028-2029",
+          "estimated_value": "數百億美元級別（多年期產能預付與 LTA）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.reuters.com/technology/",
+          "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        },
+        {
+          "id": 2,
+          "party_a_key": "SK_HYNIX",
+          "party_a_name": "SK 海力士 (000660.KS)",
+          "party_b_key": "TSM",
+          "party_b_name": "TSMC 台積電 (TSM)",
+          "contract_title": "HBM4 邏輯基底晶片 (Base Die) 與先進封裝技術聯盟 MOU",
+          "contract_scope": "雙方合作開發 HBM4，由台積電以先進邏輯製程代工 HBM4 基底晶片並整合 CoWoS 封裝。",
+          "start_year": "2024",
+          "end_year": "2028+",
+          "estimated_value": "戰略聯盟（隨 HBM4 出貨量計價）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://news.skhynix.com/",
+          "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        },
+        {
+          "id": 3,
+          "party_a_key": "HANMI_SEMI",
+          "party_a_name": "韓美半導體 (042700.KS)",
+          "party_b_key": "SK_HYNIX",
+          "party_b_name": "SK 海力士 (000660.KS)",
+          "contract_title": "HBM 製造用 Dual TC Bonder 設備連續採購合約",
+          "contract_scope": "持續供應 HBM3E / HBM4 產線擴充所需之高階熱壓鍵合機台。",
+          "start_year": "2023",
+          "end_year": "2027+",
+          "estimated_value": "累計逾數千億韓元（逐季公告新訂單）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.reuters.com/technology/",
+          "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "NVDA": {
+      "found": true,
+      "entity": {
+        "key": "NVDA",
+        "name": "Nvidia 英偉達 (輝達)",
+        "symbol": "NVDA",
+        "country": "美國",
+        "role": "全球 AI 算力晶片與 CUDA 生態絕對霸主",
+        "aliases": [
+          "nvidia",
+          "nvda",
+          "英偉達",
+          "英伟达",
+          "輝達",
+          "黄仁勋",
+          "黃仁勳"
+        ]
+      },
+      "market_snapshot": {
+        "id": 5,
+        "symbol": "NVDA",
+        "as_of": "2026-12-18T21:00:01+00:00",
+        "price": 141.22,
+        "prev_close": 137.77,
+        "change_pct": 2.5,
+        "ma50": 174.14,
+        "ma200": 198.93,
+        "high_52w": 239.24,
+        "drawdown_from_high_pct": -40.97,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:32+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 12,
+          "supplier_key": "FOXCONN",
+          "supplier_name": "鴻海 (2317.TW)",
+          "customer_key": "NVDA",
+          "customer_name": "Nvidia 英偉達 (NVDA)",
+          "component": "GB200 / Blackwell / Rubin AI 伺服器機櫃組裝",
+          "criticality": "CORE",
+          "notes": "台灣硬體出貨先行指標"
+        },
+        {
+          "id": 6,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "NVDA",
+          "customer_name": "Nvidia 英偉達 (NVDA)",
+          "component": "HBM3 / HBM3E / HBM4（用於 Hopper / Blackwell / Vera Rubin）",
+          "criticality": "MONOPOLY",
+          "notes": "最大核心客戶，長期綁定旗艦 GPU 算力路線圖"
+        },
+        {
+          "id": 11,
+          "supplier_key": "TSM",
+          "supplier_name": "TSMC 台積電 (TSM)",
+          "customer_key": "NVDA",
+          "customer_name": "Nvidia 英偉達 (NVDA)",
+          "component": "先進製程晶圓代工 (4nm/3nm) 與 CoWoS 封裝",
+          "criticality": "MONOPOLY",
+          "notes": "GPU 出貨量最終物理瓶頸"
+        }
+      ],
+      "customers": [
+        {
+          "id": 14,
+          "supplier_key": "NVDA",
+          "supplier_name": "Nvidia 英偉達 (NVDA)",
+          "customer_key": "CRWV",
+          "customer_name": "CoreWeave (CRWV)",
+          "component": "GPU 算力採購＋股權策略投資",
+          "criticality": "CORE",
+          "notes": "Neocloud 高槓桿算力循環核心節點"
+        },
+        {
+          "id": 13,
+          "supplier_key": "NVDA",
+          "supplier_name": "Nvidia 英偉達 (NVDA)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "AI GPU 算力叢集",
+          "criticality": "CORE",
+          "notes": "最大雲端採購方之一"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 1,
+          "party_a_key": "SK_HYNIX",
+          "party_a_name": "SK 海力士 (000660.KS)",
+          "party_b_key": "NVDA",
+          "party_b_name": "Nvidia 英偉達 (NVDA)",
+          "contract_title": "HBM3E / HBM4 跨世代長約與 Vera Rubin 產能鎖定協議 (LTA)",
+          "contract_scope": "SK 海力士與 Nvidia 擴大多年期技術與供貨合作，將 HBM4 產能深度綁定至 Nvidia Vera Rubin 平台；SK 海力士公開指出其高階 DRAM/HBM 產能已獲多年期預訂覆蓋至 2028–2029 年。",
+          "start_year": "2024",
+          "end_year": "2028-2029",
+          "estimated_value": "數百億美元級別（多年期產能預付與 LTA）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.reuters.com/technology/",
+          "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 7,
+          "content_hash": "72db3ba7f3319d6515587063",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T21:38:05+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 9,
+          "content_hash": "c1b2570ad4fdc1b5b91c1720",
+          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+          "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "POLITICS_POLICY",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T13:49:13+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 12,
+          "content_hash": "bc0669e65da50b77aac9d873",
+          "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+          "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+          "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "CEO_DECISION",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T13:24:32+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 60,
+          "independent_source_count": 2,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "JENSEN_HUANG",
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 18,
+          "content_hash": "b2afd141b263c4618b385d0c",
+          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+          "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T21:15:30+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 48,
+          "content_hash": "e36e423455bf0a3bbb198429",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "CEO_DECISION",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T20:52:29+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 60,
+          "independent_source_count": 2,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "JENSEN_HUANG",
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 26,
+          "content_hash": "0696a37913f5ed03590ee303",
+          "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+          "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "POLITICS_POLICY",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T18:54:19+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 55,
+          "content_hash": "22770f9ec245408f04abbb06",
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T17:42:57+00:00",
+          "ingested_at": "2026-12-19T20:45:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 28,
+          "content_hash": "0660119814d6805d44262171",
+          "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+          "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T12:40:35+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 27,
+          "content_hash": "51038c3256aad3b2a07f2ec7",
+          "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+          "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+          "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "CEO_DECISION",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T10:30:01+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 60,
+          "independent_source_count": 2,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "JENSEN_HUANG",
+            "NVDA",
+            "TRUMP"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "TSM": {
+      "found": true,
+      "entity": {
+        "key": "TSM",
+        "name": "TSMC 台積電",
+        "symbol": "TSM",
+        "country": "台灣",
+        "role": "全球先進製程晶圓代工與 CoWoS 先進封裝壟斷龍頭",
+        "aliases": [
+          "tsmc",
+          "tsm",
+          "台積電",
+          "台积电",
+          "2330",
+          "2330.tw"
+        ]
+      },
+      "market_snapshot": {
+        "id": 6,
+        "symbol": "TSM",
+        "as_of": "2026-12-18T21:00:02+00:00",
+        "price": 355.06,
+        "prev_close": 357.07,
+        "change_pct": -0.56,
+        "ma50": 383.4,
+        "ma200": 401.85,
+        "high_52w": 485.8,
+        "drawdown_from_high_pct": -26.91,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:33+00:00"
+      },
+      "suppliers": [],
+      "customers": [
+        {
+          "id": 11,
+          "supplier_key": "TSM",
+          "supplier_name": "TSMC 台積電 (TSM)",
+          "customer_key": "NVDA",
+          "customer_name": "Nvidia 英偉達 (NVDA)",
+          "component": "先進製程晶圓代工 (4nm/3nm) 與 CoWoS 封裝",
+          "criticality": "MONOPOLY",
+          "notes": "GPU 出貨量最終物理瓶頸"
+        },
+        {
+          "id": 2,
+          "supplier_key": "TSM",
+          "supplier_name": "TSMC 台積電 (TSM)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "HBM4 邏輯基底晶片 (Base Die) 代工與 CoWoS 整合",
+          "criticality": "MONOPOLY",
+          "notes": "進入 HBM4 世代，基底晶片改採台積電先進邏輯製程代工"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 2,
+          "party_a_key": "SK_HYNIX",
+          "party_a_name": "SK 海力士 (000660.KS)",
+          "party_b_key": "TSM",
+          "party_b_name": "TSMC 台積電 (TSM)",
+          "contract_title": "HBM4 邏輯基底晶片 (Base Die) 與先進封裝技術聯盟 MOU",
+          "contract_scope": "雙方合作開發 HBM4，由台積電以先進邏輯製程代工 HBM4 基底晶片並整合 CoWoS 封裝。",
+          "start_year": "2024",
+          "end_year": "2028+",
+          "estimated_value": "戰略聯盟（隨 HBM4 出貨量計價）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://news.skhynix.com/",
+          "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "HANMI_SEMI": {
+      "found": true,
+      "entity": {
+        "key": "HANMI_SEMI",
+        "name": "韓美半導體 (Hanmi Semiconductor)",
+        "symbol": "042700.KS",
+        "country": "韓國",
+        "role": "HBM 關鍵堆疊設備 TC Bonder 龍頭供應商",
+        "aliases": [
+          "hanmi",
+          "韓美半導體",
+          "韩美半导体",
+          "042700",
+          "042700.ks",
+          "tc bonder"
+        ]
+      },
+      "market_snapshot": {
+        "id": 16,
+        "symbol": "042700.KS",
+        "as_of": "2026-12-18T06:30:28+00:00",
+        "price": 177800.0,
+        "prev_close": 179600.0,
+        "change_pct": -1.0,
+        "ma50": 179764.0,
+        "ma200": 247369.5,
+        "high_52w": 409500.0,
+        "drawdown_from_high_pct": -56.58,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:35+00:00"
+      },
+      "suppliers": [],
+      "customers": [
+        {
+          "id": 1,
+          "supplier_key": "HANMI_SEMI",
+          "supplier_name": "韓美半導體 (042700.KS)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "HBM 關鍵堆疊設備 TC Bonder",
+          "criticality": "MONOPOLY",
+          "notes": "HBM3E/HBM4 12層與16層堆疊核心設備，SK 海力士擴產必備"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 3,
+          "party_a_key": "HANMI_SEMI",
+          "party_a_name": "韓美半導體 (042700.KS)",
+          "party_b_key": "SK_HYNIX",
+          "party_b_name": "SK 海力士 (000660.KS)",
+          "contract_title": "HBM 製造用 Dual TC Bonder 設備連續採購合約",
+          "contract_scope": "持續供應 HBM3E / HBM4 產線擴充所需之高階熱壓鍵合機台。",
+          "start_year": "2023",
+          "end_year": "2027+",
+          "estimated_value": "累計逾數千億韓元（逐季公告新訂單）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.reuters.com/technology/",
+          "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "SAMSUNG": {
+      "found": true,
+      "entity": {
+        "key": "SAMSUNG",
+        "name": "三星電子 (Samsung Electronics)",
+        "symbol": "005930.KS",
+        "country": "韓國",
+        "role": "全球記憶體與晶圓代工巨頭（HBM 擴產與價格戰關鍵變數）",
+        "aliases": [
+          "samsung",
+          "三星",
+          "三星電子",
+          "005930",
+          "005930.ks"
+        ]
+      },
+      "market_snapshot": {
+        "id": 15,
+        "symbol": "005930.KS",
+        "as_of": "2026-12-18T06:30:26+00:00",
+        "price": 178100.0,
+        "prev_close": 179000.0,
+        "change_pct": -0.5,
+        "ma50": 200770.0,
+        "ma200": 242382.25,
+        "high_52w": 362500.0,
+        "drawdown_from_high_pct": -50.87,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:35+00:00"
+      },
+      "suppliers": [],
+      "customers": [],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 30,
+          "content_hash": "24547adaf2cf5caf7a5df979",
+          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+          "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T15:11:08+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "KOREA_MACRO",
+            "SAMSUNG"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "MSFT": {
+      "found": true,
+      "entity": {
+        "key": "MSFT",
+        "name": "Microsoft 微軟",
+        "symbol": "MSFT",
+        "country": "美國",
+        "role": "Azure 雲端巨頭 / OpenAI 核心盟友 / 企業 Agent 閉環領袖",
+        "aliases": [
+          "microsoft",
+          "msft",
+          "微軟",
+          "微软",
+          "azure"
+        ]
+      },
+      "market_snapshot": {
+        "id": 19,
+        "symbol": "MSFT",
+        "as_of": "2026-12-18T21:00:01+00:00",
+        "price": 452.15,
+        "prev_close": 439.2,
+        "change_pct": 2.95,
+        "ma50": 501.83,
+        "ma200": 449.39,
+        "high_52w": 555.8,
+        "drawdown_from_high_pct": -18.65,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:36+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 15,
+          "supplier_key": "CEG",
+          "supplier_name": "Constellation Energy (CEG)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "835MW 無碳核能基載電力（Crane 核電廠）",
+          "criticality": "CORE",
+          "notes": "美國 AI 核電長約指標"
+        },
+        {
+          "id": 17,
+          "supplier_key": "CRWV",
+          "supplier_name": "CoreWeave (CRWV)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "雲端 GPU 算力承租",
+          "criticality": "CORE",
+          "notes": "微軟為 CoreWeave 最大客戶之一，若縮減租約將直接衝擊 Neocloud"
+        },
+        {
+          "id": 18,
+          "supplier_key": "KOREA_POWER",
+          "supplier_name": "HD 現代電氣 (267260.KS)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft / 美國電力公司",
+          "component": "超高壓變壓器與資料中心電力設備",
+          "criticality": "CORE",
+          "notes": "反映美國資料中心實際電網擴建交期"
+        },
+        {
+          "id": 13,
+          "supplier_key": "NVDA",
+          "supplier_name": "Nvidia 英偉達 (NVDA)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "AI GPU 算力叢集",
+          "criticality": "CORE",
+          "notes": "最大雲端採購方之一"
+        },
+        {
+          "id": 7,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "高階 HBM 與企業級 AI 伺服器 DRAM / eSSD",
+          "criticality": "CORE",
+          "notes": "用於 Azure AI 資料中心與自研 Maia 晶片"
+        }
+      ],
+      "customers": [],
+      "contracts": [
+        {
+          "id": 4,
+          "party_a_key": "CEG",
+          "party_a_name": "Constellation Energy (CEG)",
+          "party_b_key": "MSFT",
+          "party_b_name": "Microsoft 微軟 (MSFT)",
+          "contract_title": "三哩島核電一號機 (Crane Clean Energy Center) 20 年購電協議 (PPA)",
+          "contract_scope": "重啟賓州 835MW 核電機組，專供微軟 AI 資料中心無碳基載電力（預計 2027 年重啟供電）。",
+          "start_year": "2027",
+          "end_year": "2047",
+          "estimated_value": "約 160 億美元級別（20 年期 PPA）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.constellationenergy.com/",
+          "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        },
+        {
+          "id": 6,
+          "party_a_key": "KOREA_POWER",
+          "party_a_name": "HD 現代電氣 (267260.KS)",
+          "party_b_key": "MSFT",
+          "party_b_name": "北美電力公用事業與資料中心客戶",
+          "contract_title": "北美超高壓變壓器與配電設備長期在手訂單 (Backlog)",
+          "contract_scope": "供應美國電網升級與 AI 資料中心變電站所需之超高壓變壓器，交期排至 2028–2029。",
+          "start_year": "2024",
+          "end_year": "2028-2029",
+          "estimated_value": "數十億美元級別在手訂單",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.reuters.com/",
+          "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 5,
+          "content_hash": "af534d4acca2d4ffb4c19f09",
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "CRASH_RISK",
+          "published_at": "2026-12-18T19:58:58+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "MSFT"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 31,
+          "content_hash": "71983efda48b33f43b27b4cd",
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "POLITICS_POLICY",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T01:22:57+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "AMZN",
+            "MSFT",
+            "TRUMP"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "GOOGL": {
+      "found": true,
+      "entity": {
+        "key": "GOOGL",
+        "name": "Alphabet 谷歌 (Google)",
+        "symbol": "GOOGL",
+        "country": "美國",
+        "role": "全棧 TPU + Gemini 大模型 + 搜尋入口 + Waymo 自動駕駛",
+        "aliases": [
+          "google",
+          "alphabet",
+          "googl",
+          "谷歌",
+          "waymo",
+          "gemini"
+        ]
+      },
+      "market_snapshot": {
+        "id": 20,
+        "symbol": "GOOGL",
+        "as_of": "2026-12-18T21:00:02+00:00",
+        "price": 282.49,
+        "prev_close": 279.92,
+        "change_pct": 0.92,
+        "ma50": 297.49,
+        "ma200": 334.19,
+        "high_52w": 402.62,
+        "drawdown_from_high_pct": -29.84,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:36+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 8,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "GOOGL",
+          "customer_name": "Alphabet 谷歌 (GOOGL)",
+          "component": "HBM3E / HBM4（用於 Google TPU）",
+          "criticality": "CORE",
+          "notes": "透過博通與谷歌合作供應 TPU 所需高頻寬記憶體"
+        }
+      ],
+      "customers": [],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 41,
+          "content_hash": "3bc2b055e495b52c705e595a",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T22:19:44+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "GOOGL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 8,
+          "content_hash": "a98260d985f2071023bdce96",
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T19:20:57+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "GOOGL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 52,
+          "content_hash": "d64f28348bf0fc059f87b4df",
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T18:09:35+00:00",
+          "ingested_at": "2026-12-19T20:45:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "AAPL",
+            "GOOGL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "AMZN": {
+      "found": true,
+      "entity": {
+        "key": "AMZN",
+        "name": "Amazon 亞馬遜",
+        "symbol": "AMZN",
+        "country": "美國",
+        "role": "AWS 雲端霸主 + 自研 Trainium 晶片 + 全球電商物流閉環",
+        "aliases": [
+          "amazon",
+          "amzn",
+          "亞馬遜",
+          "亚马逊",
+          "aws"
+        ]
+      },
+      "market_snapshot": {
+        "id": 21,
+        "symbol": "AMZN",
+        "as_of": "2026-12-18T21:00:01+00:00",
+        "price": 264.38,
+        "prev_close": 259.43,
+        "change_pct": 1.91,
+        "ma50": 256.59,
+        "ma200": 249.71,
+        "high_52w": 284.02,
+        "drawdown_from_high_pct": -6.92,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:36+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 9,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "AMZN",
+          "customer_name": "Amazon 亞馬遜 (AMZN)",
+          "component": "HBM 與雲端 eSSD（用於 AWS Trainium）",
+          "criticality": "CORE",
+          "notes": "AWS 自研 AI 訓練晶片與雲端機房記憶體供應"
+        }
+      ],
+      "customers": [],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 23,
+          "content_hash": "5ffb3d562676ff1e2c3a83f2",
+          "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+          "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "POLITICS_POLICY",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T21:47:27+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "AMZN",
+            "TRUMP"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 6,
+          "content_hash": "ed6e35718a9f8ce9d1303f7a",
+          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+          "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+          "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T19:25:48+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "AMZN"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 16,
+          "content_hash": "ad37a1a262ef531b587c737c",
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "CEO_DECISION",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T23:33:36+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "AMZN",
+            "ELON_MUSK",
+            "TSLA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 15,
+          "content_hash": "6a9233d6985c2ea7cc68d5e0",
+          "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
+          "summary": "CNBC’s Jim Cramer said Amazon’s stock is poised for a breakout.",
+          "url": "https://www.cnbc.com/2026/12/17/jim-cramer-says-now-is-the-time-to-scoop-up-shares-of-amazon.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T23:27:26+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "AMZN"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 46,
+          "content_hash": "e0e1ebb9c43fcb89d9300297",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T22:16:36+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "AMZN"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 31,
+          "content_hash": "71983efda48b33f43b27b4cd",
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "POLITICS_POLICY",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T01:22:57+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "AMZN",
+            "MSFT",
+            "TRUMP"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 33,
+          "content_hash": "acf93ed250e258cb6c04790c",
+          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+          "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+          "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "POLITICS_POLICY",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-16T23:48:39+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:40+00:00",
+          "entities": [
+            "AMZN",
+            "TRUMP"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "META": {
+      "found": true,
+      "entity": {
+        "key": "META",
+        "name": "Meta",
+        "symbol": "META",
+        "country": "美國",
+        "role": "開源大模型 Llama + 激進 AI 資本開支領頭羊",
+        "aliases": [
+          "meta",
+          "facebook",
+          "祖克柏",
+          "扎克伯格"
+        ]
+      },
+      "market_snapshot": {
+        "id": 22,
+        "symbol": "META",
+        "as_of": "2026-12-18T21:00:00+00:00",
+        "price": 712.46,
+        "prev_close": 703.8,
+        "change_pct": 1.23,
+        "ma50": 649.7,
+        "ma200": 628.06,
+        "high_52w": 777.59,
+        "drawdown_from_high_pct": -8.38,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:37+00:00"
+      },
+      "suppliers": [],
+      "customers": [],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 50,
+          "content_hash": "26a5dbfd744b3430625e73fb",
+          "title": "Small pipes could be a big business — if Autofac can automate it",
+          "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T19:30:32+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "META"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 53,
+          "content_hash": "c163e3812750d1e5765738a5",
+          "title": "Meta’s Muse wants to be the voice of your app",
+          "summary": "The same model powering Muse's voice interactions is now available to developers.",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T18:00:31+00:00",
+          "ingested_at": "2026-12-19T20:45:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "META"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "CRWV": {
+      "found": true,
+      "entity": {
+        "key": "CRWV",
+        "name": "CoreWeave",
+        "symbol": "CRWV",
+        "country": "美國",
+        "role": "Neocloud 高息 GPU 抵押貸款算力雲（泡沫次貸風險風向標）",
+        "aliases": [
+          "coreweave",
+          "crwv",
+          "neocloud"
+        ]
+      },
+      "market_snapshot": {
+        "id": 24,
+        "symbol": "CRWV",
+        "as_of": "2026-12-18T21:00:00+00:00",
+        "price": 55.51,
+        "prev_close": 51.61,
+        "change_pct": 7.56,
+        "ma50": 53.14,
+        "ma200": 83.88,
+        "high_52w": 137.98,
+        "drawdown_from_high_pct": -59.77,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:37+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 14,
+          "supplier_key": "NVDA",
+          "supplier_name": "Nvidia 英偉達 (NVDA)",
+          "customer_key": "CRWV",
+          "customer_name": "CoreWeave (CRWV)",
+          "component": "GPU 算力採購＋股權策略投資",
+          "criticality": "CORE",
+          "notes": "Neocloud 高槓桿算力循環核心節點"
+        }
+      ],
+      "customers": [
+        {
+          "id": 17,
+          "supplier_key": "CRWV",
+          "supplier_name": "CoreWeave (CRWV)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "雲端 GPU 算力承租",
+          "criticality": "CORE",
+          "notes": "微軟為 CoreWeave 最大客戶之一，若縮減租約將直接衝擊 Neocloud"
+        },
+        {
+          "id": 16,
+          "supplier_key": "CRWV",
+          "supplier_name": "CoreWeave (CRWV)",
+          "customer_key": "OPENAI",
+          "customer_name": "OpenAI",
+          "component": "大規模 AI 訓練與推理雲端算力租賃",
+          "criticality": "CORE",
+          "notes": "高資本密集算力長約"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 5,
+          "party_a_key": "CRWV",
+          "party_a_name": "CoreWeave (CRWV)",
+          "party_b_key": "OPENAI",
+          "party_b_name": "OpenAI",
+          "contract_title": "多年期 AI 雲端算力基礎設施合約",
+          "contract_scope": "CoreWeave 為 OpenAI 提供大規模 GPU 算力叢集支援模型訓練與推理。",
+          "start_year": "2025",
+          "end_year": "2030",
+          "estimated_value": "逾 119 億美元（5 年期級別）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "OPENAI": {
+      "found": true,
+      "entity": {
+        "key": "OPENAI",
+        "name": "OpenAI",
+        "symbol": "OPENAI",
+        "country": "美國",
+        "role": "ChatGPT / Stargate 核心大模型獨角獸",
+        "aliases": [
+          "openai",
+          "chatgpt",
+          "altman",
+          "奧特曼",
+          "stargate"
+        ]
+      },
+      "market_snapshot": null,
+      "suppliers": [
+        {
+          "id": 16,
+          "supplier_key": "CRWV",
+          "supplier_name": "CoreWeave (CRWV)",
+          "customer_key": "OPENAI",
+          "customer_name": "OpenAI",
+          "component": "大規模 AI 訓練與推理雲端算力租賃",
+          "criticality": "CORE",
+          "notes": "高資本密集算力長約"
+        }
+      ],
+      "customers": [],
+      "contracts": [
+        {
+          "id": 5,
+          "party_a_key": "CRWV",
+          "party_a_name": "CoreWeave (CRWV)",
+          "party_b_key": "OPENAI",
+          "party_b_name": "OpenAI",
+          "contract_title": "多年期 AI 雲端算力基礎設施合約",
+          "contract_scope": "CoreWeave 為 OpenAI 提供大規模 GPU 算力叢集支援模型訓練與推理。",
+          "start_year": "2025",
+          "end_year": "2030",
+          "estimated_value": "逾 119 億美元（5 年期級別）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": [
+        {
+          "id": 43,
+          "content_hash": "829e0e60ad2e8f1ecc680460",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 20,
+          "content_hash": "b2aaca90a98f531e68959db0",
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-17T18:01:52+00:00",
+          "ingested_at": "2026-12-19T20:45:39+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-19T20:45:41+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
+    },
+    "CEG": {
+      "found": true,
+      "entity": {
+        "key": "CEG",
+        "name": "Constellation Energy",
+        "symbol": "CEG",
+        "country": "美國",
+        "role": "美國最大核能發電營運商（AI 資料中心基載電力龍頭）",
+        "aliases": [
+          "constellation",
+          "ceg",
+          "核電",
+          "三哩島"
+        ]
+      },
+      "market_snapshot": {
+        "id": 10,
+        "symbol": "CEG",
+        "as_of": "2026-12-18T21:00:01+00:00",
+        "price": 273.67,
+        "prev_close": 268.03,
+        "change_pct": 2.1,
+        "ma50": 258.78,
+        "ma200": 273.16,
+        "high_52w": 366.25,
+        "drawdown_from_high_pct": -25.28,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:34+00:00"
+      },
+      "suppliers": [],
+      "customers": [
+        {
+          "id": 15,
+          "supplier_key": "CEG",
+          "supplier_name": "Constellation Energy (CEG)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft 微軟 (MSFT)",
+          "component": "835MW 無碳核能基載電力（Crane 核電廠）",
+          "criticality": "CORE",
+          "notes": "美國 AI 核電長約指標"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 4,
+          "party_a_key": "CEG",
+          "party_a_name": "Constellation Energy (CEG)",
+          "party_b_key": "MSFT",
+          "party_b_name": "Microsoft 微軟 (MSFT)",
+          "contract_title": "三哩島核電一號機 (Crane Clean Energy Center) 20 年購電協議 (PPA)",
+          "contract_scope": "重啟賓州 835MW 核電機組，專供微軟 AI 資料中心無碳基載電力（預計 2027 年重啟供電）。",
+          "start_year": "2027",
+          "end_year": "2047",
+          "estimated_value": "約 160 億美元級別（20 年期 PPA）",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.constellationenergy.com/",
+          "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "KOREA_POWER": {
+      "found": true,
+      "entity": {
+        "key": "KOREA_POWER",
+        "name": "HD 現代電氣 (HD Hyundai Electric)",
+        "symbol": "267260.KS",
+        "country": "韓國",
+        "role": "韓國輸美超高壓變壓器龍頭（美國資料中心電網建置先行指標）",
+        "aliases": [
+          "hd hyundai",
+          "現代電氣",
+          "现代电气",
+          "267260",
+          "267260.ks",
+          "變壓器"
+        ]
+      },
+      "market_snapshot": {
+        "id": 12,
+        "symbol": "267260.KS",
+        "as_of": "2026-12-18T06:30:17+00:00",
+        "price": 549000.0,
+        "prev_close": 551000.0,
+        "change_pct": -0.36,
+        "ma50": 464870.0,
+        "ma200": 804947.5,
+        "high_52w": 1420000.0,
+        "drawdown_from_high_pct": -61.34,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:34+00:00"
+      },
+      "suppliers": [],
+      "customers": [
+        {
+          "id": 18,
+          "supplier_key": "KOREA_POWER",
+          "supplier_name": "HD 現代電氣 (267260.KS)",
+          "customer_key": "MSFT",
+          "customer_name": "Microsoft / 美國電力公司",
+          "component": "超高壓變壓器與資料中心電力設備",
+          "criticality": "CORE",
+          "notes": "反映美國資料中心實際電網擴建交期"
+        }
+      ],
+      "contracts": [
+        {
+          "id": 6,
+          "party_a_key": "KOREA_POWER",
+          "party_a_name": "HD 現代電氣 (267260.KS)",
+          "party_b_key": "MSFT",
+          "party_b_name": "北美電力公用事業與資料中心客戶",
+          "contract_title": "北美超高壓變壓器與配電設備長期在手訂單 (Backlog)",
+          "contract_scope": "供應美國電網升級與 AI 資料中心變電站所需之超高壓變壓器，交期排至 2028–2029。",
+          "start_year": "2024",
+          "end_year": "2028-2029",
+          "estimated_value": "數十億美元級別在手訂單",
+          "verification_status": "VERIFIED_PUBLIC",
+          "source_url": "https://www.reuters.com/",
+          "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
+          "updated_at": "2026-12-20T07:03:02+00:00"
+        }
+      ],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "FOXCONN": {
+      "found": true,
+      "entity": {
+        "key": "FOXCONN",
+        "name": "鴻海 (Foxconn)",
+        "symbol": "2317.TW",
+        "country": "台灣",
+        "role": "Nvidia AI 伺服器機櫃最大組裝合作夥伴",
+        "aliases": [
+          "foxconn",
+          "鴻海",
+          "鸿海",
+          "2317",
+          "2317.tw"
+        ]
+      },
+      "market_snapshot": {
+        "id": 8,
+        "symbol": "2317.TW",
+        "as_of": "2026-12-18T05:30:07+00:00",
+        "price": 222.5,
+        "prev_close": 216.0,
+        "change_pct": 3.01,
+        "ma50": 229.93,
+        "ma200": 238.64,
+        "high_52w": 309.0,
+        "drawdown_from_high_pct": -27.99,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:33+00:00"
+      },
+      "suppliers": [],
+      "customers": [
+        {
+          "id": 12,
+          "supplier_key": "FOXCONN",
+          "supplier_name": "鴻海 (2317.TW)",
+          "customer_key": "NVDA",
+          "customer_name": "Nvidia 英偉達 (NVDA)",
+          "component": "GB200 / Blackwell / Rubin AI 伺服器機櫃組裝",
+          "criticality": "CORE",
+          "notes": "台灣硬體出貨先行指標"
+        }
+      ],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "ASML": {
+      "found": true,
+      "entity": {
+        "key": "ASML",
+        "name": "ASML 艾司摩爾",
+        "symbol": "ASML",
+        "country": "荷蘭",
+        "role": "全球 EUV 極紫外光刻機唯一壟斷供應商",
+        "aliases": [
+          "asml",
+          "艾司摩爾",
+          "阿斯麦",
+          "光刻機"
+        ]
+      },
+      "market_snapshot": null,
+      "suppliers": [],
+      "customers": [
+        {
+          "id": 3,
+          "supplier_key": "ASML",
+          "supplier_name": "ASML 艾司摩爾 (ASML)",
+          "customer_key": "SK_HYNIX",
+          "customer_name": "SK 海力士 (000660.KS)",
+          "component": "EUV 極紫外光刻機（先進 DRAM 製程）",
+          "criticality": "MONOPOLY",
+          "notes": "1b/1c nm 先進 DRAM 與 HBM 裸晶製造必備"
+        }
+      ],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": []
+    },
+    "AVGO": {
+      "found": true,
+      "entity": {
+        "key": "AVGO",
+        "name": "Broadcom 博通",
+        "symbol": "AVGO",
+        "country": "美國",
+        "role": "客製化 AI ASIC（Google TPU / Meta）與高速網路晶片龍頭",
+        "aliases": [
+          "broadcom",
+          "avgo",
+          "博通"
+        ]
+      },
+      "market_snapshot": {
+        "id": 7,
+        "symbol": "AVGO",
+        "as_of": "2026-12-18T21:00:01+00:00",
+        "price": 391.05,
+        "prev_close": 389.05,
+        "change_pct": 0.51,
+        "ma50": 334.77,
+        "ma200": 368.24,
+        "high_52w": 481.57,
+        "drawdown_from_high_pct": -18.8,
+        "source": "yahoo_finance",
+        "fetched_at": "2026-12-19T20:45:33+00:00"
+      },
+      "suppliers": [
+        {
+          "id": 10,
+          "supplier_key": "SK_HYNIX",
+          "supplier_name": "SK 海力士 (000660.KS)",
+          "customer_key": "AVGO",
+          "customer_name": "Broadcom 博通 (AVGO)",
+          "component": "客製化 AI ASIC 配套 HBM",
+          "criticality": "CORE",
+          "notes": "配合博通為美系雲端巨頭設計之客製化 AI 晶片"
+        }
+      ],
+      "customers": [],
+      "contracts": [],
+      "ceo_decisions": [],
+      "related_events": []
+    }
+  }
+}
