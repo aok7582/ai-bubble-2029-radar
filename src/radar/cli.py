@@ -13,6 +13,7 @@ from radar.data_fetcher import fetch_all_sources, seed_baseline_data
 from radar.db import RadarDB
 from radar.fact_checker import FactChecker
 from radar.knowledge_graph import query_company_dossier, seed_knowledge_graph
+from radar.qa_engine import answer_question
 from radar.self_check import SelfChecker
 from radar.static_exporter import export_static_site
 from radar.web_server import run_server
@@ -75,6 +76,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_exp = sub.add_parser("export-web", help="匯出手機響應式靜態網頁與 JSON 快照至 docs/（供 GitHub Pages 部署）")
     p_exp.add_argument("--out-dir", default=None, help="輸出目錄（預設為專案 docs/）")
+
+    p_ask = sub.add_parser("ask", help="綜合所有數據直接提問並取得有數據出處的回答")
+    p_ask.add_argument("question", help="您想問的問題（例：現在可以買嗎？海力士合約簽到幾年？）")
     return p
 
 
@@ -138,6 +142,15 @@ def main(argv: list[str] | None = None) -> int:
         seed_baseline_data(db, config)
         exp = export_static_site(db, config, out_dir=args.out_dir)
         print("🌐 手機網頁快照匯出完成：", json.dumps(exp, ensure_ascii=False))
+        return 0
+
+    if args.command == "ask":
+        seed_baseline_data(db, config)
+        res = answer_question(db, args.question)
+        print("\n" + res["answer"])
+        if res["data_sources"]:
+            print("\n📎 數據引用來源：" + "、".join(res["data_sources"]))
+        print()
         return 0
 
     if args.command == "query":

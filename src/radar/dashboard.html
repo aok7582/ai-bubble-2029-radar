@@ -167,6 +167,24 @@
   </header>
 
   <main>
+    <!-- 💬 2029 全數據 AI 問答顧問 -->
+    <section class="card" style="border-left:5px solid #22c55e;">
+      <h2>💬 2029 全數據問答顧問（綜合所有即時數據直接問、秒給答案）</h2>
+      <p class="muted" style="margin-top:-6px;">所有回答嚴格引用本系統資料庫中的即時報價、週期指數、供應鏈合約、真偽查核與自檢結果，絕不憑空編造。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <button type="button" class="secondary" style="padding:5px 10px;font-size:0.8rem;" onclick="quickAsk('現在適合買還是賣？泡沫到哪了？')">現在該買還是賣？</button>
+        <button type="button" class="secondary" style="padding:5px 10px;font-size:0.8rem;" onclick="quickAsk('海力士的供應商、客戶與合約簽到幾年？')">海力士供應商與合約</button>
+        <button type="button" class="secondary" style="padding:5px 10px;font-size:0.8rem;" onclick="quickAsk('韓國現在有什麼警訊？韓元跟 HBM 怎麼樣？')">韓國與韓元警訊</button>
+        <button type="button" class="secondary" style="padding:5px 10px;font-size:0.8rem;" onclick="quickAsk('現在最大的風險是什麼？利率與信用債如何？')">目前最大風險</button>
+        <button type="button" class="secondary" style="padding:5px 10px;font-size:0.8rem;" onclick="quickAsk('最近有哪些真的新聞？系統健康嗎？')">新聞真偽與系統健康</button>
+      </div>
+      <form onsubmit="submitAsk(event)" style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input id="askInput" type="text" placeholder="輸入任何問題（例：比較海力士跟 NVDA、微軟合約到幾年、現在可以抄底嗎？）" style="flex:1;min-width:240px;" required />
+        <button type="submit">💬 提問</button>
+      </form>
+      <div id="askHistory" style="display:grid;gap:10px;margin-top:12px;"></div>
+    </section>
+
     <!-- 週期狀態總覽 -->
     <section class="card phase-banner">
       <div class="muted" id="assessedAt">最後評估時間：--</div>
@@ -666,6 +684,36 @@
       document.getElementById('fcUrl').value = '';
       document.getElementById('fcSummary').value = '';
       await loadDashboard();
+    }
+
+    async function quickAsk(q) {
+      document.getElementById('askInput').value = q;
+      await runAskQuery(q);
+    }
+
+    async function submitAsk(e) {
+      e.preventDefault();
+      const q = document.getElementById('askInput').value.trim();
+      if (!q) return;
+      await runAskQuery(q);
+      document.getElementById('askInput').value = '';
+    }
+
+    async function runAskQuery(q) {
+      const res = await api('/api/ask', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ question: q }),
+      });
+      const hist = document.getElementById('askHistory');
+      const card = document.createElement('div');
+      card.style.cssText = 'background:#0d1422;border:1px solid var(--border);border-radius:10px;padding:12px 14px;';
+      card.innerHTML = `
+        <div style="font-weight:700;color:#93c5fd;margin-bottom:6px;">🙋 ${esc(q)}</div>
+        <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:0.87rem;line-height:1.55;color:var(--text);">${esc(res.answer || '')}</pre>
+        ${(res.data_sources && res.data_sources.length) ? `<div class="muted" style="margin-top:8px;">📎 數據出處：${esc(res.data_sources.join('、'))}</div>` : ''}
+      `;
+      hist.prepend(card);
     }
 
     async function searchCompany(e) {

@@ -350,6 +350,19 @@ class TestRadarSystem(unittest.TestCase):
         self.assertGreaterEqual(len(comp["customers"]), 4)
         self.assertGreaterEqual(len(comp["contracts"]), 2)
 
+        # 8) POST /api/ask 全數據綜合問答測試
+        status, ask_bytes = call_http(
+            "POST",
+            "/api/ask",
+            {"question": "比較海力士跟 NVDA，還有現在適合買還是賣？"},
+        )
+        self.assertEqual(status, 200)
+        ask_res = json.loads(ask_bytes.decode("utf-8"))
+        self.assertIn("SK 海力士", ask_res["answer"])
+        self.assertIn("Nvidia", ask_res["answer"])
+        self.assertIn("泡沫過熱指數", ask_res["answer"])
+        self.assertGreaterEqual(len(ask_res["data_sources"]), 2)
+
     def test_knowledge_graph_query_sk_hynix_aliases(self) -> None:
         seed_knowledge_graph(self.db)
         # 支援俗稱/同音字「海力克」「海力士」「000660.KS」

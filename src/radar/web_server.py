@@ -14,6 +14,7 @@ from radar.data_fetcher import fetch_all_sources
 from radar.db import RadarDB
 from radar.fact_checker import FactChecker
 from radar.knowledge_graph import ENTITY_DIRECTORY, query_company_dossier, seed_knowledge_graph
+from radar.qa_engine import answer_question
 from radar.self_check import SelfChecker
 
 
@@ -96,6 +97,12 @@ def make_handler(db: RadarDB, config: dict[str, Any]):
 
         def do_POST(self) -> None:
             try:
+                if self.path == "/api/ask":
+                    body = self._read_json()
+                    res = answer_question(db, body.get("question", ""))
+                    self._send_json(res)
+                    return
+
                 if self.path == "/api/fact-check":
                     body = self._read_json()
                     res = checker.ingest_and_verify(

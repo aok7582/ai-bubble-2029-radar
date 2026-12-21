@@ -161,6 +161,25 @@
   </header>
 
   <main>
+    <!-- 0. 💬 手機全數據問答顧問（直接問問題，即時綜合所有數據給答案） -->
+    <section id="sec-ask" class="card" style="border-left:4px solid var(--green);">
+      <h2>💬 2029 全數據問答顧問（直接問、秒給數據答案）</h2>
+      <div class="muted" style="margin:-4px 0 8px;">綜合 29 檔報價、週期指數、供應鏈合約、真偽查核與自檢報告作答，免 API Key、不憑空編造。</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px;">
+        <button type="button" class="secondary" style="padding:5px 9px;font-size:0.76rem;" onclick="askMobile('現在適合買還是賣？泡沫到哪了？')">現在買還是賣？</button>
+        <button type="button" class="secondary" style="padding:5px 9px;font-size:0.76rem;" onclick="askMobile('海力士的供應商、客戶與合約簽到幾年？')">海力士供應商與合約</button>
+        <button type="button" class="secondary" style="padding:5px 9px;font-size:0.76rem;" onclick="askMobile('韓國現在有什麼警訊？韓元跟 HBM 怎麼樣？')">韓國與韓元警訊</button>
+        <button type="button" class="secondary" style="padding:5px 9px;font-size:0.76rem;" onclick="askMobile('現在最大的風險是什麼？利率與信用債如何？')">目前最大風險</button>
+        <button type="button" class="secondary" style="padding:5px 9px;font-size:0.76rem;" onclick="askMobile('比較海力士跟 NVDA')">比較海力士 vs NVDA</button>
+        <button type="button" class="secondary" style="padding:5px 9px;font-size:0.76rem;" onclick="askMobile('最近有哪些新聞？系統健康嗎？')">新聞與系統健康</button>
+      </div>
+      <form onsubmit="submitMobileAsk(event)" style="display:flex;gap:8px;">
+        <input id="mobileAskInput" type="text" placeholder="問任何問題（如：微軟合約到幾年？現在可以抄底嗎？）" required />
+        <button type="submit" style="white-space:nowrap;background:#16a34a;">提問</button>
+      </form>
+      <div id="mobileAskHistory" style="display:grid;gap:8px;margin-top:10px;"></div>
+    </section>
+
     <!-- 1. 週期狀態總覽 -->
     <section id="sec-cycle" class="card phase-banner">
       <div class="muted" id="assessedAt">最後評估：--</div>
@@ -321,12 +340,12 @@
   </main>
 
   <nav class="bottom-nav">
+    <a href="#sec-ask"><span>💬</span><span>問答</span></a>
     <a href="#sec-cycle"><span>📊</span><span>總覽</span></a>
     <a href="#sec-company"><span>🔎</span><span>供應鏈</span></a>
     <a href="#sec-academy"><span>🎮</span><span>學院</span></a>
     <a href="#sec-market"><span>📈</span><span>報價</span></a>
     <a href="#sec-news"><span>📰</span><span>新聞</span></a>
-    <a href="#sec-health"><span>🩺</span><span>自檢</span></a>
   </nav>
 
   <script>
@@ -705,6 +724,137 @@
         </div>
         <div style="margin-top:12px;"><strong>📜 已簽合約與到期年份</strong>${ctHtml}</div>
       `;
+    }
+
+    function fmtMarketLine(sym) {
+      const m = OVERVIEW && OVERVIEW.market && OVERVIEW.market[sym];
+      if (!m) return `• ${sym}：尚無最新報價`;
+      const gap = m.ma200 ? (((m.price - m.ma200) / m.ma200) * 100).toFixed(1) + '%' : 'N/A';
+      const chg = m.change_pct != null ? (m.change_pct >= 0 ? '+' : '') + m.change_pct + '%' : '-';
+      return `• ${sym}：現價 ${m.price}（日 ${chg}｜距 200MA ${gap}｜距 52 週高點 ${m.drawdown_from_high_pct ?? '-'}%）`;
+    }
+
+    function submitMobileAsk(e) {
+      e.preventDefault();
+      const q = document.getElementById('mobileAskInput').value.trim();
+      if (!q) return;
+      askMobile(q);
+      document.getElementById('mobileAskInput').value = '';
+    }
+
+    function askMobile(q) {
+      if (!OVERVIEW || !COMPANIES) return;
+      const ql = q.toLowerCase();
+      const sections = [];
+      const sources = [];
+      const cy = OVERVIEW.assessment;
+      const sc = OVERVIEW.self_check;
+      const mk = OVERVIEW.market || {};
+      const mc = OVERVIEW.macros || {};
+      const evs = OVERVIEW.events || [];
+
+      if (sc && sc.overall_status === 'CRITICAL') {
+        sections.push('⚠️【系統自檢警戒】目前自檢為 CRITICAL，以下數據僅供參考，請先修復系統異常。');
+      }
+
+      // 1. 偵測提及的企業（支援同時問多家）
+      const allDossiers = Object.values(COMPANIES.dossiers || {});
+      const matched = allDossiers.filter(d => {
+        const ent = d.entity;
+        return ql.includes(ent.key.toLowerCase()) || ql.includes(ent.symbol.toLowerCase()) ||
+          (ent.aliases || []).some(a => ql.includes(a));
+      });
+      if (matched.length) {
+        sources.push('企業供應鏈合約圖譜 + 即時報價');
+        matched.slice(0, 3).forEach(d => {
+          const ent = d.entity;
+          const lines = [`【🔎 ${ent.name} (${ent.symbol}｜${ent.country})】`, `定位：${ent.role}`, fmtMarketLine(ent.symbol)];
+          if (d.suppliers && d.suppliers.length) {
+            lines.push('⬆️ 上游供應商：' + d.suppliers.slice(0, 5).map(s => `${s.supplier_name}(${s.component})`).join('；'));
+          }
+          if (d.customers && d.customers.length) {
+            lines.push('⬇️ 下游客戶：' + d.customers.slice(0, 5).map(c => `${c.customer_name}(${c.component})`).join('；'));
+          }
+          if (d.contracts && d.contracts.length) {
+            lines.push('📜 已簽合約與到期年份：');
+            d.contracts.slice(0, 4).forEach(ct => {
+              lines.push(`  - [${ct.start_year || '?'} → ${ct.end_year}] ${ct.party_a_name} × ${ct.party_b_name}：${ct.contract_title}（${ct.estimated_value}）`);
+            });
+          }
+          sections.push(lines.join('\n'));
+        });
+      }
+
+      // 2. 買賣／階段／泡沫／抄底
+      if (['買','賣','抄底','逃頂','泡沫','階段','倉位','怎麼做','建議','現在','現況','buy','sell','bubble'].some(k => ql.includes(k))) {
+        sources.push('四階段週期評估引擎');
+        if (cy) {
+          sections.push([
+            `【📊 當前週期定位：${cy.phase_label}】`,
+            `• 泡沫過熱指數：${cy.bubble_heat_score} / 100（≥68 警戒減碼、≥82 極端逃頂）`,
+            `• 黃金抄底指數：${cy.bottom_fishing_score} / 100（≥65 且深跌＋恐慌退潮啟動）`,
+            `• 建議倉位：風險資產 ${cy.suggested_equity_pct}｜現金 ${cy.suggested_cash_pct}`,
+            `• 行動建議：${cy.action_summary}`,
+            `• 客觀依據：${(cy.triggers || []).slice(0, 4).join('；')}`
+          ].join('\n'));
+        }
+      }
+
+      // 3. 韓國與韓元
+      if (['韓','korea','krw','hbm','西學螞蟻','變壓器'].some(k => ql.includes(k))) {
+        sources.push('美韓傳導鏈監控組');
+        const lines = ['【🇰🇷 韓國傳導鏈即時判讀】'];
+        ['000660.KS','005930.KS','042700.KS','267260.KS','EWY','KRW=X'].forEach(s => lines.push(fmtMarketLine(s)));
+        if (mc.korea_hbm_and_retail_heat_index) lines.push(`• 韓國 HBM／西學螞蟻狂熱指數：${mc.korea_hbm_and_retail_heat_index.value}/100`);
+        if (mk['KRW=X']) lines.push(`• 韓元防線判定：${mk['KRW=X'].price}（${mk['KRW=X'].price >= 1450 ? '⚠️ 已貶破 1450 外資提款警訊' : '✅ 尚在 1450 防線內'}）`);
+        sections.push(lines.join('\n'));
+      }
+
+      // 4. 風險／利率／信用／政治／CEO
+      if (['風險','危險','利率','債','vix','踩踏','羊群','政治','川普','trump','ceo','關稅','risk'].some(k => ql.includes(k))) {
+        sources.push('利率/信用/AI羊群/政治風險雷達');
+        const lines = ['【⚠️ 當前核心風險雷達】'];
+        ['QQQ','^VIX','^TNX','HYG','CRWV'].forEach(s => lines.push(fmtMarketLine(s)));
+        ['hyperscaler_capex_to_fcf','neocloud_debt_stress_index','political_policy_shock_index','ai_algo_herding_index'].forEach(k => {
+          if (mc[k]) lines.push(`• ${mc[k].name}：${mc[k].value} ${mc[k].unit}`);
+        });
+        sections.push(lines.join('\n'));
+      }
+
+      // 5. 新聞／真假／健康／自檢
+      if (['新聞','消息','真假','謠言','健康','自檢','核對','news','health'].some(k => ql.includes(k))) {
+        sources.push('五層真偽查核 + 九大自檢');
+        const okEvs = evs.filter(e => e.decision_firewall_pass);
+        const blkEvs = evs.filter(e => !e.decision_firewall_pass);
+        const lines = [
+          '【🛡️ 新聞真偽查核與系統健康】',
+          `• 收錄新聞 ${evs.length} 則：✅ 放行 ${okEvs.length} 則｜🛑 隔離觀察 ${blkEvs.length} 則`,
+          sc ? `• 系統自檢：${sc.overall_status}（${sc.health_score}/100）` : ''
+        ].filter(Boolean);
+        if (okEvs.length) lines.push('• 已證實重點：' + okEvs.slice(0, 3).map(e => e.title).join('；'));
+        else if (evs.length) lines.push('• 最新收錄（待交叉驗證）：' + evs.slice(0, 3).map(e => e.title).join('；'));
+        sections.push(lines.join('\n'));
+      }
+
+      // 兜底綜合簡報
+      if (!sections.length) {
+        sources.push('全系統綜合即時簡報');
+        const lines = ['【📡 全系統綜合即時簡報】'];
+        if (cy) lines.push(`• 階段：${cy.phase_label}（過熱 ${cy.bubble_heat_score}/100｜抄底 ${cy.bottom_fishing_score}/100）`);
+        ['QQQ','NVDA','^VIX','^TNX','000660.KS','KRW=X'].forEach(s => { if (mk[s]) lines.push(fmtMarketLine(s)); });
+        lines.push('💡 可試著問更具體的問題：例如「海力士合約簽到幾年？」、「現在最大風險是什麼？」、「韓國現在怎麼樣？」');
+        sections.push(lines.join('\n'));
+      }
+
+      const hist = document.getElementById('mobileAskHistory');
+      const card = document.createElement('div');
+      card.className = 'item-box';
+      card.innerHTML = `
+        <div style="font-weight:700;color:#86efac;margin-bottom:5px;">🙋 ${esc(q)}</div>
+        <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:0.84rem;line-height:1.55;color:var(--text);">${esc(sections.join('\n\n'))}</pre>
+        <div class="muted" style="margin-top:6px;">📎 數據來源：${esc([...new Set(sources)].join('、'))}</div>
+      `;
+      hist.prepend(card);
     }
 
     function quickFactCheck(e) {
