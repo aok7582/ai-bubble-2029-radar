@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-22T13:26:37+00:00",
+  "exported_at": "2026-12-23T13:02:44+00:00",
   "dossiers": {
     "SK_HYNIX": {
       "found": true,
@@ -21,18 +21,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 72,
+        "id": 101,
         "symbol": "000660.KS",
-        "as_of": "2026-12-22T06:30:14+00:00",
-        "price": 1182000.0,
-        "prev_close": 1247000.0,
-        "change_pct": -5.21,
-        "ma50": 1241780.0,
-        "ma200": 1560715.0,
+        "as_of": "2026-12-23T06:30:04+00:00",
+        "price": 1177000.0,
+        "prev_close": 1182000.0,
+        "change_pct": -0.42,
+        "ma50": 1236940.0,
+        "ma200": 1562355.0,
         "high_52w": 2919000.0,
-        "drawdown_from_high_pct": -59.51,
+        "drawdown_from_high_pct": -59.68,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [
         {
@@ -153,7 +153,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         },
         {
           "id": 2,
@@ -169,7 +169,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         },
         {
           "id": 3,
@@ -185,7 +185,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -210,18 +210,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 63,
+        "id": 92,
         "symbol": "NVDA",
-        "as_of": "2026-12-21T21:00:00+00:00",
-        "price": 141.44,
+        "as_of": "2026-12-22T21:00:00+00:00",
+        "price": 134.93,
         "prev_close": 141.22,
-        "change_pct": 0.16,
+        "change_pct": -4.45,
         "ma50": 172.38,
         "ma200": 198.75,
         "high_52w": 239.24,
-        "drawdown_from_high_pct": -40.88,
+        "drawdown_from_high_pct": -43.6,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:32+00:00"
+        "fetched_at": "2026-12-23T13:02:38+00:00"
       },
       "suppliers": [
         {
@@ -292,11 +292,36 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 104,
+          "content_hash": "b79604272a8fa9aa1e72b0ca",
+          "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+          "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-23T08:46:15+00:00",
+          "ingested_at": "2026-12-23T13:02:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-23T13:02:44+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 83,
           "content_hash": "0db46c7bf59fc780a5a7773a",
@@ -315,7 +340,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "JENSEN_HUANG",
             "NVDA",
@@ -342,7 +367,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:35+00:00",
+          "checked_at": "2026-12-23T13:02:42+00:00",
           "entities": [
             "JENSEN_HUANG",
             "NVDA"
@@ -368,7 +393,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "NVDA"
           ],
@@ -393,7 +418,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "NVDA"
           ],
@@ -418,7 +443,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:41+00:00",
           "entities": [
             "NVDA"
           ],
@@ -526,108 +551,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 26,
-          "content_hash": "0696a37913f5ed03590ee303",
-          "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-          "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
-          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "POLITICS_POLICY",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T18:54:19+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:34+00:00",
-          "entities": [
-            "NVDA"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 55,
-          "content_hash": "22770f9ec245408f04abbb06",
-          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-          "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T17:42:57+00:00",
-          "ingested_at": "2026-12-19T20:45:41+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-21T14:08:16+00:00",
-          "entities": [
-            "NVDA"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 28,
-          "content_hash": "0660119814d6805d44262171",
-          "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-          "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T12:40:35+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-21T14:08:15+00:00",
-          "entities": [
-            "NVDA"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 27,
-          "content_hash": "51038c3256aad3b2a07f2ec7",
-          "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-          "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
-          "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "CEO_DECISION",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T10:30:01+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 60,
-          "independent_source_count": 2,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-21T14:08:15+00:00",
-          "entities": [
-            "JENSEN_HUANG",
-            "NVDA",
-            "TRUMP"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -649,18 +572,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 64,
+        "id": 93,
         "symbol": "TSM",
-        "as_of": "2026-12-21T21:00:02+00:00",
-        "price": 358.04,
+        "as_of": "2026-12-22T21:00:02+00:00",
+        "price": 347.09,
         "prev_close": 355.06,
-        "change_pct": 0.84,
+        "change_pct": -2.24,
         "ma50": 381.49,
         "ma200": 401.95,
         "high_52w": 485.8,
-        "drawdown_from_high_pct": -26.3,
+        "drawdown_from_high_pct": -28.55,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:32+00:00"
+        "fetched_at": "2026-12-23T13:02:38+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -700,7 +623,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -724,18 +647,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 74,
+        "id": 103,
         "symbol": "042700.KS",
-        "as_of": "2026-12-22T06:30:17+00:00",
-        "price": 168100.0,
-        "prev_close": 179800.0,
-        "change_pct": -6.51,
-        "ma50": 177172.0,
-        "ma200": 246081.5,
+        "as_of": "2026-12-23T06:30:21+00:00",
+        "price": 168200.0,
+        "prev_close": 168100.0,
+        "change_pct": 0.06,
+        "ma50": 176186.0,
+        "ma200": 245627.5,
         "high_52w": 409500.0,
-        "drawdown_from_high_pct": -58.95,
+        "drawdown_from_high_pct": -58.93,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -765,7 +688,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -788,51 +711,24 @@
         ]
       },
       "market_snapshot": {
-        "id": 73,
+        "id": 102,
         "symbol": "005930.KS",
-        "as_of": "2026-12-22T06:30:09+00:00",
-        "price": 178900.0,
-        "prev_close": 185600.0,
-        "change_pct": -3.61,
-        "ma50": 198410.0,
-        "ma200": 242146.75,
+        "as_of": "2026-12-23T06:30:22+00:00",
+        "price": 180800.0,
+        "prev_close": 178900.0,
+        "change_pct": 1.06,
+        "ma50": 197386.0,
+        "ma200": 242189.75,
         "high_52w": 362500.0,
-        "drawdown_from_high_pct": -50.65,
+        "drawdown_from_high_pct": -50.12,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [],
       "customers": [],
       "contracts": [],
       "ceo_decisions": [],
-      "related_events": [
-        {
-          "id": 30,
-          "content_hash": "24547adaf2cf5caf7a5df979",
-          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-          "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T15:11:08+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-21T14:08:15+00:00",
-          "entities": [
-            "KOREA_MACRO",
-            "SAMSUNG"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        }
-      ]
+      "related_events": []
     },
     "MSFT": {
       "found": true,
@@ -851,18 +747,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 77,
+        "id": 106,
         "symbol": "MSFT",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 458.76,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 458.91,
         "prev_close": 452.15,
-        "change_pct": 1.46,
+        "change_pct": 1.5,
         "ma50": 500.31,
         "ma200": 449.64,
         "high_52w": 555.8,
-        "drawdown_from_high_pct": -17.46,
+        "drawdown_from_high_pct": -17.43,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:40+00:00"
       },
       "suppliers": [
         {
@@ -932,7 +828,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         },
         {
           "id": 6,
@@ -948,7 +844,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -971,7 +867,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:36+00:00",
+          "checked_at": "2026-12-23T13:02:43+00:00",
           "entities": [
             "MSFT",
             "SATYA_NADELLA"
@@ -997,7 +893,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:36+00:00",
+          "checked_at": "2026-12-23T13:02:43+00:00",
           "entities": [
             "MSFT",
             "SATYA_NADELLA"
@@ -1029,33 +925,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 31,
-          "content_hash": "71983efda48b33f43b27b4cd",
-          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-          "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "POLITICS_POLICY",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T01:22:57+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-19T20:45:40+00:00",
-          "entities": [
-            "AMZN",
-            "MSFT",
-            "TRUMP"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1077,18 +946,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 78,
+        "id": 107,
         "symbol": "GOOGL",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 290.16,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 289.92,
         "prev_close": 282.49,
-        "change_pct": 2.72,
+        "change_pct": 2.63,
         "ma50": 296.26,
         "ma200": 334.15,
         "high_52w": 402.62,
-        "drawdown_from_high_pct": -27.93,
+        "drawdown_from_high_pct": -27.99,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:40+00:00"
       },
       "suppliers": [
         {
@@ -1124,7 +993,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -1149,7 +1018,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -1174,7 +1043,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -1230,32 +1099,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 52,
-          "content_hash": "d64f28348bf0fc059f87b4df",
-          "title": "Lovable now lets you vibe-code native iOS and Android apps",
-          "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T18:09:35+00:00",
-          "ingested_at": "2026-12-19T20:45:41+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-21T14:08:17+00:00",
-          "entities": [
-            "AAPL",
-            "GOOGL"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1276,18 +1119,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 79,
+        "id": 108,
         "symbol": "AMZN",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 269.62,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 272.83,
         "prev_close": 264.38,
-        "change_pct": 1.98,
+        "change_pct": 3.2,
         "ma50": 256.74,
         "ma200": 249.99,
         "high_52w": 284.02,
-        "drawdown_from_high_pct": -5.07,
+        "drawdown_from_high_pct": -3.94,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:40+00:00"
       },
       "suppliers": [
         {
@@ -1306,6 +1149,34 @@
       "ceo_decisions": [],
       "related_events": [
         {
+          "id": 106,
+          "content_hash": "48f7308b6f79fe4346a796df",
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+          "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-22T23:56:51+00:00",
+          "ingested_at": "2026-12-23T13:02:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-23T13:02:44+00:00",
+          "entities": [
+            "AAPL",
+            "AMZN",
+            "ANTHROPIC",
+            "TSLA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
           "id": 84,
           "content_hash": "ed513dac56211521eebbbace",
           "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -1323,7 +1194,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1348,7 +1219,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:36+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1373,7 +1244,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1398,7 +1269,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:36+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1423,7 +1294,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1448,7 +1319,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:41+00:00",
           "entities": [
             "AMZN",
             "TRUMP"
@@ -1557,59 +1428,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 31,
-          "content_hash": "71983efda48b33f43b27b4cd",
-          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-          "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "POLITICS_POLICY",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T01:22:57+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-19T20:45:40+00:00",
-          "entities": [
-            "AMZN",
-            "MSFT",
-            "TRUMP"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 33,
-          "content_hash": "acf93ed250e258cb6c04790c",
-          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-          "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-          "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "POLITICS_POLICY",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-16T23:48:39+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-19T20:45:40+00:00",
-          "entities": [
-            "AMZN",
-            "TRUMP"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1629,18 +1447,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 80,
+        "id": 109,
         "symbol": "META",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 722.49,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 732.04,
         "prev_close": 712.46,
-        "change_pct": 1.41,
+        "change_pct": 2.75,
         "ma50": 649.78,
         "ma200": 628.45,
         "high_52w": 777.59,
-        "drawdown_from_high_pct": -7.09,
+        "drawdown_from_high_pct": -5.86,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:40+00:00"
       },
       "suppliers": [],
       "customers": [],
@@ -1648,24 +1466,51 @@
       "ceo_decisions": [],
       "related_events": [
         {
-          "id": 50,
-          "content_hash": "26a5dbfd744b3430625e73fb",
-          "title": "Small pipes could be a big business — if Autofac can automate it",
-          "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]",
-          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-          "domain": "techcrunch.com",
+          "id": 102,
+          "content_hash": "93e8d5f3fba385798af0be7d",
+          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+          "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+          "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+          "domain": "cnbc.com",
           "source_tier": "tier_2_mainstream_finance_tech",
           "category": "GENERAL",
           "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T19:30:32+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
+          "published_at": "2026-12-23T12:00:01+00:00",
+          "ingested_at": "2026-12-23T13:02:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-23T13:02:44+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "META",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 120,
+          "content_hash": "f3ba785a7e82166c702f5a4e",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "AGENT_ADOPTION",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-22T15:45:15+00:00",
+          "ingested_at": "2026-12-23T13:02:43+00:00",
           "verdict": "UNVERIFIED",
           "confidence_score": 40,
           "independent_source_count": 1,
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:35+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "META"
           ],
@@ -1673,24 +1518,24 @@
           "conflict_event_ids": []
         },
         {
-          "id": 53,
-          "content_hash": "c163e3812750d1e5765738a5",
-          "title": "Meta’s Muse wants to be the voice of your app",
-          "summary": "The same model powering Muse's voice interactions is now available to developers.",
-          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "id": 122,
+          "content_hash": "e9d7136e29bf3f3d8bcf1df2",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
           "domain": "techcrunch.com",
           "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
+          "category": "POLITICS_POLICY",
           "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T18:00:31+00:00",
-          "ingested_at": "2026-12-19T20:45:41+00:00",
+          "published_at": "2026-12-22T13:33:18+00:00",
+          "ingested_at": "2026-12-23T13:02:43+00:00",
           "verdict": "UNVERIFIED",
           "confidence_score": 40,
           "independent_source_count": 1,
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-21T14:08:17+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "META"
           ],
@@ -1714,18 +1559,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 82,
+        "id": 111,
         "symbol": "CRWV",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 54.86,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 52.27,
         "prev_close": 55.51,
-        "change_pct": -1.17,
+        "change_pct": -5.84,
         "ma50": 52.59,
         "ma200": 83.79,
         "high_52w": 137.98,
-        "drawdown_from_high_pct": -60.24,
+        "drawdown_from_high_pct": -62.12,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:40+00:00"
       },
       "suppliers": [
         {
@@ -1776,7 +1621,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1827,11 +1672,63 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 102,
+          "content_hash": "93e8d5f3fba385798af0be7d",
+          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+          "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+          "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-23T12:00:01+00:00",
+          "ingested_at": "2026-12-23T13:02:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-23T13:02:44+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "META",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 105,
+          "content_hash": "baa705f3f8156654aede6e68",
+          "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+          "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+          "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-23T04:45:19+00:00",
+          "ingested_at": "2026-12-23T13:02:41+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-23T13:02:44+00:00",
+          "entities": [
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 76,
           "content_hash": "b4358c9823d2a95ab0dcb40a",
@@ -1850,7 +1747,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1876,7 +1773,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1902,7 +1799,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1927,7 +1824,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1952,7 +1849,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:36+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1977,7 +1874,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -2002,7 +1899,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -2027,7 +1924,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -2058,32 +1955,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 20,
-          "content_hash": "b2aaca90a98f531e68959db0",
-          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-          "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
-          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-17T18:01:52+00:00",
-          "ingested_at": "2026-12-19T20:45:39+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:34+00:00",
-          "entities": [
-            "ANTHROPIC",
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -2103,18 +1974,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 68,
+        "id": 97,
         "symbol": "CEG",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 280.73,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 279.81,
         "prev_close": 273.67,
-        "change_pct": 2.58,
+        "change_pct": 2.24,
         "ma50": 258.43,
         "ma200": 272.96,
         "high_52w": 366.25,
-        "drawdown_from_high_pct": -23.35,
+        "drawdown_from_high_pct": -23.6,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:32+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -2144,7 +2015,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -2168,18 +2039,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 70,
+        "id": 99,
         "symbol": "267260.KS",
-        "as_of": "2026-12-22T06:30:21+00:00",
-        "price": 554000.0,
-        "prev_close": 571000.0,
-        "change_pct": -2.98,
-        "ma50": 464530.0,
-        "ma200": 800387.5,
+        "as_of": "2026-12-23T06:30:21+00:00",
+        "price": 550000.0,
+        "prev_close": 554000.0,
+        "change_pct": -0.72,
+        "ma50": 464670.0,
+        "ma200": 798782.5,
         "high_52w": 1420000.0,
-        "drawdown_from_high_pct": -60.99,
+        "drawdown_from_high_pct": -61.27,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:33+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -2209,7 +2080,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-22T13:26:37+00:00"
+          "updated_at": "2026-12-23T13:02:44+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -2232,18 +2103,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 66,
+        "id": 95,
         "symbol": "2317.TW",
-        "as_of": "2026-12-22T05:30:05+00:00",
-        "price": 225.5,
-        "prev_close": 228.0,
-        "change_pct": -1.1,
-        "ma50": 229.13,
-        "ma200": 238.68,
+        "as_of": "2026-12-23T05:30:09+00:00",
+        "price": 219.5,
+        "prev_close": 225.5,
+        "change_pct": -2.66,
+        "ma50": 228.72,
+        "ma200": 238.65,
         "high_52w": 309.0,
-        "drawdown_from_high_pct": -27.02,
+        "drawdown_from_high_pct": -28.96,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:32+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -2312,7 +2183,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
+          "checked_at": "2026-12-23T13:02:44+00:00",
           "entities": [],
           "sensational_flags": [],
           "conflict_event_ids": []
@@ -2334,18 +2205,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 65,
+        "id": 94,
         "symbol": "AVGO",
-        "as_of": "2026-12-21T21:00:01+00:00",
-        "price": 399.79,
+        "as_of": "2026-12-22T21:00:01+00:00",
+        "price": 388.94,
         "prev_close": 391.05,
-        "change_pct": 2.24,
+        "change_pct": -0.54,
         "ma50": 335.54,
         "ma200": 368.59,
         "high_52w": 481.57,
-        "drawdown_from_high_pct": -16.98,
+        "drawdown_from_high_pct": -19.24,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-22T13:26:32+00:00"
+        "fetched_at": "2026-12-23T13:02:39+00:00"
       },
       "suppliers": [
         {
