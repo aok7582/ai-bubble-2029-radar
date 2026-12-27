@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-26T12:22:58+00:00",
+  "exported_at": "2026-12-27T12:37:24+00:00",
   "dossiers": {
     "SK_HYNIX": {
       "found": true,
@@ -21,7 +21,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 188,
+        "id": 217,
         "symbol": "000660.KS",
         "as_of": "2026-12-24T06:30:03+00:00",
         "price": 1178000.0,
@@ -32,7 +32,7 @@
         "high_52w": 2919000.0,
         "drawdown_from_high_pct": -59.64,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:50+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [
         {
@@ -153,7 +153,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         },
         {
           "id": 2,
@@ -169,7 +169,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         },
         {
           "id": 3,
@@ -185,7 +185,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -210,7 +210,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 179,
+        "id": 208,
         "symbol": "NVDA",
         "as_of": "2026-12-24T18:00:00+00:00",
         "price": 141.83,
@@ -221,7 +221,7 @@
         "high_52w": 239.24,
         "drawdown_from_high_pct": -40.72,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:48+00:00"
+        "fetched_at": "2026-12-27T12:37:18+00:00"
       },
       "suppliers": [
         {
@@ -292,7 +292,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -315,7 +315,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:56+00:00",
+          "checked_at": "2026-12-27T12:37:22+00:00",
           "entities": [
             "CRWV",
             "NVDA"
@@ -341,7 +341,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "NVDA"
           ],
@@ -366,7 +366,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "NVDA"
           ],
@@ -391,7 +391,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:57+00:00",
+          "checked_at": "2026-12-27T12:37:22+00:00",
           "entities": [
             "JENSEN_HUANG",
             "NVDA",
@@ -496,7 +496,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 180,
+        "id": 209,
         "symbol": "TSM",
         "as_of": "2026-12-24T18:00:02+00:00",
         "price": 348.11,
@@ -507,7 +507,7 @@
         "high_52w": 485.8,
         "drawdown_from_high_pct": -28.34,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:49+00:00"
+        "fetched_at": "2026-12-27T12:37:18+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -547,7 +547,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -571,7 +571,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 190,
+        "id": 219,
         "symbol": "042700.KS",
         "as_of": "2026-12-24T06:30:24+00:00",
         "price": 165100.0,
@@ -582,7 +582,7 @@
         "high_52w": 409500.0,
         "drawdown_from_high_pct": -59.68,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:51+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -612,7 +612,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -635,7 +635,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 189,
+        "id": 218,
         "symbol": "005930.KS",
         "as_of": "2026-12-24T06:30:03+00:00",
         "price": 183700.0,
@@ -646,7 +646,7 @@
         "high_52w": 362500.0,
         "drawdown_from_high_pct": -49.32,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:51+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [],
       "customers": [],
@@ -671,7 +671,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 193,
+        "id": 222,
         "symbol": "MSFT",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 466.63,
@@ -682,7 +682,7 @@
         "high_52w": 555.8,
         "drawdown_from_high_pct": -16.04,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:52+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [
         {
@@ -752,7 +752,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         },
         {
           "id": 6,
@@ -768,7 +768,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -791,7 +791,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "MSFT",
             "SATYA_NADELLA"
@@ -845,7 +845,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 194,
+        "id": 223,
         "symbol": "GOOGL",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 292.91,
@@ -856,7 +856,7 @@
         "high_52w": 402.62,
         "drawdown_from_high_pct": -27.25,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:52+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [
         {
@@ -892,7 +892,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -948,31 +948,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 41,
-          "content_hash": "3bc2b055e495b52c705e595a",
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-18T22:19:44+00:00",
-          "ingested_at": "2026-12-19T20:45:40+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-22T13:26:37+00:00",
-          "entities": [
-            "GOOGL"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -993,7 +968,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 195,
+        "id": 224,
         "symbol": "AMZN",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 274.21,
@@ -1004,7 +979,7 @@
         "high_52w": 284.02,
         "drawdown_from_high_pct": -3.45,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:52+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [
         {
@@ -1040,7 +1015,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1065,7 +1040,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "AAPL",
             "AMZN",
@@ -1093,7 +1068,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1118,7 +1093,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1143,7 +1118,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:22+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1218,7 +1193,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 196,
+        "id": 225,
         "symbol": "META",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 736.89,
@@ -1229,7 +1204,7 @@
         "high_52w": 777.59,
         "drawdown_from_high_pct": -5.23,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:53+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [],
       "customers": [],
@@ -1254,7 +1229,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "META"
           ],
@@ -1279,7 +1254,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "ANTHROPIC",
             "META",
@@ -1306,7 +1281,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "META"
           ],
@@ -1331,7 +1306,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "META"
           ],
@@ -1355,7 +1330,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 198,
+        "id": 227,
         "symbol": "CRWV",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 57.05,
@@ -1366,7 +1341,7 @@
         "high_52w": 137.98,
         "drawdown_from_high_pct": -58.65,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:53+00:00"
+        "fetched_at": "2026-12-27T12:37:20+00:00"
       },
       "suppliers": [
         {
@@ -1417,7 +1392,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1440,7 +1415,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:56+00:00",
+          "checked_at": "2026-12-27T12:37:22+00:00",
           "entities": [
             "CRWV",
             "NVDA"
@@ -1495,7 +1470,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1518,7 +1493,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1543,7 +1518,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1569,7 +1544,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:57+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "FED",
             "SAM_ALTMAN"
@@ -1595,7 +1570,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "ANTHROPIC",
             "META",
@@ -1622,7 +1597,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1647,7 +1622,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1673,7 +1648,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1699,7 +1674,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1849,7 +1824,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 184,
+        "id": 213,
         "symbol": "CEG",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 280.65,
@@ -1860,7 +1835,7 @@
         "high_52w": 366.25,
         "drawdown_from_high_pct": -23.37,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:49+00:00"
+        "fetched_at": "2026-12-27T12:37:18+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1890,7 +1865,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1914,7 +1889,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 186,
+        "id": 215,
         "symbol": "267260.KS",
         "as_of": "2026-12-24T06:30:03+00:00",
         "price": 552000.0,
@@ -1925,7 +1900,7 @@
         "high_52w": 1420000.0,
         "drawdown_from_high_pct": -61.13,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:50+00:00"
+        "fetched_at": "2026-12-27T12:37:19+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1955,7 +1930,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-26T12:22:58+00:00"
+          "updated_at": "2026-12-27T12:37:24+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1978,7 +1953,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 182,
+        "id": 211,
         "symbol": "2317.TW",
         "as_of": "2026-12-24T05:30:09+00:00",
         "price": 225.0,
@@ -1989,7 +1964,7 @@
         "high_52w": 309.0,
         "drawdown_from_high_pct": -27.18,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:49+00:00"
+        "fetched_at": "2026-12-27T12:37:18+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -2058,7 +2033,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
+          "checked_at": "2026-12-27T12:37:23+00:00",
           "entities": [
             "NVDA"
           ],
@@ -2105,7 +2080,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 181,
+        "id": 210,
         "symbol": "AVGO",
         "as_of": "2026-12-24T18:00:01+00:00",
         "price": 398.38,
@@ -2116,7 +2091,7 @@
         "high_52w": 481.57,
         "drawdown_from_high_pct": -17.27,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-26T12:22:49+00:00"
+        "fetched_at": "2026-12-27T12:37:18+00:00"
       },
       "suppliers": [
         {
