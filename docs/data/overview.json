@@ -1,8 +1,8 @@
 {
-  "exported_at": "2026-12-28T15:30:02+00:00",
+  "exported_at": "2026-12-29T14:29:15+00:00",
   "assessment": {
-    "id": 18,
-    "assessed_at": "2026-12-28T15:30:02+00:00",
+    "id": 19,
+    "assessed_at": "2026-12-29T14:29:15+00:00",
     "phase": "PHASE_1_ACCUMULATE",
     "phase_label": "第一階段：應用擴散與佈局乘浪期",
     "bubble_heat_score": 18.0,
@@ -14,13 +14,13 @@
     "blocked_unverified_events": 100,
     "system_health_status": "DEGRADED",
     "triggers": [
-      "美國 10 年期公債殖利率升至 5.03%，高估值科技股與算力債折現壓力升溫",
+      "美國 10 年期公債殖利率升至 5.07%，高估值科技股與算力債折現壓力升溫",
       "美台韓算力/HBM/Neocloud 標的 NVDA, CRWV, SMCI, NBIS, 000660.KS, 042700.KS 距高點重挫逾 40%，槓桿與週期加速出清"
     ]
   },
   "self_check": {
-    "id": 17,
-    "run_at": "2026-12-28T15:30:02+00:00",
+    "id": 18,
+    "run_at": "2026-12-29T14:29:15+00:00",
     "overall_status": "DEGRADED",
     "health_score": 96,
     "checks": [
@@ -86,7 +86,7 @@
         "name": "資料庫自動滾動備份",
         "status": "PASS",
         "critical": false,
-        "detail": "已建立最新備份 radar_backup_20261228_153002.db（自動保留最近 14 份）。"
+        "detail": "已建立最新備份 radar_backup_20261229_142915.db（自動保留最近 14 份）。"
       }
     ],
     "recommendations": [
@@ -95,410 +95,410 @@
   },
   "market": {
     "000660.KS": {
-      "id": 246,
+      "id": 275,
       "symbol": "000660.KS",
-      "as_of": "2026-12-28T06:30:17+00:00",
-      "price": 1134000.0,
-      "prev_close": 1177000.0,
-      "change_pct": -3.65,
-      "ma50": 1235260.0,
-      "ma200": 1563540.0,
+      "as_of": "2026-12-29T06:30:15+00:00",
+      "price": 1157000.0,
+      "prev_close": 1134000.0,
+      "change_pct": 2.03,
+      "ma50": 1230100.0,
+      "ma200": 1566195.0,
       "high_52w": 2919000.0,
-      "drawdown_from_high_pct": -61.15,
+      "drawdown_from_high_pct": -60.36,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "005930.KS": {
-      "id": 247,
+      "id": 276,
       "symbol": "005930.KS",
-      "as_of": "2026-12-28T06:30:14+00:00",
-      "price": 178700.0,
-      "prev_close": 180800.0,
-      "change_pct": -1.16,
-      "ma50": 196860.0,
-      "ma200": 242150.25,
+      "as_of": "2026-12-29T06:30:12+00:00",
+      "price": 181100.0,
+      "prev_close": 178700.0,
+      "change_pct": 1.34,
+      "ma50": 195386.0,
+      "ma200": 242140.75,
       "high_52w": 362500.0,
-      "drawdown_from_high_pct": -50.7,
+      "drawdown_from_high_pct": -50.04,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "042700.KS": {
-      "id": 248,
+      "id": 277,
       "symbol": "042700.KS",
-      "as_of": "2026-12-28T06:30:12+00:00",
-      "price": 158300.0,
-      "prev_close": 168200.0,
-      "change_pct": -5.89,
-      "ma50": 175644.0,
-      "ma200": 244878.0,
+      "as_of": "2026-12-29T06:30:06+00:00",
+      "price": 163900.0,
+      "prev_close": 158300.0,
+      "change_pct": 3.54,
+      "ma50": 173648.0,
+      "ma200": 243296.5,
       "high_52w": 409500.0,
-      "drawdown_from_high_pct": -61.34,
+      "drawdown_from_high_pct": -59.98,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "2317.TW": {
-      "id": 240,
+      "id": 269,
       "symbol": "2317.TW",
-      "as_of": "2026-12-28T05:30:06+00:00",
-      "price": 223.0,
-      "prev_close": 225.0,
-      "change_pct": -0.89,
-      "ma50": 228.03,
-      "ma200": 238.72,
+      "as_of": "2026-12-29T05:30:10+00:00",
+      "price": 229.0,
+      "prev_close": 223.0,
+      "change_pct": 2.69,
+      "ma50": 227.73,
+      "ma200": 238.82,
       "high_52w": 309.0,
-      "drawdown_from_high_pct": -27.83,
+      "drawdown_from_high_pct": -25.89,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "2382.TW": {
-      "id": 241,
+      "id": 270,
       "symbol": "2382.TW",
-      "as_of": "2026-12-28T05:30:15+00:00",
-      "price": 295.5,
-      "prev_close": 296.0,
-      "change_pct": -0.17,
-      "ma50": 287.07,
-      "ma200": 319.95,
+      "as_of": "2026-12-29T05:30:15+00:00",
+      "price": 292.0,
+      "prev_close": 295.5,
+      "change_pct": -1.18,
+      "ma50": 286.47,
+      "ma200": 320.0,
       "high_52w": 417.0,
-      "drawdown_from_high_pct": -29.14,
+      "drawdown_from_high_pct": -29.98,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "267260.KS": {
-      "id": 244,
+      "id": 273,
       "symbol": "267260.KS",
-      "as_of": "2026-12-28T06:30:21+00:00",
-      "price": 541000.0,
-      "prev_close": 550000.0,
-      "change_pct": -1.64,
-      "ma50": 465970.0,
-      "ma200": 796622.5,
+      "as_of": "2026-12-29T06:30:12+00:00",
+      "price": 578000.0,
+      "prev_close": 541000.0,
+      "change_pct": 6.84,
+      "ma50": 467530.0,
+      "ma200": 792842.5,
       "high_52w": 1420000.0,
-      "drawdown_from_high_pct": -61.9,
+      "drawdown_from_high_pct": -59.3,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "298040.KS": {
-      "id": 245,
+      "id": 274,
       "symbol": "298040.KS",
-      "as_of": "2026-12-28T06:30:07+00:00",
-      "price": 2167000.0,
-      "prev_close": 2210000.0,
-      "change_pct": -1.95,
-      "ma50": 1938380.0,
-      "ma200": 2773940.0,
+      "as_of": "2026-12-29T06:30:14+00:00",
+      "price": 2303000.0,
+      "prev_close": 2167000.0,
+      "change_pct": 6.28,
+      "ma50": 1950540.0,
+      "ma200": 2771955.0,
       "high_52w": 4601000.0,
-      "drawdown_from_high_pct": -52.9,
+      "drawdown_from_high_pct": -49.95,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "AAPL": {
-      "id": 255,
+      "id": 284,
       "symbol": "AAPL",
-      "as_of": "2026-12-28T15:29:53+00:00",
-      "price": 343.81,
+      "as_of": "2026-12-28T21:00:01+00:00",
+      "price": 343.76,
       "prev_close": 345.67,
-      "change_pct": -0.54,
+      "change_pct": -0.55,
       "ma50": 345.72,
       "ma200": 312.75,
       "high_52w": 358.54,
-      "drawdown_from_high_pct": -4.11,
+      "drawdown_from_high_pct": -4.12,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "AMZN": {
-      "id": 253,
+      "id": 282,
       "symbol": "AMZN",
-      "as_of": "2026-12-28T15:29:53+00:00",
-      "price": 274.64,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 274.04,
       "prev_close": 274.21,
-      "change_pct": 0.16,
-      "ma50": 258.1,
+      "change_pct": -0.06,
+      "ma50": 258.08,
       "ma200": 251.21,
       "high_52w": 284.02,
-      "drawdown_from_high_pct": -3.3,
+      "drawdown_from_high_pct": -3.51,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "AVGO": {
-      "id": 239,
+      "id": 268,
       "symbol": "AVGO",
-      "as_of": "2026-12-28T15:29:53+00:00",
-      "price": 397.25,
+      "as_of": "2026-12-28T21:00:01+00:00",
+      "price": 404.12,
       "prev_close": 398.38,
-      "change_pct": -0.28,
-      "ma50": 339.17,
-      "ma200": 369.68,
+      "change_pct": 1.44,
+      "ma50": 339.31,
+      "ma200": 369.72,
       "high_52w": 481.57,
-      "drawdown_from_high_pct": -17.51,
+      "drawdown_from_high_pct": -16.08,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "CEG": {
-      "id": 242,
+      "id": 271,
       "symbol": "CEG",
-      "as_of": "2026-12-28T15:29:51+00:00",
-      "price": 274.85,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 275.06,
       "prev_close": 280.65,
-      "change_pct": -2.07,
+      "change_pct": -1.99,
       "ma50": 257.89,
       "ma200": 272.34,
       "high_52w": 366.25,
-      "drawdown_from_high_pct": -24.96,
+      "drawdown_from_high_pct": -24.9,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "CRWV": {
-      "id": 256,
+      "id": 285,
       "symbol": "CRWV",
-      "as_of": "2026-12-28T15:29:55+00:00",
-      "price": 56.42,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 57.79,
       "prev_close": 57.05,
-      "change_pct": -1.1,
-      "ma50": 51.15,
+      "change_pct": 1.3,
+      "ma50": 51.18,
       "ma200": 83.34,
       "high_52w": 137.98,
-      "drawdown_from_high_pct": -59.11,
+      "drawdown_from_high_pct": -58.12,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "EWY": {
-      "id": 249,
+      "id": 278,
       "symbol": "EWY",
-      "as_of": "2026-12-28T15:29:52+00:00",
-      "price": 124.35,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 124.96,
       "prev_close": 126.69,
-      "change_pct": -1.85,
-      "ma50": 141.81,
+      "change_pct": -1.37,
+      "ma50": 141.83,
       "ma200": 164.5,
       "high_52w": 219.2,
-      "drawdown_from_high_pct": -43.27,
+      "drawdown_from_high_pct": -42.99,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "GOOGL": {
-      "id": 252,
+      "id": 281,
       "symbol": "GOOGL",
-      "as_of": "2026-12-28T15:29:55+00:00",
-      "price": 288.63,
+      "as_of": "2026-12-28T21:00:01+00:00",
+      "price": 290.16,
       "prev_close": 292.91,
-      "change_pct": -1.46,
-      "ma50": 291.41,
-      "ma200": 333.82,
+      "change_pct": -0.94,
+      "ma50": 291.44,
+      "ma200": 333.83,
       "high_52w": 402.62,
-      "drawdown_from_high_pct": -28.31,
+      "drawdown_from_high_pct": -27.93,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "HYG": {
-      "id": 236,
+      "id": 265,
       "symbol": "HYG",
-      "as_of": "2026-12-28T15:29:49+00:00",
-      "price": 76.36,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 76.29,
       "prev_close": 76.37,
-      "change_pct": -0.02,
-      "ma50": 76.69,
+      "change_pct": -0.1,
+      "ma50": 76.68,
       "ma200": 78.72,
       "high_52w": 81.18,
-      "drawdown_from_high_pct": -5.94,
+      "drawdown_from_high_pct": -6.02,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:53+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "KRW=X": {
-      "id": 250,
+      "id": 279,
       "symbol": "KRW=X",
-      "as_of": "2026-12-28T15:29:48+00:00",
-      "price": 1338.69,
-      "prev_close": 1336.25,
-      "change_pct": 0.18,
-      "ma50": 1333.56,
-      "ma200": 1422.72,
+      "as_of": "2026-12-29T14:29:03+00:00",
+      "price": 1330.48,
+      "prev_close": 1333.25,
+      "change_pct": -0.21,
+      "ma50": 1333.39,
+      "ma200": 1421.82,
       "high_52w": 1554.48,
-      "drawdown_from_high_pct": -13.88,
+      "drawdown_from_high_pct": -14.41,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "META": {
-      "id": 254,
+      "id": 283,
       "symbol": "META",
-      "as_of": "2026-12-28T15:29:53+00:00",
-      "price": 728.88,
+      "as_of": "2026-12-28T21:00:01+00:00",
+      "price": 729.11,
       "prev_close": 736.89,
-      "change_pct": -1.09,
-      "ma50": 648.74,
+      "change_pct": -1.06,
+      "ma50": 648.75,
       "ma200": 630.12,
       "high_52w": 777.59,
-      "drawdown_from_high_pct": -6.26,
+      "drawdown_from_high_pct": -6.23,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "MSFT": {
-      "id": 251,
+      "id": 280,
       "symbol": "MSFT",
-      "as_of": "2026-12-28T15:29:50+00:00",
-      "price": 464.88,
+      "as_of": "2026-12-28T21:00:01+00:00",
+      "price": 463.73,
       "prev_close": 466.63,
-      "change_pct": -0.38,
-      "ma50": 494.16,
-      "ma200": 450.79,
+      "change_pct": -0.62,
+      "ma50": 494.14,
+      "ma200": 450.78,
       "high_52w": 555.8,
-      "drawdown_from_high_pct": -16.36,
+      "drawdown_from_high_pct": -16.57,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:55+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "NBIS": {
-      "id": 257,
+      "id": 286,
       "symbol": "NBIS",
-      "as_of": "2026-12-28T15:29:55+00:00",
-      "price": 91.8,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 93.86,
       "prev_close": 95.17,
-      "change_pct": -3.54,
-      "ma50": 119.42,
-      "ma200": 179.52,
+      "change_pct": -1.38,
+      "ma50": 119.46,
+      "ma200": 179.54,
       "high_52w": 286.69,
-      "drawdown_from_high_pct": -67.98,
+      "drawdown_from_high_pct": -67.26,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "NVDA": {
-      "id": 237,
+      "id": 266,
       "symbol": "NVDA",
-      "as_of": "2026-12-28T15:29:52+00:00",
-      "price": 139.78,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 141.85,
       "prev_close": 141.83,
-      "change_pct": -1.45,
-      "ma50": 165.66,
-      "ma200": 197.85,
+      "change_pct": 0.01,
+      "ma50": 165.7,
+      "ma200": 197.86,
       "high_52w": 239.24,
-      "drawdown_from_high_pct": -41.57,
+      "drawdown_from_high_pct": -40.71,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:53+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "ORCL": {
-      "id": 259,
+      "id": 288,
       "symbol": "ORCL",
-      "as_of": "2026-12-28T15:29:55+00:00",
-      "price": 117.05,
+      "as_of": "2026-12-28T21:03:44+00:00",
+      "price": 117.71,
       "prev_close": 120.04,
-      "change_pct": -2.49,
-      "ma50": 116.5,
-      "ma200": 147.82,
+      "change_pct": -1.94,
+      "ma50": 116.52,
+      "ma200": 147.83,
       "high_52w": 248.15,
-      "drawdown_from_high_pct": -52.83,
+      "drawdown_from_high_pct": -52.56,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "PLTR": {
-      "id": 261,
+      "id": 290,
       "symbol": "PLTR",
-      "as_of": "2026-12-28T15:29:55+00:00",
-      "price": 206.67,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 206.82,
       "prev_close": 208.16,
-      "change_pct": -0.72,
-      "ma50": 180.7,
+      "change_pct": -0.64,
+      "ma50": 180.71,
       "ma200": 159.18,
       "high_52w": 209.05,
-      "drawdown_from_high_pct": -1.14,
+      "drawdown_from_high_pct": -1.07,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:57+00:00"
+      "fetched_at": "2026-12-29T14:29:10+00:00"
     },
     "QQQ": {
-      "id": 233,
+      "id": 262,
       "symbol": "QQQ",
-      "as_of": "2026-12-28T15:29:50+00:00",
-      "price": 676.18,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 678.67,
       "prev_close": 680.84,
-      "change_pct": -0.68,
-      "ma50": 671.81,
-      "ma200": 688.95,
+      "change_pct": -0.32,
+      "ma50": 671.86,
+      "ma200": 688.96,
       "high_52w": 759.66,
-      "drawdown_from_high_pct": -10.99,
+      "drawdown_from_high_pct": -10.66,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:53+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "SMCI": {
-      "id": 258,
+      "id": 287,
       "symbol": "SMCI",
-      "as_of": "2026-12-28T15:29:55+00:00",
-      "price": 27.02,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 26.73,
       "prev_close": 27.68,
-      "change_pct": -2.4,
+      "change_pct": -3.43,
       "ma50": 27.21,
       "ma200": 31.47,
       "high_52w": 50.17,
-      "drawdown_from_high_pct": -46.15,
+      "drawdown_from_high_pct": -46.72,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "TSLA": {
-      "id": 260,
+      "id": 289,
       "symbol": "TSLA",
-      "as_of": "2026-12-28T15:29:53+00:00",
-      "price": 381.27,
+      "as_of": "2026-12-28T21:00:00+00:00",
+      "price": 385.83,
       "prev_close": 393.52,
-      "change_pct": -3.11,
-      "ma50": 383.35,
-      "ma200": 378.85,
+      "change_pct": -1.95,
+      "ma50": 383.44,
+      "ma200": 378.87,
       "high_52w": 459.64,
-      "drawdown_from_high_pct": -17.05,
+      "drawdown_from_high_pct": -16.06,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:56+00:00"
+      "fetched_at": "2026-12-29T14:29:09+00:00"
     },
     "TSM": {
-      "id": 238,
+      "id": 267,
       "symbol": "TSM",
-      "as_of": "2026-12-28T15:29:49+00:00",
-      "price": 343.91,
+      "as_of": "2026-12-28T21:00:02+00:00",
+      "price": 348.03,
       "prev_close": 348.11,
-      "change_pct": -1.21,
-      "ma50": 374.44,
-      "ma200": 401.96,
+      "change_pct": -0.02,
+      "ma50": 374.52,
+      "ma200": 401.98,
       "high_52w": 485.8,
-      "drawdown_from_high_pct": -29.21,
+      "drawdown_from_high_pct": -28.36,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "VST": {
-      "id": 243,
+      "id": 272,
       "symbol": "VST",
-      "as_of": "2026-12-28T15:29:11+00:00",
-      "price": 147.09,
+      "as_of": "2026-12-28T21:00:02+00:00",
+      "price": 147.99,
       "prev_close": 148.74,
-      "change_pct": -1.11,
-      "ma50": 134.43,
+      "change_pct": -0.5,
+      "ma50": 134.45,
       "ma200": 147.41,
       "high_52w": 180.18,
-      "drawdown_from_high_pct": -18.36,
+      "drawdown_from_high_pct": -17.87,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:54+00:00"
+      "fetched_at": "2026-12-29T14:29:08+00:00"
     },
     "^TNX": {
-      "id": 235,
+      "id": 264,
       "symbol": "^TNX",
-      "as_of": "2026-12-28T15:14:43+00:00",
-      "price": 5.03,
-      "prev_close": 5.03,
-      "change_pct": 0.0,
+      "as_of": "2026-12-29T14:14:03+00:00",
+      "price": 5.07,
+      "prev_close": 5.04,
+      "change_pct": 0.6,
       "ma50": 4.99,
       "ma200": 4.71,
       "high_52w": 5.31,
-      "drawdown_from_high_pct": -5.33,
+      "drawdown_from_high_pct": -4.61,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:53+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     },
     "^VIX": {
-      "id": 234,
+      "id": 263,
       "symbol": "^VIX",
-      "as_of": "2026-12-28T15:14:46+00:00",
-      "price": 16.13,
-      "prev_close": 14.82,
-      "change_pct": 8.84,
-      "ma50": 21.29,
-      "ma200": 18.62,
+      "as_of": "2026-12-29T14:14:01+00:00",
+      "price": 15.69,
+      "prev_close": 15.43,
+      "change_pct": 1.69,
+      "ma50": 21.22,
+      "ma200": 18.57,
       "high_52w": 35.89,
-      "drawdown_from_high_pct": -55.06,
+      "drawdown_from_high_pct": -56.28,
       "source": "yahoo_finance",
-      "fetched_at": "2026-12-28T15:29:53+00:00"
+      "fetched_at": "2026-12-29T14:29:07+00:00"
     }
   },
   "macros": {
@@ -571,6 +571,176 @@
   },
   "events": [
     {
+      "id": 166,
+      "content_hash": "976b775a263d435f38d5f63c",
+      "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "domain": "cnbc.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "POLITICS_POLICY",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-29T13:11:50+00:00",
+      "ingested_at": "2026-12-29T14:29:11+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 60,
+      "independent_source_count": 2,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:13+00:00",
+      "entities": [
+        "TRUMP"
+      ],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
+      "id": 165,
+      "content_hash": "dc111e92031c5e20027f942e",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "domain": "cnbc.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "POLITICS_POLICY",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-29T13:00:11+00:00",
+      "ingested_at": "2026-12-29T14:29:11+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 60,
+      "independent_source_count": 2,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:13+00:00",
+      "entities": [
+        "TRUMP"
+      ],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
+      "id": 163,
+      "content_hash": "1bf1ab3a7c022676c3a0105d",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "domain": "cnbc.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "POLITICS_POLICY",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-29T03:44:43+00:00",
+      "ingested_at": "2026-12-29T14:29:10+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 40,
+      "independent_source_count": 1,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:10+00:00",
+      "entities": [],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
+      "id": 167,
+      "content_hash": "facc664ac4b05f8678666278",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "domain": "techcrunch.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "GENERAL",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "ingested_at": "2026-12-29T14:29:13+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 40,
+      "independent_source_count": 1,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:14+00:00",
+      "entities": [],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
+      "id": 168,
+      "content_hash": "22f371d27ce55f63d3b3d1db",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "domain": "techcrunch.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "GENERAL",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "ingested_at": "2026-12-29T14:29:13+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 40,
+      "independent_source_count": 1,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:14+00:00",
+      "entities": [],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
+      "id": 169,
+      "content_hash": "11dd1be6eaaddcb58ffaca14",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "domain": "techcrunch.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "GENERAL",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "ingested_at": "2026-12-29T14:29:13+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 40,
+      "independent_source_count": 1,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:14+00:00",
+      "entities": [
+        "ANTHROPIC",
+        "OPENAI"
+      ],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
+      "id": 164,
+      "content_hash": "bf94abdf8ad7664545804f77",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "domain": "cnbc.com",
+      "source_tier": "tier_2_mainstream_finance_tech",
+      "category": "GENERAL",
+      "sentiment": "NEUTRAL",
+      "published_at": "2026-12-28T20:02:19+00:00",
+      "ingested_at": "2026-12-29T14:29:10+00:00",
+      "verdict": "UNVERIFIED",
+      "confidence_score": 40,
+      "independent_source_count": 1,
+      "has_official_primary_source": 0,
+      "decision_firewall_pass": 0,
+      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+      "checked_at": "2026-12-29T14:29:14+00:00",
+      "entities": [
+        "ANTHROPIC"
+      ],
+      "sensational_flags": [],
+      "conflict_event_ids": []
+    },
+    {
       "id": 154,
       "content_hash": "6ff8ee26263e46075d1761ec",
       "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
@@ -588,7 +758,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -613,7 +783,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -638,7 +808,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "FED",
         "TRUMP"
@@ -664,7 +834,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -689,7 +859,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "NVDA"
       ],
@@ -714,7 +884,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -739,7 +909,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -764,7 +934,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -787,7 +957,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "GOOGL"
       ],
@@ -812,7 +982,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -835,7 +1005,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -858,7 +1028,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -881,7 +1051,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -904,7 +1074,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -927,7 +1097,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -950,7 +1120,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -973,7 +1143,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -996,7 +1166,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:29:57+00:00",
+      "checked_at": "2026-12-29T14:29:10+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1019,7 +1189,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1044,7 +1214,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "OPENAI"
       ],
@@ -1069,7 +1239,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "META"
       ],
@@ -1094,7 +1264,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1117,7 +1287,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1140,7 +1310,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "ANTHROPIC",
         "OPENAI"
@@ -1166,7 +1336,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "KOREA_MACRO"
       ],
@@ -1191,7 +1361,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1214,7 +1384,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1237,7 +1407,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1262,7 +1432,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:01+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "FED",
         "SAM_ALTMAN"
@@ -1288,7 +1458,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1313,7 +1483,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:29:58+00:00",
+      "checked_at": "2026-12-29T14:29:11+00:00",
       "entities": [
         "ELON_MUSK",
         "TSLA"
@@ -1339,7 +1509,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:29:59+00:00",
+      "checked_at": "2026-12-29T14:29:12+00:00",
       "entities": [
         "CRWV",
         "NVDA"
@@ -1365,7 +1535,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:29:58+00:00",
+      "checked_at": "2026-12-29T14:29:11+00:00",
       "entities": [
         "FED"
       ],
@@ -1390,7 +1560,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "ANTHROPIC"
       ],
@@ -1415,7 +1585,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "AMZN"
       ],
@@ -1440,7 +1610,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "ANTHROPIC"
       ],
@@ -1465,7 +1635,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [
         "NVDA"
       ],
@@ -1490,7 +1660,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:14+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1513,7 +1683,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1538,7 +1708,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1563,7 +1733,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [
         "ANTHROPIC",
         "META",
@@ -1590,7 +1760,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1615,7 +1785,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:29:59+00:00",
+      "checked_at": "2026-12-29T14:29:12+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1638,7 +1808,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [
         "NVDA"
       ],
@@ -1663,7 +1833,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -1686,7 +1856,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [
         "OPENAI"
       ],
@@ -1711,7 +1881,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1736,7 +1906,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [
         "ANTHROPIC"
       ],
@@ -1761,7 +1931,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [
         "AAPL",
         "AMZN",
@@ -1789,7 +1959,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1814,7 +1984,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
+      "checked_at": "2026-12-29T14:29:13+00:00",
       "entities": [
         "TRUMP"
       ],
@@ -1839,7 +2009,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [
         "TSLA"
       ],
@@ -1864,175 +2034,7 @@
       "has_official_primary_source": 0,
       "decision_firewall_pass": 0,
       "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
-      "entities": [],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 118,
-      "content_hash": "ee74436612c1cc13d590740c",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "domain": "techcrunch.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "AGENT_ADOPTION",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T20:43:51+00:00",
-      "ingested_at": "2026-12-23T13:02:43+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
-      "entities": [],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 115,
-      "content_hash": "be9d6ccf925e1af4929c487a",
-      "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
-      "summary": "Trump said that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex.",
-      "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
-      "domain": "cnbc.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "POLITICS_POLICY",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T19:14:19+00:00",
-      "ingested_at": "2026-12-23T13:02:42+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:00+00:00",
-      "entities": [
-        "TRUMP"
-      ],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 116,
-      "content_hash": "d13a0dd4225ba79a06b00d39",
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "domain": "cnbc.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "GENERAL",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T18:44:50+00:00",
-      "ingested_at": "2026-12-23T13:02:42+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
-      "entities": [],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 110,
-      "content_hash": "0728cd4b505d421284db209e",
-      "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-      "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-      "domain": "cnbc.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "CEO_DECISION",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T17:52:32+00:00",
-      "ingested_at": "2026-12-23T13:02:41+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:29:58+00:00",
-      "entities": [
-        "ELON_MUSK",
-        "TSLA"
-      ],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 119,
-      "content_hash": "be6d20842bf24b0f9da1ae36",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "domain": "techcrunch.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "GENERAL",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T16:41:50+00:00",
-      "ingested_at": "2026-12-23T13:02:43+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
-      "entities": [],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 120,
-      "content_hash": "f3ba785a7e82166c702f5a4e",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "domain": "techcrunch.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "AGENT_ADOPTION",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T15:45:15+00:00",
-      "ingested_at": "2026-12-23T13:02:43+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
-      "entities": [
-        "META"
-      ],
-      "sensational_flags": [],
-      "conflict_event_ids": []
-    },
-    {
-      "id": 121,
-      "content_hash": "a5f069ea3e01883781e0dca2",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "domain": "techcrunch.com",
-      "source_tier": "tier_2_mainstream_finance_tech",
-      "category": "GENERAL",
-      "sentiment": "NEUTRAL",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "ingested_at": "2026-12-23T13:02:43+00:00",
-      "verdict": "UNVERIFIED",
-      "confidence_score": 40,
-      "independent_source_count": 1,
-      "has_official_primary_source": 0,
-      "decision_firewall_pass": 0,
-      "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-      "checked_at": "2026-12-28T15:30:02+00:00",
+      "checked_at": "2026-12-29T14:29:15+00:00",
       "entities": [],
       "sensational_flags": [],
       "conflict_event_ids": []
@@ -2277,229 +2279,229 @@
   },
   "ingestion_audits": [
     {
-      "id": 801,
-      "run_id": "daily_20261228_152953",
-      "data_type": "NEWS_EVENT",
-      "item_key": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
-      "status": "ACCEPTED",
-      "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:02+00:00"
-    },
-    {
-      "id": 800,
-      "run_id": "daily_20261228_152953",
-      "data_type": "NEWS_EVENT",
-      "item_key": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-",
-      "status": "ACCEPTED",
-      "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:02+00:00"
-    },
-    {
-      "id": 799,
-      "run_id": "daily_20261228_152953",
-      "data_type": "NEWS_EVENT",
-      "item_key": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "status": "ACCEPTED",
-      "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:02+00:00"
-    },
-    {
-      "id": 798,
-      "run_id": "daily_20261228_152953",
+      "id": 890,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:02+00:00"
+      "checked_at": "2026-12-29T14:29:15+00:00"
     },
     {
-      "id": 797,
-      "run_id": "daily_20261228_152953",
+      "id": 889,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:02+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 796,
-      "run_id": "daily_20261228_152953",
+      "id": 888,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:02+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 795,
-      "run_id": "daily_20261228_152953",
+      "id": 887,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 794,
-      "run_id": "daily_20261228_152953",
+      "id": 886,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-t",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 793,
-      "run_id": "daily_20261228_152953",
+      "id": 885,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 792,
-      "run_id": "daily_20261228_152953",
+      "id": 884,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 791,
-      "run_id": "daily_20261228_152953",
+      "id": 883,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 790,
-      "run_id": "daily_20261228_152953",
+      "id": 882,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 789,
-      "run_id": "daily_20261228_152953",
+      "id": 881,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 788,
-      "run_id": "daily_20261228_152953",
+      "id": 880,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 787,
-      "run_id": "daily_20261228_152953",
+      "id": 879,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 786,
-      "run_id": "daily_20261228_152953",
+      "id": 878,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:14+00:00"
     },
     {
-      "id": 785,
-      "run_id": "daily_20261228_152953",
+      "id": 877,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:01+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 784,
-      "run_id": "daily_20261228_152953",
+      "id": 876,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 783,
-      "run_id": "daily_20261228_152953",
+      "id": 875,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 782,
-      "run_id": "daily_20261228_152953",
+      "id": 874,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 781,
-      "run_id": "daily_20261228_152953",
+      "id": 873,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
-      "item_key": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "item_key": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "status": "ACCEPTED",
-      "reason": "格式與來源網址核對通過（domain=www.cnbc.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 780,
-      "run_id": "daily_20261228_152953",
+      "id": 872,
+      "run_id": "daily_20261229_142907",
+      "data_type": "NEWS_EVENT",
+      "item_key": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind",
+      "status": "ACCEPTED",
+      "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
+      "checked_at": "2026-12-29T14:29:13+00:00"
+    },
+    {
+      "id": 871,
+      "run_id": "daily_20261229_142907",
+      "data_type": "NEWS_EVENT",
+      "item_key": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "status": "ACCEPTED",
+      "reason": "格式與來源網址核對通過（domain=techcrunch.com）",
+      "checked_at": "2026-12-29T14:29:13+00:00"
+    },
+    {
+      "id": 870,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=www.cnbc.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 779,
-      "run_id": "daily_20261228_152953",
+      "id": 869,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=www.cnbc.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 778,
-      "run_id": "daily_20261228_152953",
+      "id": 868,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=www.cnbc.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
     },
     {
-      "id": 777,
-      "run_id": "daily_20261228_152953",
+      "id": 867,
+      "run_id": "daily_20261229_142907",
       "data_type": "NEWS_EVENT",
       "item_key": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
       "status": "ACCEPTED",
       "reason": "格式與來源網址核對通過（domain=www.cnbc.com）",
-      "checked_at": "2026-12-28T15:30:00+00:00"
+      "checked_at": "2026-12-29T14:29:13+00:00"
+    },
+    {
+      "id": 866,
+      "run_id": "daily_20261229_142907",
+      "data_type": "NEWS_EVENT",
+      "item_key": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+      "status": "ACCEPTED",
+      "reason": "格式與來源網址核對通過（domain=www.cnbc.com）",
+      "checked_at": "2026-12-29T14:29:12+00:00"
     }
   ],
   "journal": [
