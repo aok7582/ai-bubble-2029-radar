@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-29T14:29:15+00:00",
+  "exported_at": "2026-12-30T13:37:27+00:00",
   "dossiers": {
     "SK_HYNIX": {
       "found": true,
@@ -21,18 +21,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 275,
+        "id": 304,
         "symbol": "000660.KS",
-        "as_of": "2026-12-29T06:30:15+00:00",
-        "price": 1157000.0,
-        "prev_close": 1134000.0,
-        "change_pct": 2.03,
-        "ma50": 1230100.0,
-        "ma200": 1566195.0,
+        "as_of": "2026-12-30T06:30:11+00:00",
+        "price": 1124000.0,
+        "prev_close": 1157000.0,
+        "change_pct": -2.85,
+        "ma50": 1228120.0,
+        "ma200": 1567125.0,
         "high_52w": 2919000.0,
-        "drawdown_from_high_pct": -60.36,
+        "drawdown_from_high_pct": -61.49,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:08+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [
         {
@@ -153,7 +153,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         },
         {
           "id": 2,
@@ -169,7 +169,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         },
         {
           "id": 3,
@@ -185,7 +185,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -210,18 +210,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 266,
+        "id": 295,
         "symbol": "NVDA",
-        "as_of": "2026-12-28T21:00:00+00:00",
-        "price": 141.85,
-        "prev_close": 141.83,
-        "change_pct": 0.01,
-        "ma50": 165.7,
-        "ma200": 197.86,
+        "as_of": "2026-12-29T21:00:00+00:00",
+        "price": 140.11,
+        "prev_close": 141.85,
+        "change_pct": -1.23,
+        "ma50": 164.22,
+        "ma200": 197.66,
         "high_52w": 239.24,
-        "drawdown_from_high_pct": -40.71,
+        "drawdown_from_high_pct": -41.44,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:07+00:00"
+        "fetched_at": "2026-12-30T13:37:19+00:00"
       },
       "suppliers": [
         {
@@ -292,11 +292,64 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 170,
+          "content_hash": "0620b2346db1f91ca52bc080",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-30T13:33:31+00:00",
+          "ingested_at": "2026-12-30T13:37:22+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "AVGO",
+            "NVDA",
+            "OPENAI",
+            "ORCL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 183,
+          "content_hash": "2bb39ffadbfc86612f2c967e",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-29T16:05:00+00:00",
+          "ingested_at": "2026-12-30T13:37:26+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "NVDA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 152,
           "content_hash": "7f70025f5f6dcfd7ff08ec15",
@@ -315,7 +368,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "NVDA"
           ],
@@ -340,7 +393,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:12+00:00",
+          "checked_at": "2026-12-30T13:37:25+00:00",
           "entities": [
             "CRWV",
             "NVDA"
@@ -366,7 +419,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "NVDA"
           ],
@@ -391,7 +444,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:15+00:00",
+          "checked_at": "2026-12-30T13:37:24+00:00",
           "entities": [
             "NVDA"
           ],
@@ -450,31 +503,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 60,
-          "content_hash": "3b8b14f6c27e57df69c1a875",
-          "title": "Nvidia customer Megaspeed could face further action in Singapore",
-          "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T03:38:01+00:00",
-          "ingested_at": "2026-12-21T14:08:13+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-24T13:11:26+00:00",
-          "entities": [
-            "NVDA"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -496,18 +524,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 267,
+        "id": 296,
         "symbol": "TSM",
-        "as_of": "2026-12-28T21:00:02+00:00",
-        "price": 348.03,
-        "prev_close": 348.11,
-        "change_pct": -0.02,
-        "ma50": 374.52,
-        "ma200": 401.98,
+        "as_of": "2026-12-29T21:00:02+00:00",
+        "price": 342.59,
+        "prev_close": 348.03,
+        "change_pct": -1.56,
+        "ma50": 373.12,
+        "ma200": 402.0,
         "high_52w": 485.8,
-        "drawdown_from_high_pct": -28.36,
+        "drawdown_from_high_pct": -29.48,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:07+00:00"
+        "fetched_at": "2026-12-30T13:37:19+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -547,7 +575,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -571,18 +599,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 277,
+        "id": 306,
         "symbol": "042700.KS",
-        "as_of": "2026-12-29T06:30:06+00:00",
-        "price": 163900.0,
-        "prev_close": 158300.0,
-        "change_pct": 3.54,
-        "ma50": 173648.0,
-        "ma200": 243296.5,
+        "as_of": "2026-12-30T06:30:21+00:00",
+        "price": 162000.0,
+        "prev_close": 163900.0,
+        "change_pct": -1.16,
+        "ma50": 172890.0,
+        "ma200": 242486.5,
         "high_52w": 409500.0,
-        "drawdown_from_high_pct": -59.98,
+        "drawdown_from_high_pct": -60.44,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:08+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -612,7 +640,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -635,18 +663,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 276,
+        "id": 305,
         "symbol": "005930.KS",
-        "as_of": "2026-12-29T06:30:12+00:00",
-        "price": 181100.0,
-        "prev_close": 178700.0,
-        "change_pct": 1.34,
-        "ma50": 195386.0,
-        "ma200": 242140.75,
+        "as_of": "2026-12-30T06:30:15+00:00",
+        "price": 176100.0,
+        "prev_close": 181100.0,
+        "change_pct": -2.76,
+        "ma50": 194678.0,
+        "ma200": 242081.75,
         "high_52w": 362500.0,
-        "drawdown_from_high_pct": -50.04,
+        "drawdown_from_high_pct": -51.42,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:08+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [],
       "customers": [],
@@ -671,18 +699,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 280,
+        "id": 309,
         "symbol": "MSFT",
-        "as_of": "2026-12-28T21:00:01+00:00",
-        "price": 463.73,
-        "prev_close": 466.63,
-        "change_pct": -0.62,
-        "ma50": 494.14,
-        "ma200": 450.78,
+        "as_of": "2026-12-29T21:00:01+00:00",
+        "price": 461.84,
+        "prev_close": 463.73,
+        "change_pct": -0.41,
+        "ma50": 492.8,
+        "ma200": 451.11,
         "high_52w": 555.8,
-        "drawdown_from_high_pct": -16.57,
+        "drawdown_from_high_pct": -16.91,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:09+00:00"
+        "fetched_at": "2026-12-30T13:37:21+00:00"
       },
       "suppliers": [
         {
@@ -752,7 +780,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         },
         {
           "id": 6,
@@ -768,7 +796,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -798,32 +826,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 59,
-          "content_hash": "a84aa16c9a0fb341385d39a3",
-          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-          "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-          "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "CEO_DECISION",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T10:55:35+00:00",
-          "ingested_at": "2026-12-21T14:08:13+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 60,
-          "independent_source_count": 2,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-23T13:02:43+00:00",
-          "entities": [
-            "MSFT",
-            "SATYA_NADELLA"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -845,18 +847,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 281,
+        "id": 310,
         "symbol": "GOOGL",
-        "as_of": "2026-12-28T21:00:01+00:00",
-        "price": 290.16,
-        "prev_close": 292.91,
-        "change_pct": -0.94,
-        "ma50": 291.44,
-        "ma200": 333.83,
+        "as_of": "2026-12-29T21:00:01+00:00",
+        "price": 285.55,
+        "prev_close": 290.16,
+        "change_pct": -1.59,
+        "ma50": 290.34,
+        "ma200": 333.75,
         "high_52w": 402.62,
-        "drawdown_from_high_pct": -27.93,
+        "drawdown_from_high_pct": -29.08,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:09+00:00"
+        "fetched_at": "2026-12-30T13:37:21+00:00"
       },
       "suppliers": [
         {
@@ -875,6 +877,58 @@
       "ceo_decisions": [],
       "related_events": [
         {
+          "id": 175,
+          "content_hash": "4698aad84215279ce9b45729",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-29T21:08:46+00:00",
+          "ingested_at": "2026-12-30T13:37:23+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "GOOGL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 173,
+          "content_hash": "446a7e69c04fb03d92827e9c",
+          "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+          "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-29T16:16:00+00:00",
+          "ingested_at": "2026-12-30T13:37:23+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "GOOGL",
+            "TSLA"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
           "id": 161,
           "content_hash": "5ea9f130c827f00b4604e29b",
           "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -892,7 +946,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -923,56 +977,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 95,
-          "content_hash": "e535f10684099373214fffdf",
-          "title": "Another AI employee leaves Google over frontier pacing concerns",
-          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T18:13:37+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
-          "entities": [
-            "GOOGL"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 97,
-          "content_hash": "1d6b099fe1bdd6f5066765ba",
-          "title": "Proton takes on Google Translate with a privacy-focused translation service",
-          "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T17:42:29+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-25T12:59:53+00:00",
-          "entities": [
-            "GOOGL"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -993,18 +997,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 282,
+        "id": 311,
         "symbol": "AMZN",
-        "as_of": "2026-12-28T21:00:00+00:00",
-        "price": 274.04,
-        "prev_close": 274.21,
-        "change_pct": -0.06,
-        "ma50": 258.08,
-        "ma200": 251.21,
+        "as_of": "2026-12-29T21:00:01+00:00",
+        "price": 273.99,
+        "prev_close": 274.04,
+        "change_pct": -0.02,
+        "ma50": 258.56,
+        "ma200": 251.54,
         "high_52w": 284.02,
-        "drawdown_from_high_pct": -3.51,
+        "drawdown_from_high_pct": -3.53,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:09+00:00"
+        "fetched_at": "2026-12-30T13:37:21+00:00"
       },
       "suppliers": [
         {
@@ -1040,7 +1044,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "AMZN"
           ],
@@ -1065,7 +1069,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:15+00:00",
+          "checked_at": "2026-12-30T13:37:23+00:00",
           "entities": [
             "AAPL",
             "AMZN",
@@ -1149,56 +1153,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 100,
-          "content_hash": "20b6df25713da7c71a565852",
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "AGENT_ADOPTION",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T14:52:36+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 60,
-          "independent_source_count": 2,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-24T13:11:29+00:00",
-          "entities": [
-            "AMZN"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 66,
-          "content_hash": "352865341de528fc04ecdd78",
-          "title": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
-          "summary": "Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Prime Minister Anwar Ibrahim.",
-          "url": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T02:45:34+00:00",
-          "ingested_at": "2026-12-21T14:08:15+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:57+00:00",
-          "entities": [
-            "AMZN"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1218,24 +1172,49 @@
         ]
       },
       "market_snapshot": {
-        "id": 283,
+        "id": 312,
         "symbol": "META",
-        "as_of": "2026-12-28T21:00:01+00:00",
-        "price": 729.11,
-        "prev_close": 736.89,
-        "change_pct": -1.06,
-        "ma50": 648.75,
-        "ma200": 630.12,
+        "as_of": "2026-12-29T21:00:01+00:00",
+        "price": 722.07,
+        "prev_close": 729.11,
+        "change_pct": -0.97,
+        "ma50": 649.0,
+        "ma200": 630.66,
         "high_52w": 777.59,
-        "drawdown_from_high_pct": -6.23,
+        "drawdown_from_high_pct": -7.14,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:09+00:00"
+        "fetched_at": "2026-12-30T13:37:21+00:00"
       },
       "suppliers": [],
       "customers": [],
       "contracts": [],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 181,
+          "content_hash": "67b15ac75b09b6d6bac3bf68",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-30T00:02:26+00:00",
+          "ingested_at": "2026-12-30T13:37:26+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "META"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 142,
           "content_hash": "92a77808c365e86bf7742bc2",
@@ -1254,7 +1233,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "META"
           ],
@@ -1279,7 +1258,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:15+00:00",
+          "checked_at": "2026-12-30T13:37:26+00:00",
           "entities": [
             "ANTHROPIC",
             "META",
@@ -1355,18 +1334,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 285,
+        "id": 314,
         "symbol": "CRWV",
-        "as_of": "2026-12-28T21:00:00+00:00",
-        "price": 57.79,
-        "prev_close": 57.05,
-        "change_pct": 1.3,
-        "ma50": 51.18,
-        "ma200": 83.34,
+        "as_of": "2026-12-29T21:00:00+00:00",
+        "price": 56.46,
+        "prev_close": 57.79,
+        "change_pct": -2.3,
+        "ma50": 51.08,
+        "ma200": 83.22,
         "high_52w": 137.98,
-        "drawdown_from_high_pct": -58.12,
+        "drawdown_from_high_pct": -59.08,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:09+00:00"
+        "fetched_at": "2026-12-30T13:37:21+00:00"
       },
       "suppliers": [
         {
@@ -1417,7 +1396,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1440,7 +1419,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:12+00:00",
+          "checked_at": "2026-12-30T13:37:25+00:00",
           "entities": [
             "CRWV",
             "NVDA"
@@ -1495,11 +1474,67 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 170,
+          "content_hash": "0620b2346db1f91ca52bc080",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-30T13:33:31+00:00",
+          "ingested_at": "2026-12-30T13:37:22+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "AVGO",
+            "NVDA",
+            "OPENAI",
+            "ORCL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 174,
+          "content_hash": "fa516fb3dd5ca0c92d0191a5",
+          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "CEO_DECISION",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-29T21:53:43+00:00",
+          "ingested_at": "2026-12-30T13:37:23+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "DARIO_AMODEI",
+            "ELON_MUSK",
+            "MARK_ZUCKERBERG",
+            "SAM_ALTMAN"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 169,
           "content_hash": "11dd1be6eaaddcb58ffaca14",
@@ -1518,7 +1553,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1544,7 +1579,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1569,7 +1604,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1595,7 +1630,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "FED",
             "SAM_ALTMAN"
@@ -1621,7 +1656,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:15+00:00",
+          "checked_at": "2026-12-30T13:37:26+00:00",
           "entities": [
             "ANTHROPIC",
             "META",
@@ -1648,7 +1683,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:15+00:00",
+          "checked_at": "2026-12-30T13:37:24+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1731,131 +1766,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 96,
-          "content_hash": "4a086caca8e4a7e168934372",
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T18:05:35+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-26T12:22:58+00:00",
-          "entities": [
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 99,
-          "content_hash": "71e46ac334bf241f440941f0",
-          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "AGENT_ADOPTION",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T16:42:11+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-24T13:11:29+00:00",
-          "entities": [
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 87,
-          "content_hash": "e820f9450e0bd7e2e357e0ba",
-          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-          "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T14:37:49+00:00",
-          "ingested_at": "2026-12-22T13:26:35+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-24T13:11:28+00:00",
-          "entities": [
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 101,
-          "content_hash": "f53b20c9dfcae7f1c1a49775",
-          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T14:34:10+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-24T13:11:28+00:00",
-          "entities": [
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 61,
-          "content_hash": "f4f2244fe31440d9a9bd1a0a",
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T12:26:24+00:00",
-          "ingested_at": "2026-12-21T14:08:13+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-24T13:11:27+00:00",
-          "entities": [
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1875,18 +1785,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 271,
+        "id": 300,
         "symbol": "CEG",
-        "as_of": "2026-12-28T21:00:00+00:00",
-        "price": 275.06,
-        "prev_close": 280.65,
-        "change_pct": -1.99,
-        "ma50": 257.89,
-        "ma200": 272.34,
+        "as_of": "2026-12-29T21:00:01+00:00",
+        "price": 278.82,
+        "prev_close": 275.06,
+        "change_pct": 1.37,
+        "ma50": 258.04,
+        "ma200": 272.22,
         "high_52w": 366.25,
-        "drawdown_from_high_pct": -24.9,
+        "drawdown_from_high_pct": -23.87,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:08+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1916,7 +1826,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1940,18 +1850,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 273,
+        "id": 302,
         "symbol": "267260.KS",
-        "as_of": "2026-12-29T06:30:12+00:00",
-        "price": 578000.0,
-        "prev_close": 541000.0,
-        "change_pct": 6.84,
-        "ma50": 467530.0,
-        "ma200": 792842.5,
+        "as_of": "2026-12-30T06:30:25+00:00",
+        "price": 575000.0,
+        "prev_close": 578000.0,
+        "change_pct": -0.52,
+        "ma50": 469280.0,
+        "ma200": 791012.5,
         "high_52w": 1420000.0,
-        "drawdown_from_high_pct": -59.3,
+        "drawdown_from_high_pct": -59.51,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:08+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1981,7 +1891,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-29T14:29:15+00:00"
+          "updated_at": "2026-12-30T13:37:27+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -2004,18 +1914,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 269,
+        "id": 298,
         "symbol": "2317.TW",
-        "as_of": "2026-12-29T05:30:10+00:00",
-        "price": 229.0,
-        "prev_close": 223.0,
-        "change_pct": 2.69,
-        "ma50": 227.73,
-        "ma200": 238.82,
+        "as_of": "2026-12-30T05:30:06+00:00",
+        "price": 225.5,
+        "prev_close": 229.0,
+        "change_pct": -1.53,
+        "ma50": 227.45,
+        "ma200": 238.85,
         "high_52w": 309.0,
-        "drawdown_from_high_pct": -25.89,
+        "drawdown_from_high_pct": -27.02,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:07+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -2084,7 +1994,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-29T14:29:14+00:00",
+          "checked_at": "2026-12-30T13:37:27+00:00",
           "entities": [
             "NVDA"
           ],
@@ -2131,18 +2041,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 268,
+        "id": 297,
         "symbol": "AVGO",
-        "as_of": "2026-12-28T21:00:01+00:00",
-        "price": 404.12,
-        "prev_close": 398.38,
-        "change_pct": 1.44,
-        "ma50": 339.31,
-        "ma200": 369.72,
+        "as_of": "2026-12-29T21:00:01+00:00",
+        "price": 397.98,
+        "prev_close": 404.12,
+        "change_pct": -1.52,
+        "ma50": 340.69,
+        "ma200": 370.09,
         "high_52w": 481.57,
-        "drawdown_from_high_pct": -16.08,
+        "drawdown_from_high_pct": -17.36,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-29T14:29:07+00:00"
+        "fetched_at": "2026-12-30T13:37:20+00:00"
       },
       "suppliers": [
         {
@@ -2159,7 +2069,36 @@
       "customers": [],
       "contracts": [],
       "ceo_decisions": [],
-      "related_events": []
+      "related_events": [
+        {
+          "id": 170,
+          "content_hash": "0620b2346db1f91ca52bc080",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-30T13:33:31+00:00",
+          "ingested_at": "2026-12-30T13:37:22+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2026-12-30T13:37:27+00:00",
+          "entities": [
+            "AVGO",
+            "NVDA",
+            "OPENAI",
+            "ORCL"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        }
+      ]
     }
   }
 }
