@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-31T13:51:29+00:00",
+  "exported_at": "2027-01-01T14:27:35+00:00",
   "dossiers": {
     "SK_HYNIX": {
       "found": true,
@@ -21,7 +21,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 333,
+        "id": 362,
         "symbol": "000660.KS",
         "as_of": "2026-12-30T06:30:11+00:00",
         "price": 1124000.0,
@@ -32,7 +32,7 @@
         "high_52w": 2919000.0,
         "drawdown_from_high_pct": -61.49,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:24+00:00"
+        "fetched_at": "2027-01-01T14:27:28+00:00"
       },
       "suppliers": [
         {
@@ -153,7 +153,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         },
         {
           "id": 2,
@@ -169,7 +169,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         },
         {
           "id": 3,
@@ -185,7 +185,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -210,18 +210,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 324,
+        "id": 353,
         "symbol": "NVDA",
-        "as_of": "2026-12-30T21:00:00+00:00",
-        "price": 136.67,
-        "prev_close": 140.11,
-        "change_pct": -2.46,
-        "ma50": 162.61,
-        "ma200": 197.43,
+        "as_of": "2026-12-31T21:00:00+00:00",
+        "price": 134.85,
+        "prev_close": 136.67,
+        "change_pct": -1.33,
+        "ma50": 160.98,
+        "ma200": 197.19,
         "high_52w": 239.24,
-        "drawdown_from_high_pct": -42.87,
+        "drawdown_from_high_pct": -43.63,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:23+00:00"
+        "fetched_at": "2027-01-01T14:27:27+00:00"
       },
       "suppliers": [
         {
@@ -292,7 +292,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "關鍵觀察點：若 2027-2028 傳出 LTA 展延停滯或預付款縮水，即為 2029 算力泡沫見頂領先訊號。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -315,7 +315,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "AVGO",
             "NVDA",
@@ -343,7 +343,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "NVDA"
           ],
@@ -368,7 +368,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "NVDA"
           ],
@@ -450,33 +450,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 83,
-          "content_hash": "0db46c7bf59fc780a5a7773a",
-          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-          "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "POLITICS_POLICY",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T22:08:11+00:00",
-          "ingested_at": "2026-12-22T13:26:35+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-27T12:37:22+00:00",
-          "entities": [
-            "JENSEN_HUANG",
-            "NVDA",
-            "TRUMP"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -498,18 +471,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 325,
+        "id": 354,
         "symbol": "TSM",
-        "as_of": "2026-12-30T21:00:02+00:00",
-        "price": 341.38,
-        "prev_close": 342.59,
-        "change_pct": -0.35,
-        "ma50": 371.54,
-        "ma200": 402.01,
+        "as_of": "2026-12-31T21:00:02+00:00",
+        "price": 339.09,
+        "prev_close": 341.38,
+        "change_pct": -0.67,
+        "ma50": 369.82,
+        "ma200": 401.97,
         "high_52w": 485.8,
-        "drawdown_from_high_pct": -29.73,
+        "drawdown_from_high_pct": -30.2,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:23+00:00"
+        "fetched_at": "2027-01-01T14:27:27+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -549,7 +522,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://news.skhynix.com/",
           "notes": "強化 SK 海力士＋台積電＋Nvidia 三角同盟壁壘。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -573,7 +546,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 335,
+        "id": 364,
         "symbol": "042700.KS",
         "as_of": "2026-12-30T06:30:21+00:00",
         "price": 162000.0,
@@ -584,7 +557,7 @@
         "high_52w": 409500.0,
         "drawdown_from_high_pct": -60.44,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:24+00:00"
+        "fetched_at": "2027-01-01T14:27:28+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -614,7 +587,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/technology/",
           "notes": "若韓美半導體新訂單公告頻率驟降，代表韓國 HBM 擴產週期進入尾聲。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -637,7 +610,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 334,
+        "id": 363,
         "symbol": "005930.KS",
         "as_of": "2026-12-30T06:30:15+00:00",
         "price": 176100.0,
@@ -648,7 +621,7 @@
         "high_52w": 362500.0,
         "drawdown_from_high_pct": -51.42,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:24+00:00"
+        "fetched_at": "2027-01-01T14:27:28+00:00"
       },
       "suppliers": [],
       "customers": [],
@@ -673,18 +646,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 338,
+        "id": 367,
         "symbol": "MSFT",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 462.17,
-        "prev_close": 461.84,
-        "change_pct": 0.07,
-        "ma50": 491.37,
-        "ma200": 451.42,
+        "as_of": "2026-12-31T21:00:01+00:00",
+        "price": 457.31,
+        "prev_close": 462.17,
+        "change_pct": -1.05,
+        "ma50": 489.88,
+        "ma200": 451.71,
         "high_52w": 555.8,
-        "drawdown_from_high_pct": -16.85,
+        "drawdown_from_high_pct": -17.72,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:24+00:00"
+        "fetched_at": "2027-01-01T14:27:29+00:00"
       },
       "suppliers": [
         {
@@ -754,7 +727,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         },
         {
           "id": 6,
@@ -770,38 +743,11 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
-      "related_events": [
-        {
-          "id": 91,
-          "content_hash": "ee52f29d7baa5a5ff83ac594",
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "domain": "techcrunch.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "CEO_DECISION",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T21:55:48+00:00",
-          "ingested_at": "2026-12-22T13:26:36+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 60,
-          "independent_source_count": 2,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-28T15:30:02+00:00",
-          "entities": [
-            "MSFT",
-            "SATYA_NADELLA"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        }
-      ]
+      "related_events": []
     },
     "GOOGL": {
       "found": true,
@@ -821,18 +767,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 339,
+        "id": 368,
         "symbol": "GOOGL",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 282.05,
-        "prev_close": 285.55,
-        "change_pct": -1.23,
-        "ma50": 289.1,
-        "ma200": 333.63,
+        "as_of": "2026-12-31T21:00:00+00:00",
+        "price": 281.25,
+        "prev_close": 282.05,
+        "change_pct": -0.28,
+        "ma50": 287.92,
+        "ma200": 333.48,
         "high_52w": 402.62,
-        "drawdown_from_high_pct": -29.95,
+        "drawdown_from_high_pct": -30.15,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:25+00:00"
+        "fetched_at": "2027-01-01T14:27:29+00:00"
       },
       "suppliers": [
         {
@@ -851,6 +797,34 @@
       "ceo_decisions": [],
       "related_events": [
         {
+          "id": 191,
+          "content_hash": "e09d81cbc83914c52fd9147d",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2027-01-01T11:00:01+00:00",
+          "ingested_at": "2027-01-01T14:27:31+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2027-01-01T14:27:35+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "GOOGL",
+            "META",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
           "id": 186,
           "content_hash": "663feb92d22ba9826ec52479",
           "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -868,7 +842,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -893,7 +867,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -918,7 +892,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -943,7 +917,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "ANTHROPIC",
             "GOOGL",
@@ -970,7 +944,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "GOOGL"
           ],
@@ -996,18 +970,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 340,
+        "id": 369,
         "symbol": "AMZN",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 271.84,
-        "prev_close": 273.99,
-        "change_pct": -0.78,
-        "ma50": 258.75,
-        "ma200": 251.84,
+        "as_of": "2026-12-31T21:00:01+00:00",
+        "price": 270.02,
+        "prev_close": 271.84,
+        "change_pct": -0.67,
+        "ma50": 258.9,
+        "ma200": 252.12,
         "high_52w": 284.02,
-        "drawdown_from_high_pct": -4.29,
+        "drawdown_from_high_pct": -4.93,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:25+00:00"
+        "fetched_at": "2027-01-01T14:27:29+00:00"
       },
       "suppliers": [
         {
@@ -1077,56 +1051,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 84,
-          "content_hash": "ed513dac56211521eebbbace",
-          "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-          "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-          "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-22T12:36:52+00:00",
-          "ingested_at": "2026-12-22T13:26:35+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-28T15:30:00+00:00",
-          "entities": [
-            "AMZN"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
-        },
-        {
-          "id": 86,
-          "content_hash": "51cd97db56e417c9bf423089",
-          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-          "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "AGENT_ADOPTION",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-22T00:32:05+00:00",
-          "ingested_at": "2026-12-22T13:26:35+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 60,
-          "independent_source_count": 2,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；獲 2 個獨立高可信媒體/機構交叉印證（+20）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-27T12:37:23+00:00",
-          "entities": [
-            "AMZN"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1146,24 +1070,52 @@
         ]
       },
       "market_snapshot": {
-        "id": 341,
+        "id": 370,
         "symbol": "META",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 705.19,
-        "prev_close": 722.07,
-        "change_pct": -2.34,
-        "ma50": 649.0,
-        "ma200": 631.05,
+        "as_of": "2026-12-31T21:00:01+00:00",
+        "price": 703.13,
+        "prev_close": 705.19,
+        "change_pct": -0.29,
+        "ma50": 649.17,
+        "ma200": 631.45,
         "high_52w": 777.59,
-        "drawdown_from_high_pct": -9.31,
+        "drawdown_from_high_pct": -9.58,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:25+00:00"
+        "fetched_at": "2027-01-01T14:27:29+00:00"
       },
       "suppliers": [],
       "customers": [],
       "contracts": [],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 191,
+          "content_hash": "e09d81cbc83914c52fd9147d",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2027-01-01T11:00:01+00:00",
+          "ingested_at": "2027-01-01T14:27:31+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2027-01-01T14:27:35+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "GOOGL",
+            "META",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 187,
           "content_hash": "9e0311a629b21b841453c60a",
@@ -1182,7 +1134,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "META"
           ],
@@ -1207,7 +1159,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "META"
           ],
@@ -1232,7 +1184,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "META"
           ],
@@ -1333,18 +1285,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 343,
+        "id": 372,
         "symbol": "CRWV",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 53.82,
-        "prev_close": 56.46,
-        "change_pct": -4.68,
-        "ma50": 50.94,
-        "ma200": 83.06,
+        "as_of": "2026-12-31T21:00:00+00:00",
+        "price": 51.57,
+        "prev_close": 53.82,
+        "change_pct": -4.18,
+        "ma50": 50.72,
+        "ma200": 82.91,
         "high_52w": 137.98,
-        "drawdown_from_high_pct": -60.99,
+        "drawdown_from_high_pct": -62.63,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:25+00:00"
+        "fetched_at": "2027-01-01T14:27:30+00:00"
       },
       "suppliers": [
         {
@@ -1395,7 +1347,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1473,11 +1425,65 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "notes": "泡沫核心觀察指標：需追蹤 CoreWeave 高息債融資成本與履約現金流。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
       "related_events": [
+        {
+          "id": 191,
+          "content_hash": "e09d81cbc83914c52fd9147d",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "domain": "cnbc.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2027-01-01T11:00:01+00:00",
+          "ingested_at": "2027-01-01T14:27:31+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2027-01-01T14:27:35+00:00",
+          "entities": [
+            "ANTHROPIC",
+            "GOOGL",
+            "META",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
+        {
+          "id": 200,
+          "content_hash": "cfe20fc0054fbd515e7d3ebc",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "domain": "techcrunch.com",
+          "source_tier": "tier_2_mainstream_finance_tech",
+          "category": "GENERAL",
+          "sentiment": "NEUTRAL",
+          "published_at": "2026-12-31T18:30:00+00:00",
+          "ingested_at": "2027-01-01T14:27:34+00:00",
+          "verdict": "UNVERIFIED",
+          "confidence_score": 40,
+          "independent_source_count": 1,
+          "has_official_primary_source": 0,
+          "decision_firewall_pass": 0,
+          "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
+          "checked_at": "2027-01-01T14:27:35+00:00",
+          "entities": [
+            "AAPL",
+            "OPENAI"
+          ],
+          "sensational_flags": [],
+          "conflict_event_ids": []
+        },
         {
           "id": 170,
           "content_hash": "0620b2346db1f91ca52bc080",
@@ -1496,7 +1502,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "AVGO",
             "NVDA",
@@ -1524,7 +1530,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:33+00:00",
           "entities": [
             "DARIO_AMODEI",
             "ELON_MUSK",
@@ -1552,7 +1558,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1578,7 +1584,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:28+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "OPENAI"
           ],
@@ -1603,7 +1609,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 techcrunch.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "ANTHROPIC",
             "OPENAI"
@@ -1714,32 +1720,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 82,
-          "content_hash": "085f6d193b7ef6492623360e",
-          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-          "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "GENERAL",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-21T22:51:35+00:00",
-          "ingested_at": "2026-12-22T13:26:35+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-27T12:37:23+00:00",
-          "entities": [
-            "ANTHROPIC",
-            "OPENAI"
-          ],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -1759,18 +1739,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 329,
+        "id": 358,
         "symbol": "CEG",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 270.99,
-        "prev_close": 278.82,
-        "change_pct": -2.81,
-        "ma50": 258.2,
-        "ma200": 272.05,
+        "as_of": "2026-12-31T21:00:00+00:00",
+        "price": 267.2,
+        "prev_close": 270.99,
+        "change_pct": -1.4,
+        "ma50": 258.36,
+        "ma200": 271.85,
         "high_52w": 366.25,
-        "drawdown_from_high_pct": -26.01,
+        "drawdown_from_high_pct": -27.04,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:24+00:00"
+        "fetched_at": "2027-01-01T14:27:28+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1800,7 +1780,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.constellationenergy.com/",
           "notes": "證明微軟對 AI 算力電力需求是 20 年超長週期布局，非短期炒作。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1824,7 +1804,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 331,
+        "id": 360,
         "symbol": "267260.KS",
         "as_of": "2026-12-30T06:30:25+00:00",
         "price": 575000.0,
@@ -1835,7 +1815,7 @@
         "high_52w": 1420000.0,
         "drawdown_from_high_pct": -59.51,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:24+00:00"
+        "fetched_at": "2027-01-01T14:27:28+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1865,7 +1845,7 @@
           "verification_status": "VERIFIED_PUBLIC",
           "source_url": "https://www.reuters.com/",
           "notes": "美國資料中心是否「真建廠」的硬體交叉驗證指標。",
-          "updated_at": "2026-12-31T13:51:29+00:00"
+          "updated_at": "2027-01-01T14:27:35+00:00"
         }
       ],
       "ceo_decisions": [],
@@ -1888,7 +1868,7 @@
         ]
       },
       "market_snapshot": {
-        "id": 327,
+        "id": 356,
         "symbol": "2317.TW",
         "as_of": "2026-12-31T05:30:09+00:00",
         "price": 224.5,
@@ -1899,7 +1879,7 @@
         "high_52w": 309.0,
         "drawdown_from_high_pct": -27.35,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:23+00:00"
+        "fetched_at": "2027-01-01T14:27:27+00:00"
       },
       "suppliers": [],
       "customers": [
@@ -1974,29 +1954,6 @@
           ],
           "sensational_flags": [],
           "conflict_event_ids": []
-        },
-        {
-          "id": 77,
-          "content_hash": "9b59f0f9db1851387de78d4b",
-          "title": "Chip stocks fall after House passes bill tightening AI export controls",
-          "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-          "domain": "cnbc.com",
-          "source_tier": "tier_2_mainstream_finance_tech",
-          "category": "POLITICS_POLICY",
-          "sentiment": "NEUTRAL",
-          "published_at": "2026-12-22T12:26:53+00:00",
-          "ingested_at": "2026-12-22T13:26:34+00:00",
-          "verdict": "UNVERIFIED",
-          "confidence_score": 40,
-          "independent_source_count": 1,
-          "has_official_primary_source": 0,
-          "decision_firewall_pass": 0,
-          "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-23T13:02:44+00:00",
-          "entities": [],
-          "sensational_flags": [],
-          "conflict_event_ids": []
         }
       ]
     },
@@ -2015,18 +1972,18 @@
         ]
       },
       "market_snapshot": {
-        "id": 326,
+        "id": 355,
         "symbol": "AVGO",
-        "as_of": "2026-12-30T21:00:01+00:00",
-        "price": 393.69,
-        "prev_close": 397.98,
-        "change_pct": -1.08,
-        "ma50": 341.88,
-        "ma200": 370.44,
+        "as_of": "2026-12-31T21:00:01+00:00",
+        "price": 386.85,
+        "prev_close": 393.69,
+        "change_pct": -1.74,
+        "ma50": 342.93,
+        "ma200": 370.77,
         "high_52w": 481.57,
-        "drawdown_from_high_pct": -18.25,
+        "drawdown_from_high_pct": -19.67,
         "source": "yahoo_finance",
-        "fetched_at": "2026-12-31T13:51:23+00:00"
+        "fetched_at": "2027-01-01T14:27:27+00:00"
       },
       "suppliers": [
         {
@@ -2062,7 +2019,7 @@
           "has_official_primary_source": 0,
           "decision_firewall_pass": 0,
           "reasoning": "來源 cnbc.com 分級為 tier_2_mainstream_finance_tech（基礎分 40）；尚未達雙源交叉驗證或官方文件門檻，暫不計入投資決策",
-          "checked_at": "2026-12-31T13:51:29+00:00",
+          "checked_at": "2027-01-01T14:27:35+00:00",
           "entities": [
             "AVGO",
             "NVDA",
